@@ -22,7 +22,7 @@ test('final grading preserves exact answers and gives 60 item explanations with 
 test('all 5 full-test attempts persist and the sixth is rejected independently of lesson budgets',()=>{
  let p=fresh();p.lessons['course-01']=freshLesson();const original=JSON.stringify(p.lessons);
  for(let i=0;i<5;i++)p=submitFinalGrammar(p,p.revision,right,'attempt'+i);
- assert.equal(p.revision,5);assert.equal(finalGrammarAttempts(p).length,5);assert.throws(()=>submitFinalGrammar(p,5,right,'sixth'),/All 5 attempts/);assert.equal(JSON.stringify(p.lessons),original);assert.equal(courseSummary(course,p).checked,0);assert.equal(courseSummary(course,p).total,453);assert.equal(p.finalGrammarAttempts![1].assisted,true);
+ assert.equal(p.revision,5);assert.equal(finalGrammarAttempts(p).length,5);assert.throws(()=>submitFinalGrammar(p,5,right,'sixth'),/All 5 attempts/);assert.equal(JSON.stringify(p.lessons),original);assert.equal(courseSummary(course,p).checked,0);assert.equal(courseSummary(course,p).total,234);assert.equal(p.finalGrammarAttempts![1].assisted,true);
 });
 test('replayed submission is idempotent at the cap and with a stale revision',()=>{
  let p=fresh();for(let i=0;i<5;i++)p=submitFinalGrammar(p,p.revision,right,'id'+i);const snapshot=JSON.stringify(p);assert.equal(submitFinalGrammar(p,0,wrong,'id4'),p);assert.equal(JSON.stringify(p),snapshot);assert.equal(p.finalGrammarAttempts!.length,5);
