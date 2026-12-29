@@ -1,0 +1,377 @@
+{
+  "course-01": {
+    "minimumSentences": 4,
+    "signals": [
+      {
+        "label": "Give a first name",
+        "pattern": "first name"
+      },
+      {
+        "label": "Give a surname",
+        "pattern": "surname|last name"
+      },
+      {
+        "label": "Give a country",
+        "pattern": "country|from"
+      },
+      {
+        "label": "Give a class day",
+        "pattern": "Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday"
+      }
+    ],
+    "target": {
+      "label": "Use be for personal details",
+      "pattern": "\\b(am|is|are|I.m)\\b"
+    }
+  },
+  "course-02": {
+    "minimumSentences": 4,
+    "signals": [
+      {
+        "label": "Mention a bag",
+        "pattern": "\\bbag\\b"
+      },
+      {
+        "label": "Describe a colour",
+        "pattern": "green|blue|black|red|white|yellow|brown|pink"
+      },
+      {
+        "label": "Name objects inside",
+        "pattern": "diary|dictionary|charger|wallet|glasses|headphones"
+      },
+      {
+        "label": "Give a polite instruction",
+        "pattern": "please (?:leave|put|give|take|call|bring|check)"
+      }
+    ],
+    "target": {
+      "label": "Use a description or plural noun",
+      "pattern": "\\b(is|are)\\b"
+    }
+  },
+  "course-03": {
+    "minimumSentences": 4,
+    "signals": [
+      {
+        "label": "Choose a single or double room",
+        "pattern": "single room|double room"
+      },
+      {
+        "label": "Ask about a hotel place",
+        "pattern": "where.*(?:reception|lift)"
+      },
+      {
+        "label": "Ask about breakfast time",
+        "pattern": "what time.*breakfast|when.*breakfast"
+      },
+      {
+        "label": "Make a polite request",
+        "pattern": "please|could|can I have"
+      }
+    ],
+    "target": {
+      "label": "Use a service question",
+      "pattern": "\\b(where is|what time is|can I have|could I have)\\b"
+    }
+  },
+  "course-04": {
+    "minimumSentences": 4,
+    "signals": [
+      {
+        "label": "Mention jobs",
+        "pattern": "nurse|engineer|chef|teacher|waiter|receptionist|shop assistant"
+      },
+      {
+        "label": "Give a workplace",
+        "pattern": "hospital|hotel|office|school|restaurant|shop"
+      },
+      {
+        "label": "Give a starting time",
+        "pattern": "starts?.*(?:at|[0-9])"
+      },
+      {
+        "label": "Include a negative",
+        "pattern": "does not|doesn.t|do not|don.t"
+      }
+    ],
+    "target": {
+      "label": "Use present simple for work",
+      "pattern": "\\b(work|works|start|starts|does not|doesn.t)\\b"
+    }
+  },
+  "course-05": {
+    "minimumSentences": 4,
+    "signals": [
+      {
+        "label": "Mention a family member",
+        "pattern": "sister|brother|mother|father|aunt|uncle|grandfather|grandmother|cousin"
+      },
+      {
+        "label": "Show who owns something",
+        "pattern": "\\w+[\u2019\\x27]s\\s+\\w+"
+      },
+      {
+        "label": "Describe a routine",
+        "pattern": "get dressed|gets dressed|have breakfast|has breakfast|do homework|does homework|relax"
+      },
+      {
+        "label": "Give a frequency",
+        "pattern": "usually|often|sometimes|never|every day|on Sundays"
+      }
+    ],
+    "target": {
+      "label": "Use a possessive form or routine",
+      "pattern": "[\u2019\\x27]s\\s+\\w+|\\busually\\b"
+    }
+  },
+  "course-06": {
+    "minimumSentences": 4,
+    "signals": [
+      {
+        "label": "Give an ability",
+        "pattern": "\\bcan\\b"
+      },
+      {
+        "label": "Give a limitation",
+        "pattern": "cannot|can.t"
+      },
+      {
+        "label": "Describe weather",
+        "pattern": "sunny|cloudy|windy|warm|cool|rain|cold|hot"
+      },
+      {
+        "label": "Contrast a routine and now",
+        "pattern": "usually|normally|every Sunday"
+      }
+    ],
+    "target": {
+      "label": "Use present continuous",
+      "pattern": "\\b(?:am|is|are|I.m|we.re) \\w+ing\\b"
+    }
+  },
+  "course-07": {
+    "minimumSentences": 4,
+    "signals": [
+      {
+        "label": "Mention an instrument",
+        "pattern": "piano|violin|drums|guitar|dombra|ukulele"
+      },
+      {
+        "label": "Give a date or day",
+        "pattern": "Friday|Monday|Tuesday|Wednesday|Thursday|Saturday|Sunday|June|July|third|[0-9]"
+      },
+      {
+        "label": "Describe an activity you like",
+        "pattern": "like \\w+ing|love \\w+ing|enjoy \\w+ing"
+      },
+      {
+        "label": "Invite someone",
+        "pattern": "come|join|would you like|do you want"
+      }
+    ],
+    "target": {
+      "label": "Use like/love + -ing",
+      "pattern": "\\b(?:like|love|likes|loves) \\w+ing\\b"
+    }
+  },
+  "course-08": {
+    "minimumSentences": 4,
+    "signals": [
+      {
+        "label": "Name a clothing item or size",
+        "pattern": "jacket|shirt|coat|medium|small|large"
+      },
+      {
+        "label": "Give a turn",
+        "pattern": "turn left|turn right"
+      },
+      {
+        "label": "Give a landmark",
+        "pattern": "bridge|traffic lights|bank|station"
+      },
+      {
+        "label": "Describe the destination",
+        "pattern": "opposite|museum"
+      }
+    ],
+    "target": {
+      "label": "Use an instruction",
+      "pattern": "\\b(?:go straight on|turn left|turn right|cross|look)\\b"
+    }
+  },
+  "course-09": {
+    "minimumSentences": 4,
+    "signals": [
+      {
+        "label": "Give a finished past time",
+        "pattern": "yesterday|last night|last week|last year|ago"
+      },
+      {
+        "label": "Use was or were",
+        "pattern": "\\bwas\\b|\\bwere\\b"
+      },
+      {
+        "label": "Describe a regular past action",
+        "pattern": "arrived|walked|visited|phoned|checked|booked"
+      },
+      {
+        "label": "Describe an irregular past action",
+        "pattern": "came|went|found|had|got|took|saw"
+      }
+    ],
+    "target": {
+      "label": "Use past simple",
+      "pattern": "\\b(was|were|arrived|came|went|walked|found|had)\\b"
+    }
+  },
+  "course-10": {
+    "minimumSentences": 4,
+    "signals": [
+      {
+        "label": "Describe yesterday",
+        "pattern": "yesterday|before|last night"
+      },
+      {
+        "label": "Use there was or were",
+        "pattern": "there was|there were"
+      },
+      {
+        "label": "Name room objects",
+        "pattern": "armchair|carpet|cupboard|fridge|shelf|ceiling|bed|desk"
+      },
+      {
+        "label": "Give positions",
+        "pattern": "behind|between|under|next to|by|in the|on the"
+      }
+    ],
+    "target": {
+      "label": "Contrast a past and present room",
+      "pattern": "there was|there were|\\bnow\\b"
+    }
+  },
+  "course-11": {
+    "minimumSentences": 4,
+    "signals": [
+      {
+        "label": "Say what you have",
+        "pattern": "\\bhave\\b"
+      },
+      {
+        "label": "Say what to buy",
+        "pattern": "buy|need"
+      },
+      {
+        "label": "Give an amount or container",
+        "pattern": "some|few|little|bottle|packet|bag|carton|[0-9]"
+      },
+      {
+        "label": "Compare two choices",
+        "pattern": "cheaper than|better than|more.*than|less.*than"
+      }
+    ],
+    "target": {
+      "label": "Use a quantity or comparison",
+      "pattern": "\\b(some|any|few|little|many|much)\\b|than"
+    }
+  },
+  "course-12": {
+    "minimumSentences": 4,
+    "signals": [
+      {
+        "label": "Give a meeting place",
+        "pattern": "meet.*(?:at|in|outside|near)"
+      },
+      {
+        "label": "Name a place to visit",
+        "pattern": "castle|museum|art gallery|market|park"
+      },
+      {
+        "label": "Use a superlative",
+        "pattern": "oldest|cheapest|biggest|best|most \\w+"
+      },
+      {
+        "label": "Mention a booking or rental",
+        "pattern": "book|rent"
+      }
+    ],
+    "target": {
+      "label": "Use going to for a plan or prediction",
+      "pattern": "going to \\w+"
+    }
+  },
+  "course-13": {
+    "minimumSentences": 4,
+    "signals": [
+      {
+        "label": "Say what to learn",
+        "pattern": "want to learn|want to speak|want to improve"
+      },
+      {
+        "label": "Say what to practise",
+        "pattern": "need to practi[cs]e|need to speak|need to learn"
+      },
+      {
+        "label": "Use an adverb",
+        "pattern": "politely|quietly|fluently|slowly|carefully|\\bwell\\b"
+      },
+      {
+        "label": "Give an offline option",
+        "pattern": "without.*phone|notebook|friend|paper|notes"
+      }
+    ],
+    "target": {
+      "label": "Use an infinitive",
+      "pattern": "\\b(?:want|need|try) to \\w+"
+    }
+  },
+  "course-14": {
+    "minimumSentences": 4,
+    "signals": [
+      {
+        "label": "Describe an experience",
+        "pattern": "have (?:seen|heard|been|eaten|spoken|done|sung)|has (?:seen|heard|been|eaten|spoken|done|sung)"
+      },
+      {
+        "label": "Give a finished past detail",
+        "pattern": "last|yesterday|in June|in July|in 20[0-9]{2}|ago"
+      },
+      {
+        "label": "Use a past verb",
+        "pattern": "went|bought|visited|heard|saw|met"
+      },
+      {
+        "label": "Ask an interview question",
+        "pattern": "have you|has (?:he|she)|when did|where did|what did"
+      }
+    ],
+    "target": {
+      "label": "Use present perfect",
+      "pattern": "\\b(?:have|has) (?:never |ever )?(?:seen|heard|been|eaten|spoken|done|sung)\\b"
+    }
+  },
+  "course-15": {
+    "minimumSentences": 4,
+    "signals": [
+      {
+        "label": "Give a food or drink order",
+        "pattern": "soup|sandwich|water|tea|coffee"
+      },
+      {
+        "label": "Give a payment method",
+        "pattern": "card|cash|contactless"
+      },
+      {
+        "label": "Name a service",
+        "pattern": "coach|bus|train"
+      },
+      {
+        "label": "Give a departure time or stop",
+        "pattern": "leaves|departure|stop (?:four|[0-9])|two thirty|[0-9]:[0-9]"
+      }
+    ],
+    "target": {
+      "label": "Use a polite request",
+      "pattern": "could I|can I|please|I would like|I.d like"
+    }
+  }
+}

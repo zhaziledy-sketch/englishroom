@@ -1,0 +1,2567 @@
+[
+  {
+    "id": "club-01-v1",
+    "lessonId": "course-01",
+    "n": 1,
+    "title": "Welcome to the club",
+    "place": "Campus welcome desk",
+    "character": "Aida",
+    "role": "Your club partner",
+    "setup": "You join the International Campus Club. Meet Ben and Mei and help a new member feel welcome.",
+    "goal": "Introduce a new member with their name, country and class day.",
+    "pair": {
+      "A": "You are Ben Green, from Britain. Your class is on Monday. Ask the new member’s name and country.",
+      "B": "You are Dana Ali, from Kazakhstan. Ask Ben’s surname and class day.",
+      "outcome": "Complete a member card: name, surname, country and class day."
+    },
+    "routes": [
+      {
+        "id": "route-1",
+        "label": "Meet Ben",
+        "character": "Ben",
+        "turns": [
+          {
+            "line": "Hello! I am Ben. What is your first name?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "My first name are Dana.",
+                "reaction": "Let’s say that another way: “My first name is Dana.”",
+                "tip": "Use is with the singular phrase my first name."
+              },
+              {
+                "id": "o1",
+                "text": "My first name is Dana.",
+                "reaction": "Thanks! Let’s check the next detail.",
+                "tip": "Use is with the singular phrase my first name."
+              },
+              {
+                "id": "o2",
+                "text": "On Monday.",
+                "reaction": "Let’s say that another way: “My first name is Dana.”",
+                "tip": "Use is with the singular phrase my first name."
+              }
+            ]
+          },
+          {
+            "line": "I am from Britain. Where are you from?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "I from Kazakhstan.",
+                "reaction": "Let’s say that another way: “I am from Kazakhstan.”",
+                "tip": "Give a country with I am from, not an age."
+              },
+              {
+                "id": "o1",
+                "text": "I am twenty.",
+                "reaction": "Let’s say that another way: “I am from Kazakhstan.”",
+                "tip": "Give a country with I am from, not an age."
+              },
+              {
+                "id": "o2",
+                "text": "I am from Kazakhstan.",
+                "reaction": "Thanks! Good. We can add that to our plan.",
+                "tip": "Give a country with I am from, not an age."
+              }
+            ]
+          },
+          {
+            "line": "Our class is on Monday. Is your class on Monday too?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Yes, it is.",
+                "reaction": "Thanks! We have the details we need now.",
+                "tip": "Your class is singular, so answer with it is."
+              },
+              {
+                "id": "o1",
+                "text": "Yes, I am.",
+                "reaction": "Let’s say that another way: “Yes, it is.”",
+                "tip": "Your class is singular, so answer with it is."
+              },
+              {
+                "id": "o2",
+                "text": "Yes, they are.",
+                "reaction": "Let’s say that another way: “Yes, it is.”",
+                "tip": "Your class is singular, so answer with it is."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "route-2",
+        "label": "Meet Mei",
+        "character": "Mei",
+        "turns": [
+          {
+            "line": "Hi! I am Mei. Are you a new student?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Yes, it is.",
+                "reaction": "Let’s say that another way: “Yes, I am.”",
+                "tip": "Are you needs I am in a first-person reply."
+              },
+              {
+                "id": "o1",
+                "text": "Yes, she is.",
+                "reaction": "Let’s say that another way: “Yes, I am.”",
+                "tip": "Are you needs I am in a first-person reply."
+              },
+              {
+                "id": "o2",
+                "text": "Yes, I am.",
+                "reaction": "Thanks! Let’s check the next detail.",
+                "tip": "Are you needs I am in a first-person reply."
+              }
+            ]
+          },
+          {
+            "line": "I am from Japan. Is Ben from Japan too?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "No, he is not. He is from Britain.",
+                "reaction": "Thanks! Good. We can add that to our plan.",
+                "tip": "Use he for Ben and is for one person."
+              },
+              {
+                "id": "o1",
+                "text": "No, he are not.",
+                "reaction": "Let’s say that another way: “No, he is not. He is from Britain.”",
+                "tip": "Use he for Ben and is for one person."
+              },
+              {
+                "id": "o2",
+                "text": "No, I am not.",
+                "reaction": "Let’s say that another way: “No, he is not. He is from Britain.”",
+                "tip": "Use he for Ben and is for one person."
+              }
+            ]
+          },
+          {
+            "line": "Can you spell your first name, please?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Kazakhstan.",
+                "reaction": "Let’s say that another way: “D-A-N-A.”",
+                "tip": "Spell the name letter by letter when someone asks you to spell it."
+              },
+              {
+                "id": "o1",
+                "text": "D-A-N-A.",
+                "reaction": "Thanks! We have the details we need now.",
+                "tip": "Spell the name letter by letter when someone asks you to spell it."
+              },
+              {
+                "id": "o2",
+                "text": "On Tuesday.",
+                "reaction": "Let’s say that another way: “D-A-N-A.”",
+                "tip": "Spell the name letter by letter when someone asks you to spell it."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "next": "The missing backpack"
+  },
+  {
+    "id": "club-02-v1",
+    "lessonId": "course-02",
+    "n": 2,
+    "title": "The missing backpack",
+    "place": "Club lost-property desk",
+    "character": "Mei",
+    "role": "Your club partner",
+    "setup": "After the welcome meeting, Mei finds a backpack. Help the club return it before class.",
+    "goal": "Identify the owner and describe two things in the bag.",
+    "pair": {
+      "A": "You have a small green bag, a red scarf and two keys. Ask B to describe the missing things.",
+      "B": "Your bag is small and green. Your scarf is blue. You lost two keys. Ask which things are yours.",
+      "outcome": "Agree which things belong to B and which item does not."
+    },
+    "routes": [
+      {
+        "id": "route-1",
+        "label": "Find the owner",
+        "character": "Mei",
+        "turns": [
+          {
+            "line": "Is this your blue backpack?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Yes, they are mine.",
+                "reaction": "Let’s say that another way: “Yes, it is mine.”",
+                "tip": "This backpack is singular, so use it."
+              },
+              {
+                "id": "o1",
+                "text": "Yes, I blue.",
+                "reaction": "Let’s say that another way: “Yes, it is mine.”",
+                "tip": "This backpack is singular, so use it."
+              },
+              {
+                "id": "o2",
+                "text": "Yes, it is mine.",
+                "reaction": "Thanks! Let’s check the next detail.",
+                "tip": "This backpack is singular, so use it."
+              }
+            ]
+          },
+          {
+            "line": "What are these?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "They are my headphones.",
+                "reaction": "Thanks! Good. We can add that to our plan.",
+                "tip": "Use they are with plural headphones."
+              },
+              {
+                "id": "o1",
+                "text": "It is my headphones.",
+                "reaction": "Let’s say that another way: “They are my headphones.”",
+                "tip": "Use they are with plural headphones."
+              },
+              {
+                "id": "o2",
+                "text": "They is my headphones.",
+                "reaction": "Let’s say that another way: “They are my headphones.”",
+                "tip": "Use they are with plural headphones."
+              }
+            ]
+          },
+          {
+            "line": "Is this Ben’s dictionary?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "No, it Mei dictionary.",
+                "reaction": "Let’s say that another way: “No, it is Mei’s dictionary.”",
+                "tip": "Use possessive ’s after the owner’s name."
+              },
+              {
+                "id": "o1",
+                "text": "No, it is Mei’s dictionary.",
+                "reaction": "Thanks! We have the details we need now.",
+                "tip": "Use possessive ’s after the owner’s name."
+              },
+              {
+                "id": "o2",
+                "text": "No, they are Mei.",
+                "reaction": "Let’s say that another way: “No, it is Mei’s dictionary.”",
+                "tip": "Use possessive ’s after the owner’s name."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "route-2",
+        "label": "Check the contents",
+        "character": "Mei",
+        "turns": [
+          {
+            "line": "What is this small red thing?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "It is an eraser.",
+                "reaction": "Thanks! Let’s check the next detail.",
+                "tip": "Eraser begins with a vowel sound, so use an."
+              },
+              {
+                "id": "o1",
+                "text": "They are eraser.",
+                "reaction": "Let’s say that another way: “It is an eraser.”",
+                "tip": "Eraser begins with a vowel sound, so use an."
+              },
+              {
+                "id": "o2",
+                "text": "It is a umbrella.",
+                "reaction": "Let’s say that another way: “It is an eraser.”",
+                "tip": "Eraser begins with a vowel sound, so use an."
+              }
+            ]
+          },
+          {
+            "line": "Are these your keys?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "No, it is not mine.",
+                "reaction": "Let’s say that another way: “No, they are not mine.”",
+                "tip": "Plural keys need they are."
+              },
+              {
+                "id": "o1",
+                "text": "No, they are not mine.",
+                "reaction": "Thanks! Good. We can add that to our plan.",
+                "tip": "Plural keys need they are."
+              },
+              {
+                "id": "o2",
+                "text": "No, they not mine.",
+                "reaction": "Let’s say that another way: “No, they are not mine.”",
+                "tip": "Plural keys need they are."
+              }
+            ]
+          },
+          {
+            "line": "Please check your bag. Is your charger inside?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Yes. My charger are in my bag.",
+                "reaction": "Let’s say that another way: “Yes. My charger is in my bag.”",
+                "tip": "A singular charger needs is; in describes its location."
+              },
+              {
+                "id": "o1",
+                "text": "Yes. In Monday.",
+                "reaction": "Let’s say that another way: “Yes. My charger is in my bag.”",
+                "tip": "A singular charger needs is; in describes its location."
+              },
+              {
+                "id": "o2",
+                "text": "Yes. My charger is in my bag.",
+                "reaction": "Thanks! We have the details we need now.",
+                "tip": "A singular charger needs is; in describes its location."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "next": "A welcome break"
+  },
+  {
+    "id": "club-03-v1",
+    "lessonId": "course-03",
+    "n": 3,
+    "title": "A welcome break",
+    "place": "Bloom Café and the guest hotel",
+    "character": "Ella",
+    "role": "Your club partner",
+    "setup": "The bag is back with its owner. Welcome the visiting students with a hotel check-in and a café break.",
+    "goal": "Order a drink or check in, then confirm one important detail.",
+    "pair": {
+      "A": "You are the receptionist. Ben’s room is 12. Breakfast is at seven and is included. Ask for the surname.",
+      "B": "You are Ben Green. You have a single-room reservation. Ask the room number and breakfast details.",
+      "outcome": "Confirm the name, room number, breakfast time and whether it is included."
+    },
+    "routes": [
+      {
+        "id": "route-1",
+        "label": "Order at Bloom Café",
+        "character": "Ella",
+        "turns": [
+          {
+            "line": "Welcome! What would you like?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Can I have a black coffee, please?",
+                "reaction": "Thanks! Let’s check the next detail.",
+                "tip": "Can I have … please? is a polite request."
+              },
+              {
+                "id": "o1",
+                "text": "I am coffee.",
+                "reaction": "Let’s say that another way: “Can I have a black coffee, please?”",
+                "tip": "Can I have … please? is a polite request."
+              },
+              {
+                "id": "o2",
+                "text": "Where are my shoes?",
+                "reaction": "Let’s say that another way: “Can I have a black coffee, please?”",
+                "tip": "Can I have … please? is a polite request."
+              }
+            ]
+          },
+          {
+            "line": "To have here or take away?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "At half past three.",
+                "reaction": "Let’s say that another way: “To take away, please.”",
+                "tip": "Take away means you will leave with the drink."
+              },
+              {
+                "id": "o1",
+                "text": "To take away, please.",
+                "reaction": "Thanks! Good. We can add that to our plan.",
+                "tip": "Take away means you will leave with the drink."
+              },
+              {
+                "id": "o2",
+                "text": "My surname is Green.",
+                "reaction": "Let’s say that another way: “To take away, please.”",
+                "tip": "Take away means you will leave with the drink."
+              }
+            ]
+          },
+          {
+            "line": "That is three pounds. How would you like to pay?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Can I pay in Monday?",
+                "reaction": "Let’s say that another way: “Can I pay by credit card?”",
+                "tip": "By credit card states a payment method."
+              },
+              {
+                "id": "o1",
+                "text": "A double room, please.",
+                "reaction": "Let’s say that another way: “Can I pay by credit card?”",
+                "tip": "By credit card states a payment method."
+              },
+              {
+                "id": "o2",
+                "text": "Can I pay by credit card?",
+                "reaction": "Thanks! We have the details we need now.",
+                "tip": "By credit card states a payment method."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "route-2",
+        "label": "Welcome a hotel guest",
+        "character": "Receptionist",
+        "turns": [
+          {
+            "line": "Good evening. How can I help?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "I am a reservation.",
+                "reaction": "Let’s say that another way: “I have a reservation. My surname is Green.”",
+                "tip": "Use I have a reservation when you have booked a room."
+              },
+              {
+                "id": "o1",
+                "text": "I have a reservation. My surname is Green.",
+                "reaction": "Thanks! Let’s check the next detail.",
+                "tip": "Use I have a reservation when you have booked a room."
+              },
+              {
+                "id": "o2",
+                "text": "Two coffees to take away.",
+                "reaction": "Let’s say that another way: “I have a reservation. My surname is Green.”",
+                "tip": "Use I have a reservation when you have booked a room."
+              }
+            ]
+          },
+          {
+            "line": "A single room for two nights. Is that right?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Yes, they is right.",
+                "reaction": "Let’s say that another way: “Yes, that is right. Is breakfast included?”",
+                "tip": "Confirm the booking, then ask about breakfast."
+              },
+              {
+                "id": "o1",
+                "text": "Yes. What colour is your bag?",
+                "reaction": "Let’s say that another way: “Yes, that is right. Is breakfast included?”",
+                "tip": "Confirm the booking, then ask about breakfast."
+              },
+              {
+                "id": "o2",
+                "text": "Yes, that is right. Is breakfast included?",
+                "reaction": "Thanks! Good. We can add that to our plan.",
+                "tip": "Confirm the booking, then ask about breakfast."
+              }
+            ]
+          },
+          {
+            "line": "Breakfast is included. Your room is number twelve.",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Sorry, can you repeat the room number, please?",
+                "reaction": "Thanks! We have the details we need now.",
+                "tip": "Ask for repetition when an important detail is unclear."
+              },
+              {
+                "id": "o1",
+                "text": "Sorry, I am twelve rooms.",
+                "reaction": "Let’s say that another way: “Sorry, can you repeat the room number, please?”",
+                "tip": "Ask for repetition when an important detail is unclear."
+              },
+              {
+                "id": "o2",
+                "text": "Two teas, please.",
+                "reaction": "Let’s say that another way: “Sorry, can you repeat the room number, please?”",
+                "tip": "Ask for repetition when an important detail is unclear."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "next": "Meet the volunteer team"
+  },
+  {
+    "id": "club-04-v1",
+    "lessonId": "course-04",
+    "n": 4,
+    "title": "Meet the volunteer team",
+    "place": "Campus volunteer fair",
+    "character": "Aida",
+    "role": "Your club partner",
+    "setup": "The welcome event needs helpers. Find out what volunteers do and when they work.",
+    "goal": "Introduce a volunteer, their job and their working hours.",
+    "pair": {
+      "A": "Ella works at the café Monday to Friday, eight to four. Ask about the museum volunteer.",
+      "B": "Mei works at the museum Tuesday to Saturday, nine to five. Ask about Ella’s job and hours.",
+      "outcome": "Find a day and a time when both volunteers can meet after work."
+    },
+    "routes": [
+      {
+        "id": "route-1",
+        "label": "Meet the chef",
+        "character": "Aida",
+        "turns": [
+          {
+            "line": "My brother is a chef. What does he do at the café?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "He cook food.",
+                "reaction": "Let’s say that another way: “He cooks food.”",
+                "tip": "Add -s to cook with he in the present simple."
+              },
+              {
+                "id": "o1",
+                "text": "He cooks food.",
+                "reaction": "Thanks! Let’s check the next detail.",
+                "tip": "Add -s to cook with he in the present simple."
+              },
+              {
+                "id": "o2",
+                "text": "He cooking yesterday.",
+                "reaction": "Let’s say that another way: “He cooks food.”",
+                "tip": "Add -s to cook with he in the present simple."
+              }
+            ]
+          },
+          {
+            "line": "Does he work on Sundays?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "No, he do not.",
+                "reaction": "Let’s say that another way: “No, he does not.”",
+                "tip": "Use does not in a present-simple short answer with he."
+              },
+              {
+                "id": "o1",
+                "text": "No, he is not work.",
+                "reaction": "Let’s say that another way: “No, he does not.”",
+                "tip": "Use does not in a present-simple short answer with he."
+              },
+              {
+                "id": "o2",
+                "text": "No, he does not.",
+                "reaction": "Thanks! Good. We can add that to our plan.",
+                "tip": "Use does not in a present-simple short answer with he."
+              }
+            ]
+          },
+          {
+            "line": "What time does he start work?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "He starts at nine.",
+                "reaction": "Thanks! We have the details we need now.",
+                "tip": "Use starts with he and at before a clock time."
+              },
+              {
+                "id": "o1",
+                "text": "He start in nine.",
+                "reaction": "Let’s say that another way: “He starts at nine.”",
+                "tip": "Use starts with he and at before a clock time."
+              },
+              {
+                "id": "o2",
+                "text": "He starts on nine.",
+                "reaction": "Let’s say that another way: “He starts at nine.”",
+                "tip": "Use starts with he and at before a clock time."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "route-2",
+        "label": "Meet the guide",
+        "character": "Aida",
+        "turns": [
+          {
+            "line": "Mei works as a guide. Where does she work?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "She work at the museum.",
+                "reaction": "Let’s say that another way: “She works at the museum.”",
+                "tip": "Use she works to describe a regular job."
+              },
+              {
+                "id": "o1",
+                "text": "She is museum.",
+                "reaction": "Let’s say that another way: “She works at the museum.”",
+                "tip": "Use she works to describe a regular job."
+              },
+              {
+                "id": "o2",
+                "text": "She works at the museum.",
+                "reaction": "Thanks! Let’s check the next detail.",
+                "tip": "Use she works to describe a regular job."
+              }
+            ]
+          },
+          {
+            "line": "Does she speak English at work?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Yes, she does.",
+                "reaction": "Thanks! Good. We can add that to our plan.",
+                "tip": "A question with does needs does in its short answer."
+              },
+              {
+                "id": "o1",
+                "text": "Yes, she do.",
+                "reaction": "Let’s say that another way: “Yes, she does.”",
+                "tip": "A question with does needs does in its short answer."
+              },
+              {
+                "id": "o2",
+                "text": "Yes, she is speak.",
+                "reaction": "Let’s say that another way: “Yes, she does.”",
+                "tip": "A question with does needs does in its short answer."
+              }
+            ]
+          },
+          {
+            "line": "She finishes at five. What can we put on her card?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Mei are a guide. She finish at five.",
+                "reaction": "Let’s say that another way: “Mei is a guide. She finishes at five.”",
+                "tip": "Use is for her job and finishes for her routine."
+              },
+              {
+                "id": "o1",
+                "text": "Mei is a guide. She finishes at five.",
+                "reaction": "Thanks! We have the details we need now.",
+                "tip": "Use is for her job and finishes for her routine."
+              },
+              {
+                "id": "o2",
+                "text": "Mei guides yesterday five.",
+                "reaction": "Let’s say that another way: “Mei is a guide. She finishes at five.”",
+                "tip": "Use is for her job and finishes for her routine."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "next": "A day in our club"
+  },
+  {
+    "id": "club-05-v1",
+    "lessonId": "course-05",
+    "n": 5,
+    "title": "A day in our club",
+    "place": "The weekly planning table",
+    "character": "Ben",
+    "role": "Your club partner",
+    "setup": "Now that you know the volunteers, compare routines and choose a time for the team to meet.",
+    "goal": "Describe a routine and agree a time that works for both people.",
+    "pair": {
+      "A": "On Saturday you study from ten to twelve and are free from twelve to two. Ask B about their routine.",
+      "B": "On Saturday you study from nine to eleven and have lunch from one to two. You need a one-hour club call.",
+      "outcome": "Find one full hour when both people are free."
+    },
+    "routes": [
+      {
+        "id": "route-1",
+        "label": "Plan a morning",
+        "character": "Ben",
+        "turns": [
+          {
+            "line": "What time do you get up on Mondays?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "I usually gets up at seven.",
+                "reaction": "Let’s say that another way: “I usually get up at seven.”",
+                "tip": "Use get with I; usually goes before the main verb."
+              },
+              {
+                "id": "o1",
+                "text": "I up usually seven.",
+                "reaction": "Let’s say that another way: “I usually get up at seven.”",
+                "tip": "Use get with I; usually goes before the main verb."
+              },
+              {
+                "id": "o2",
+                "text": "I usually get up at seven.",
+                "reaction": "Thanks! Let’s check the next detail.",
+                "tip": "Use get with I; usually goes before the main verb."
+              }
+            ]
+          },
+          {
+            "line": "My sister has breakfast at eight. Does your brother?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Yes, he has breakfast at eight too.",
+                "reaction": "Thanks! Good. We can add that to our plan.",
+                "tip": "Use has with he in a positive sentence."
+              },
+              {
+                "id": "o1",
+                "text": "Yes, he have breakfast at eight.",
+                "reaction": "Let’s say that another way: “Yes, he has breakfast at eight too.”",
+                "tip": "Use has with he in a positive sentence."
+              },
+              {
+                "id": "o2",
+                "text": "Yes, he breakfast has eight.",
+                "reaction": "Let’s say that another way: “Yes, he has breakfast at eight too.”",
+                "tip": "Use has with he in a positive sentence."
+              }
+            ]
+          },
+          {
+            "line": "I leave home at nine. Can we meet at eight thirty?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Yes. Let’s meet after ten.",
+                "reaction": "Let’s say that another way: “Yes. Let’s meet before you leave home.”",
+                "tip": "Eight thirty is before nine, so the meeting fits the routine."
+              },
+              {
+                "id": "o1",
+                "text": "Yes. Let’s meet before you leave home.",
+                "reaction": "Thanks! We have the details we need now.",
+                "tip": "Eight thirty is before nine, so the meeting fits the routine."
+              },
+              {
+                "id": "o2",
+                "text": "No. Eight thirty is after nine.",
+                "reaction": "Let’s say that another way: “Yes. Let’s meet before you leave home.”",
+                "tip": "Eight thirty is before nine, so the meeting fits the routine."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "route-2",
+        "label": "Plan an evening",
+        "character": "Ben",
+        "turns": [
+          {
+            "line": "What does your mother do after work?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "She often reads a book.",
+                "reaction": "Thanks! Let’s check the next detail.",
+                "tip": "Often goes before the main verb; reads agrees with she."
+              },
+              {
+                "id": "o1",
+                "text": "She often read a book.",
+                "reaction": "Let’s say that another way: “She often reads a book.”",
+                "tip": "Often goes before the main verb; reads agrees with she."
+              },
+              {
+                "id": "o2",
+                "text": "She read often a book.",
+                "reaction": "Let’s say that another way: “She often reads a book.”",
+                "tip": "Often goes before the main verb; reads agrees with she."
+              }
+            ]
+          },
+          {
+            "line": "Do you do your homework before dinner?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Yes, I does.",
+                "reaction": "Let’s say that another way: “Yes, I do.”",
+                "tip": "Use do in a short answer to Do you …?"
+              },
+              {
+                "id": "o1",
+                "text": "Yes, I do.",
+                "reaction": "Thanks! Good. We can add that to our plan.",
+                "tip": "Use do in a short answer to Do you …?"
+              },
+              {
+                "id": "o2",
+                "text": "Yes, I am homework.",
+                "reaction": "Let’s say that another way: “Yes, I do.”",
+                "tip": "Use do in a short answer to Do you …?"
+              }
+            ]
+          },
+          {
+            "line": "I have dinner at seven and relax at eight. When can we call?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Let’s call at seven, during dinner.",
+                "reaction": "Let’s say that another way: “Let’s call at eight, when you relax.”",
+                "tip": "Choose a time that fits the routine."
+              },
+              {
+                "id": "o1",
+                "text": "Let’s call at twenty-five o’clock.",
+                "reaction": "Let’s say that another way: “Let’s call at eight, when you relax.”",
+                "tip": "Choose a time that fits the routine."
+              },
+              {
+                "id": "o2",
+                "text": "Let’s call at eight, when you relax.",
+                "reaction": "Thanks! We have the details we need now.",
+                "tip": "Choose a time that fits the routine."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "next": "Weather changes the plan"
+  },
+  {
+    "id": "club-06-v1",
+    "lessonId": "course-06",
+    "n": 6,
+    "title": "Weather changes the plan",
+    "place": "The campus garden",
+    "character": "Mei",
+    "role": "Your club partner",
+    "setup": "The team is preparing outdoor activities. Compare abilities and actions happening now.",
+    "goal": "Choose a suitable activity for today and describe two people’s actions.",
+    "pair": {
+      "A": "It is raining. Ben can cook but cannot swim. He is preparing food inside. Ask about Mei.",
+      "B": "Mei can sing but cannot drive. She is choosing music inside. Ask about Ben.",
+      "outcome": "Agree an indoor activity and describe what both people are doing."
+    },
+    "routes": [
+      {
+        "id": "route-1",
+        "label": "A sunny afternoon",
+        "character": "Mei",
+        "turns": [
+          {
+            "line": "What is Ben doing in the park now?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "He is running.",
+                "reaction": "Thanks! Let’s check the next detail.",
+                "tip": "An action happening now uses is + verb-ing."
+              },
+              {
+                "id": "o1",
+                "text": "He runs yesterday.",
+                "reaction": "Let’s say that another way: “He is running.”",
+                "tip": "An action happening now uses is + verb-ing."
+              },
+              {
+                "id": "o2",
+                "text": "He running.",
+                "reaction": "Let’s say that another way: “He is running.”",
+                "tip": "An action happening now uses is + verb-ing."
+              }
+            ]
+          },
+          {
+            "line": "Can Aida swim?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Yes, she cans.",
+                "reaction": "Let’s say that another way: “Yes, she can.”",
+                "tip": "Can takes the base verb and does not add -s."
+              },
+              {
+                "id": "o1",
+                "text": "Yes, she can.",
+                "reaction": "Thanks! Good. We can add that to our plan.",
+                "tip": "Can takes the base verb and does not add -s."
+              },
+              {
+                "id": "o2",
+                "text": "Yes, she can to swim.",
+                "reaction": "Let’s say that another way: “Yes, she can.”",
+                "tip": "Can takes the base verb and does not add -s."
+              }
+            ]
+          },
+          {
+            "line": "It is sunny and warm. What are we doing today?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "We walking in the park.",
+                "reaction": "Let’s say that another way: “We are walking in the park.”",
+                "tip": "Use are walking for an action happening now."
+              },
+              {
+                "id": "o1",
+                "text": "We are walk in the park.",
+                "reaction": "Let’s say that another way: “We are walking in the park.”",
+                "tip": "Use are walking for an action happening now."
+              },
+              {
+                "id": "o2",
+                "text": "We are walking in the park.",
+                "reaction": "Thanks! We have the details we need now.",
+                "tip": "Use are walking for an action happening now."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "route-2",
+        "label": "A rainy afternoon",
+        "character": "Mei",
+        "turns": [
+          {
+            "line": "Look at the window! What is the weather like?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "It raining.",
+                "reaction": "Let’s say that another way: “It is raining.”",
+                "tip": "Use is raining for rain happening now."
+              },
+              {
+                "id": "o1",
+                "text": "It is raining.",
+                "reaction": "Thanks! Let’s check the next detail.",
+                "tip": "Use is raining for rain happening now."
+              },
+              {
+                "id": "o2",
+                "text": "It rain now.",
+                "reaction": "Let’s say that another way: “It is raining.”",
+                "tip": "Use is raining for rain happening now."
+              }
+            ]
+          },
+          {
+            "line": "Mei cannot drive. Can she take us by car?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Yes, she can to drive.",
+                "reaction": "Let’s say that another way: “No, she cannot. Let’s take the bus.”",
+                "tip": "Respect the stated ability and suggest a possible alternative."
+              },
+              {
+                "id": "o1",
+                "text": "Yes, she drives us now.",
+                "reaction": "Let’s say that another way: “No, she cannot. Let’s take the bus.”",
+                "tip": "Respect the stated ability and suggest a possible alternative."
+              },
+              {
+                "id": "o2",
+                "text": "No, she cannot. Let’s take the bus.",
+                "reaction": "Thanks! Good. We can add that to our plan.",
+                "tip": "Respect the stated ability and suggest a possible alternative."
+              }
+            ]
+          },
+          {
+            "line": "We usually walk, but what are we doing today?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "We are studying inside today.",
+                "reaction": "Thanks! We have the details we need now.",
+                "tip": "We needs are + verb-ing for today’s temporary action."
+              },
+              {
+                "id": "o1",
+                "text": "We studying inside today.",
+                "reaction": "Let’s say that another way: “We are studying inside today.”",
+                "tip": "We needs are + verb-ing for today’s temporary action."
+              },
+              {
+                "id": "o2",
+                "text": "We studies inside today.",
+                "reaction": "Let’s say that another way: “We are studying inside today.”",
+                "tip": "We needs are + verb-ing for today’s temporary action."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "next": "An invitation for everyone"
+  },
+  {
+    "id": "club-07-v1",
+    "lessonId": "course-07",
+    "n": 7,
+    "title": "An invitation for everyone",
+    "place": "The club noticeboard",
+    "character": "Aida",
+    "role": "Your club partner",
+    "setup": "The indoor afternoon is a success. Invite members to music night and arrange a meeting.",
+    "goal": "Invite a member, check the time and agree where to meet.",
+    "pair": {
+      "A": "A free concert is on Friday at ten. You cannot go on Saturday. Invite B and suggest meeting at 9:45.",
+      "B": "You like live music and are free on Friday after nine. Ask the price and meeting place.",
+      "outcome": "Agree the event, day, time, price and meeting place."
+    },
+    "routes": [
+      {
+        "id": "route-1",
+        "label": "Invite Ben",
+        "character": "Aida",
+        "turns": [
+          {
+            "line": "Hi! Is there a club event this Friday?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Do you like came?",
+                "reaction": "Let’s say that another way: “There is a concert. Would you like to come?”",
+                "tip": "Would you like to …? is a polite invitation."
+              },
+              {
+                "id": "o1",
+                "text": "There is a concert. Would you like to come?",
+                "reaction": "Thanks! Let’s check the next detail.",
+                "tip": "Would you like to …? is a polite invitation."
+              },
+              {
+                "id": "o2",
+                "text": "Would you to come?",
+                "reaction": "Let’s say that another way: “There is a concert. Would you like to come?”",
+                "tip": "Would you like to …? is a polite invitation."
+              }
+            ]
+          },
+          {
+            "line": "Do you like live music?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Yes, I love they.",
+                "reaction": "Let’s say that another way: “Yes, I love it.”",
+                "tip": "Use it to refer back to uncountable music."
+              },
+              {
+                "id": "o1",
+                "text": "Yes, I am like.",
+                "reaction": "Let’s say that another way: “Yes, I love it.”",
+                "tip": "Use it to refer back to uncountable music."
+              },
+              {
+                "id": "o2",
+                "text": "Yes, I love it.",
+                "reaction": "Thanks! Good. We can add that to our plan.",
+                "tip": "Use it to refer back to uncountable music."
+              }
+            ]
+          },
+          {
+            "line": "The concert starts at ten. Let’s meet at quarter to ten.",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Great. See you at 9:45.",
+                "reaction": "Thanks! We have the details we need now.",
+                "tip": "Quarter to ten is fifteen minutes before ten."
+              },
+              {
+                "id": "o1",
+                "text": "Great. See you at 10:15.",
+                "reaction": "Let’s say that another way: “Great. See you at 9:45.”",
+                "tip": "Quarter to ten is fifteen minutes before ten."
+              },
+              {
+                "id": "o2",
+                "text": "Great. See you at 9:15.",
+                "reaction": "Let’s say that another way: “Great. See you at 9:45.”",
+                "tip": "Quarter to ten is fifteen minutes before ten."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "route-2",
+        "label": "Invite Mei",
+        "character": "Aida",
+        "turns": [
+          {
+            "line": "What do you like doing in your free time?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "I like read and dance yesterday.",
+                "reaction": "Let’s say that another way: “I like reading and dancing.”",
+                "tip": "Like can be followed by verb-ing to describe interests."
+              },
+              {
+                "id": "o1",
+                "text": "I am like reading.",
+                "reaction": "Let’s say that another way: “I like reading and dancing.”",
+                "tip": "Like can be followed by verb-ing to describe interests."
+              },
+              {
+                "id": "o2",
+                "text": "I like reading and dancing.",
+                "reaction": "Thanks! Let’s check the next detail.",
+                "tip": "Like can be followed by verb-ing to describe interests."
+              }
+            ]
+          },
+          {
+            "line": "Would you like to come on Saturday? You said you are busy then.",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Sorry, I can’t. I am busy on Saturday.",
+                "reaction": "Thanks! Good. We can add that to our plan.",
+                "tip": "Politely decline and give a consistent reason."
+              },
+              {
+                "id": "o1",
+                "text": "Yes, but I cannot come.",
+                "reaction": "Let’s say that another way: “Sorry, I can’t. I am busy on Saturday.”",
+                "tip": "Politely decline and give a consistent reason."
+              },
+              {
+                "id": "o2",
+                "text": "Sorry, I don’t music.",
+                "reaction": "Let’s say that another way: “Sorry, I can’t. I am busy on Saturday.”",
+                "tip": "Politely decline and give a consistent reason."
+              }
+            ]
+          },
+          {
+            "line": "How about Sunday? You said you are free.",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Sorry, I can’t. I am free.",
+                "reaction": "Let’s say that another way: “Sounds good. Let’s go together.”",
+                "tip": "Accept clearly when the proposed day works."
+              },
+              {
+                "id": "o1",
+                "text": "Sounds good. Let’s go together.",
+                "reaction": "Thanks! We have the details we need now.",
+                "tip": "Accept clearly when the proposed day works."
+              },
+              {
+                "id": "o2",
+                "text": "It is my surname.",
+                "reaction": "Let’s say that another way: “Sounds good. Let’s go together.”",
+                "tip": "Accept clearly when the proposed day works."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "next": "The way to the event"
+  },
+  {
+    "id": "club-08-v1",
+    "lessonId": "course-08",
+    "n": 8,
+    "title": "The way to the event",
+    "place": "Campus streets and clothes shop",
+    "character": "Mei",
+    "role": "Your club partner",
+    "setup": "Music night needs a club T-shirt and clear directions. Help a visitor get ready and find the venue.",
+    "goal": "Buy the right size or give a clear route to the venue.",
+    "pair": {
+      "A": "The route is straight on, right at the bank, then opposite the pharmacy. Ask the T-shirt price.",
+      "B": "The T-shirt costs £12 and comes in medium and large. Ask the route from the campus gate.",
+      "outcome": "Exchange the route, available sizes and price."
+    },
+    "routes": [
+      {
+        "id": "route-1",
+        "label": "Find a T-shirt",
+        "character": "Mei",
+        "turns": [
+          {
+            "line": "Hello. Can I help you? The club order says you need medium.",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Do you have medium yesterday?",
+                "reaction": "Let’s say that another way: “Do you have this T-shirt in medium?”",
+                "tip": "In medium asks for a clothing size."
+              },
+              {
+                "id": "o1",
+                "text": "Where does the train leave?",
+                "reaction": "Let’s say that another way: “Do you have this T-shirt in medium?”",
+                "tip": "In medium asks for a clothing size."
+              },
+              {
+                "id": "o2",
+                "text": "Do you have this T-shirt in medium?",
+                "reaction": "Thanks! Let’s check the next detail.",
+                "tip": "In medium asks for a clothing size."
+              }
+            ]
+          },
+          {
+            "line": "Would you like to try it on?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Yes, please. Where are the changing rooms?",
+                "reaction": "Thanks! Good. We can add that to our plan.",
+                "tip": "Changing rooms are where customers try clothes on."
+              },
+              {
+                "id": "o1",
+                "text": "Yes. Where is the railway timetable?",
+                "reaction": "Let’s say that another way: “Yes, please. Where are the changing rooms?”",
+                "tip": "Changing rooms are where customers try clothes on."
+              },
+              {
+                "id": "o2",
+                "text": "Yes, I try on it yesterday.",
+                "reaction": "Let’s say that another way: “Yes, please. Where are the changing rooms?”",
+                "tip": "Changing rooms are where customers try clothes on."
+              }
+            ]
+          },
+          {
+            "line": "It fits. The price is twelve pounds.",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Great. I am twelve.",
+                "reaction": "Let’s say that another way: “Great. I’ll take it, please.”",
+                "tip": "I’ll take it is a decision to buy an item."
+              },
+              {
+                "id": "o1",
+                "text": "Great. I’ll take it, please.",
+                "reaction": "Thanks! We have the details we need now.",
+                "tip": "I’ll take it is a decision to buy an item."
+              },
+              {
+                "id": "o2",
+                "text": "Great. Turn left.",
+                "reaction": "Let’s say that another way: “Great. I’ll take it, please.”",
+                "tip": "I’ll take it is a decision to buy an item."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "route-2",
+        "label": "Guide a visitor",
+        "character": "Mei",
+        "turns": [
+          {
+            "line": "How do I get to the bank from here?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Go straight on and turn left at the traffic lights.",
+                "reaction": "Thanks! Let’s check the next detail.",
+                "tip": "Give directions with imperative verbs such as go and turn."
+              },
+              {
+                "id": "o1",
+                "text": "I am straight on.",
+                "reaction": "Let’s say that another way: “Go straight on and turn left at the traffic lights.”",
+                "tip": "Give directions with imperative verbs such as go and turn."
+              },
+              {
+                "id": "o2",
+                "text": "It medium, please.",
+                "reaction": "Let’s say that another way: “Go straight on and turn left at the traffic lights.”",
+                "tip": "Give directions with imperative verbs such as go and turn."
+              }
+            ]
+          },
+          {
+            "line": "The café is across the road from the bank. Is it next to it?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Yes, it is under the bank.",
+                "reaction": "Let’s say that another way: “No, it is opposite the bank.”",
+                "tip": "Opposite means across from another place."
+              },
+              {
+                "id": "o1",
+                "text": "No, it is opposite the bank.",
+                "reaction": "Thanks! Good. We can add that to our plan.",
+                "tip": "Opposite means across from another place."
+              },
+              {
+                "id": "o2",
+                "text": "No, it is inside the bank.",
+                "reaction": "Let’s say that another way: “No, it is opposite the bank.”",
+                "tip": "Opposite means across from another place."
+              }
+            ]
+          },
+          {
+            "line": "Can I walk there? It is only two minutes away.",
+            "options": [
+              {
+                "id": "o0",
+                "text": "No, it is very far.",
+                "reaction": "Let’s say that another way: “Yes, it is near.”",
+                "tip": "Near matches a short two-minute walk."
+              },
+              {
+                "id": "o1",
+                "text": "Yes, it is a large size.",
+                "reaction": "Let’s say that another way: “Yes, it is near.”",
+                "tip": "Near matches a short two-minute walk."
+              },
+              {
+                "id": "o2",
+                "text": "Yes, it is near.",
+                "reaction": "Thanks! We have the details we need now.",
+                "tip": "Near matches a short two-minute walk."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "next": "The photo with a story"
+  },
+  {
+    "id": "club-09-v1",
+    "lessonId": "course-09",
+    "n": 9,
+    "title": "The photo with a story",
+    "place": "The club photo wall",
+    "character": "Ben",
+    "role": "Your club partner",
+    "setup": "After the event, Ben shares weekend photos. Help the team tell the story in order.",
+    "goal": "Describe where you were, what happened and how you felt.",
+    "pair": {
+      "A": "You were at the river at two and the café at four yesterday. Ask where B was at three.",
+      "B": "You were at the museum at three and met A at the café at four. Ask where A was at two.",
+      "outcome": "Build a timeline with three events using past forms."
+    },
+    "routes": [
+      {
+        "id": "route-1",
+        "label": "A riverside photo",
+        "character": "Ben",
+        "turns": [
+          {
+            "line": "Where were you yesterday afternoon?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "We were near the river.",
+                "reaction": "Thanks! Let’s check the next detail.",
+                "tip": "Use were with we for a past location."
+              },
+              {
+                "id": "o1",
+                "text": "We was near the river.",
+                "reaction": "Let’s say that another way: “We were near the river.”",
+                "tip": "Use were with we for a past location."
+              },
+              {
+                "id": "o2",
+                "text": "We are near the river yesterday.",
+                "reaction": "Let’s say that another way: “We were near the river.”",
+                "tip": "Use were with we for a past location."
+              }
+            ]
+          },
+          {
+            "line": "Did you walk across the bridge?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Yes, we walked did.",
+                "reaction": "Let’s say that another way: “Yes, we did.”",
+                "tip": "A question with did takes did in its short answer."
+              },
+              {
+                "id": "o1",
+                "text": "Yes, we did.",
+                "reaction": "Thanks! Good. We can add that to our plan.",
+                "tip": "A question with did takes did in its short answer."
+              },
+              {
+                "id": "o2",
+                "text": "Yes, we do yesterday.",
+                "reaction": "Let’s say that another way: “Yes, we did.”",
+                "tip": "A question with did takes did in its short answer."
+              }
+            ]
+          },
+          {
+            "line": "What happened after that?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "We visit the café yesterday.",
+                "reaction": "Let’s say that another way: “We visited the café and had tea.”",
+                "tip": "Use past forms visited and had for finished events."
+              },
+              {
+                "id": "o1",
+                "text": "We did visited the café.",
+                "reaction": "Let’s say that another way: “We visited the café and had tea.”",
+                "tip": "Use past forms visited and had for finished events."
+              },
+              {
+                "id": "o2",
+                "text": "We visited the café and had tea.",
+                "reaction": "Thanks! We have the details we need now.",
+                "tip": "Use past forms visited and had for finished events."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "route-2",
+        "label": "A missed train",
+        "character": "Ben",
+        "turns": [
+          {
+            "line": "Were you on the train at nine?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "No, I were at the station.",
+                "reaction": "Let’s say that another way: “No, I was at the station.”",
+                "tip": "Use was with I for a past location."
+              },
+              {
+                "id": "o1",
+                "text": "No, I was at the station.",
+                "reaction": "Thanks! Let’s check the next detail.",
+                "tip": "Use was with I for a past location."
+              },
+              {
+                "id": "o2",
+                "text": "No, I at the station.",
+                "reaction": "Let’s say that another way: “No, I was at the station.”",
+                "tip": "Use was with I for a past location."
+              }
+            ]
+          },
+          {
+            "line": "Why were you late?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "I miss my train yesterday.",
+                "reaction": "Let’s say that another way: “I missed my train.”",
+                "tip": "Missed is the past form. Do not add did in this statement."
+              },
+              {
+                "id": "o1",
+                "text": "I did missed my train.",
+                "reaction": "Let’s say that another way: “I missed my train.”",
+                "tip": "Missed is the past form. Do not add did in this statement."
+              },
+              {
+                "id": "o2",
+                "text": "I missed my train.",
+                "reaction": "Thanks! Good. We can add that to our plan.",
+                "tip": "Missed is the past form. Do not add did in this statement."
+              }
+            ]
+          },
+          {
+            "line": "Did you buy another ticket?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Yes, I bought a ticket for ten o’clock.",
+                "reaction": "Thanks! We have the details we need now.",
+                "tip": "The past form of buy is bought."
+              },
+              {
+                "id": "o1",
+                "text": "Yes, I buyed a ticket.",
+                "reaction": "Let’s say that another way: “Yes, I bought a ticket for ten o’clock.”",
+                "tip": "The past form of buy is bought."
+              },
+              {
+                "id": "o2",
+                "text": "Yes, I did bought a ticket.",
+                "reaction": "Let’s say that another way: “Yes, I bought a ticket for ten o’clock.”",
+                "tip": "The past form of buy is bought."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "next": "Our room, before and after"
+  },
+  {
+    "id": "club-10-v1",
+    "lessonId": "course-10",
+    "n": 10,
+    "title": "Our room, before and after",
+    "place": "The old club room",
+    "character": "Aida",
+    "role": "Your club partner",
+    "setup": "The university gives the club a room. Compare an old photo with the room today before moving in.",
+    "goal": "Explain two changes and say where furniture is now.",
+    "pair": {
+      "A": "In the old room there was a sofa by the window and four chairs near the door. Ask where they are now.",
+      "B": "Now the sofa is behind the desk and four chairs are in the hall. Ask what was by the window before.",
+      "outcome": "Explain two changes using there was/were and place expressions."
+    },
+    "routes": [
+      {
+        "id": "route-1",
+        "label": "Compare the photos",
+        "character": "Aida",
+        "turns": [
+          {
+            "line": "In the old photo, one sofa was by the window. Describe it.",
+            "options": [
+              {
+                "id": "o0",
+                "text": "There were a sofa by the window.",
+                "reaction": "Let’s say that another way: “There was a sofa by the window.”",
+                "tip": "Use there was with one singular object."
+              },
+              {
+                "id": "o1",
+                "text": "There was a sofa by the window.",
+                "reaction": "Thanks! Let’s check the next detail.",
+                "tip": "Use there was with one singular object."
+              },
+              {
+                "id": "o2",
+                "text": "There was two sofas.",
+                "reaction": "Let’s say that another way: “There was a sofa by the window.”",
+                "tip": "Use there was with one singular object."
+              }
+            ]
+          },
+          {
+            "line": "How many chairs were there? The photo shows four.",
+            "options": [
+              {
+                "id": "o0",
+                "text": "There was four chairs.",
+                "reaction": "Let’s say that another way: “There were four chairs.”",
+                "tip": "Use there were with plural chairs."
+              },
+              {
+                "id": "o1",
+                "text": "There were four chair.",
+                "reaction": "Let’s say that another way: “There were four chairs.”",
+                "tip": "Use there were with plural chairs."
+              },
+              {
+                "id": "o2",
+                "text": "There were four chairs.",
+                "reaction": "Thanks! Good. We can add that to our plan.",
+                "tip": "Use there were with plural chairs."
+              }
+            ]
+          },
+          {
+            "line": "The lamp is higher than the desk. Where is it?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "It is above the desk.",
+                "reaction": "Thanks! We have the details we need now.",
+                "tip": "Above means higher; between needs two reference points."
+              },
+              {
+                "id": "o1",
+                "text": "It is under the desk.",
+                "reaction": "Let’s say that another way: “It is above the desk.”",
+                "tip": "Above means higher; between needs two reference points."
+              },
+              {
+                "id": "o2",
+                "text": "It is between the desk.",
+                "reaction": "Let’s say that another way: “It is above the desk.”",
+                "tip": "Above means higher; between needs two reference points."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "route-2",
+        "label": "Solve a small mystery",
+        "character": "Aida",
+        "turns": [
+          {
+            "line": "Was there a cupboard here last week?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Yes, there were.",
+                "reaction": "Let’s say that another way: “Yes, there was.”",
+                "tip": "Answer Was there …? with there was."
+              },
+              {
+                "id": "o1",
+                "text": "Yes, it cupboard.",
+                "reaction": "Let’s say that another way: “Yes, there was.”",
+                "tip": "Answer Was there …? with there was."
+              },
+              {
+                "id": "o2",
+                "text": "Yes, there was.",
+                "reaction": "Thanks! Let’s check the next detail.",
+                "tip": "Answer Was there …? with there was."
+              }
+            ]
+          },
+          {
+            "line": "The books are now below the desk. Where are they?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "They are under the desk.",
+                "reaction": "Thanks! Good. We can add that to our plan.",
+                "tip": "Under matches a position below the desk."
+              },
+              {
+                "id": "o1",
+                "text": "They are above the desk.",
+                "reaction": "Let’s say that another way: “They are under the desk.”",
+                "tip": "Under matches a position below the desk."
+              },
+              {
+                "id": "o2",
+                "text": "They are on the ceiling.",
+                "reaction": "Let’s say that another way: “They are under the desk.”",
+                "tip": "Under matches a position below the desk."
+              }
+            ]
+          },
+          {
+            "line": "Two chairs were here before, but now they are in the hall. What changed?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "There was two chairs here.",
+                "reaction": "Let’s say that another way: “There were two chairs here. Now they are in the hall.”",
+                "tip": "Use were for the past and are for now."
+              },
+              {
+                "id": "o1",
+                "text": "There were two chairs here. Now they are in the hall.",
+                "reaction": "Thanks! We have the details we need now.",
+                "tip": "Use were for the past and are for now."
+              },
+              {
+                "id": "o2",
+                "text": "There are two chairs here yesterday.",
+                "reaction": "Let’s say that another way: “There were two chairs here. Now they are in the hall.”",
+                "tip": "Use were for the past and are for now."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "next": "A picnic for the team"
+  },
+  {
+    "id": "club-11-v1",
+    "lessonId": "course-11",
+    "n": 11,
+    "title": "A picnic for the team",
+    "place": "The club kitchen",
+    "character": "Ella",
+    "role": "Your club partner",
+    "setup": "The room is ready. Plan a welcome picnic, check the supplies and buy only what is needed.",
+    "goal": "Agree a shopping list with quantities and a suitable food choice.",
+    "pair": {
+      "A": "You have six apples, one loaf and no milk. You need eight apples, two loaves and one litre of milk.",
+      "B": "You have two apples, one loaf and one litre of milk. Ask what A needs and offer your supplies.",
+      "outcome": "Combine the supplies and decide whether anything still needs buying."
+    },
+    "routes": [
+      {
+        "id": "route-1",
+        "label": "Check the shopping list",
+        "character": "Ella",
+        "turns": [
+          {
+            "line": "We have six apples, but no bananas. What do we need?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "We need any bananas.",
+                "reaction": "Let’s say that another way: “We need some bananas.”",
+                "tip": "Use some in a positive statement with plural bananas."
+              },
+              {
+                "id": "o1",
+                "text": "We need much bananas.",
+                "reaction": "Let’s say that another way: “We need some bananas.”",
+                "tip": "Use some in a positive statement with plural bananas."
+              },
+              {
+                "id": "o2",
+                "text": "We need some bananas.",
+                "reaction": "Thanks! Let’s check the next detail.",
+                "tip": "Use some in a positive statement with plural bananas."
+              }
+            ]
+          },
+          {
+            "line": "How can we ask about the apples?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "How many apples do we have?",
+                "reaction": "Thanks! Good. We can add that to our plan.",
+                "tip": "Use how many with countable plural apples."
+              },
+              {
+                "id": "o1",
+                "text": "How much apples do we have?",
+                "reaction": "Let’s say that another way: “How many apples do we have?”",
+                "tip": "Use how many with countable plural apples."
+              },
+              {
+                "id": "o2",
+                "text": "How many apple do we have?",
+                "reaction": "Let’s say that another way: “How many apples do we have?”",
+                "tip": "Use how many with countable plural apples."
+              }
+            ]
+          },
+          {
+            "line": "There is no milk in the fridge.",
+            "options": [
+              {
+                "id": "o0",
+                "text": "We don’t have some milks.",
+                "reaction": "Let’s say that another way: “We don’t have any milk.”",
+                "tip": "Use any in a negative statement; milk is uncountable."
+              },
+              {
+                "id": "o1",
+                "text": "We don’t have any milk.",
+                "reaction": "Thanks! We have the details we need now.",
+                "tip": "Use any in a negative statement; milk is uncountable."
+              },
+              {
+                "id": "o2",
+                "text": "We don’t have many milk.",
+                "reaction": "Let’s say that another way: “We don’t have any milk.”",
+                "tip": "Use any in a negative statement; milk is uncountable."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "route-2",
+        "label": "Choose food for everyone",
+        "character": "Ella",
+        "turns": [
+          {
+            "line": "How can we ask about the rice?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "How much rice do we need?",
+                "reaction": "Thanks! Let’s check the next detail.",
+                "tip": "Use how much with uncountable rice."
+              },
+              {
+                "id": "o1",
+                "text": "How many rice do we need?",
+                "reaction": "Let’s say that another way: “How much rice do we need?”",
+                "tip": "Use how much with uncountable rice."
+              },
+              {
+                "id": "o2",
+                "text": "How much rices do we need?",
+                "reaction": "Let’s say that another way: “How much rice do we need?”",
+                "tip": "Use how much with uncountable rice."
+              }
+            ]
+          },
+          {
+            "line": "A small bottle costs £1; a large one costs £2. Which costs less?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "The large bottle is cheaper.",
+                "reaction": "Let’s say that another way: “The small bottle is cheaper.”",
+                "tip": "Cheaper compares two prices; £1 is less than £2."
+              },
+              {
+                "id": "o1",
+                "text": "The small bottle is cheaper.",
+                "reaction": "Thanks! Good. We can add that to our plan.",
+                "tip": "Cheaper compares two prices; £1 is less than £2."
+              },
+              {
+                "id": "o2",
+                "text": "The small bottle is cheapest than.",
+                "reaction": "Let’s say that another way: “The small bottle is cheaper.”",
+                "tip": "Cheaper compares two prices; £1 is less than £2."
+              }
+            ]
+          },
+          {
+            "line": "Mei does not eat meat or fish. What can we offer?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "A chicken sandwich.",
+                "reaction": "Let’s say that another way: “A cheese and tomato sandwich.”",
+                "tip": "Choose food with neither meat nor fish."
+              },
+              {
+                "id": "o1",
+                "text": "Fish and rice.",
+                "reaction": "Let’s say that another way: “A cheese and tomato sandwich.”",
+                "tip": "Choose food with neither meat nor fish."
+              },
+              {
+                "id": "o2",
+                "text": "A cheese and tomato sandwich.",
+                "reaction": "Thanks! We have the details we need now.",
+                "tip": "Choose food with neither meat nor fish."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "next": "A day beyond campus"
+  },
+  {
+    "id": "club-12-v1",
+    "lessonId": "course-12",
+    "n": 12,
+    "title": "A day beyond campus",
+    "place": "The trip planning desk",
+    "character": "Ben",
+    "role": "Your club partner",
+    "setup": "The picnic brings everyone together. Plan a day out and prepare for a change in the weather.",
+    "goal": "Choose two places, a meeting time and a reason for your plan.",
+    "pair": {
+      "A": "The museum opens at ten and closes at five. A return train costs £6. Ask about the gallery and forecast.",
+      "B": "The gallery opens at eleven and closes at six. Rain is forecast after two. Ask about the museum and train.",
+      "outcome": "Agree an indoor day plan with two visits and a meeting time."
+    },
+    "routes": [
+      {
+        "id": "route-1",
+        "label": "Visit the museum",
+        "character": "Ben",
+        "turns": [
+          {
+            "line": "What are we going to do on Saturday?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "We are going to visit the museum.",
+                "reaction": "Thanks! Let’s check the next detail.",
+                "tip": "A plan uses am/is/are + going to + base verb."
+              },
+              {
+                "id": "o1",
+                "text": "We going to visit the museum.",
+                "reaction": "Let’s say that another way: “We are going to visit the museum.”",
+                "tip": "A plan uses am/is/are + going to + base verb."
+              },
+              {
+                "id": "o2",
+                "text": "We are go visit the museum.",
+                "reaction": "Let’s say that another way: “We are going to visit the museum.”",
+                "tip": "A plan uses am/is/are + going to + base verb."
+              }
+            ]
+          },
+          {
+            "line": "The museum opens at ten. When should we arrive?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Let’s arrive at nine, when it is open.",
+                "reaction": "Let’s say that another way: “Let’s arrive at ten, when it opens.”",
+                "tip": "Match arrival to the stated opening time."
+              },
+              {
+                "id": "o1",
+                "text": "Let’s arrive at ten, when it opens.",
+                "reaction": "Thanks! Good. We can add that to our plan.",
+                "tip": "Match arrival to the stated opening time."
+              },
+              {
+                "id": "o2",
+                "text": "Let’s arrive yesterday.",
+                "reaction": "Let’s say that another way: “Let’s arrive at ten, when it opens.”",
+                "tip": "Match arrival to the stated opening time."
+              }
+            ]
+          },
+          {
+            "line": "Look at those dark clouds. What is going to happen?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "It going to rain.",
+                "reaction": "Let’s say that another way: “It is going to rain.”",
+                "tip": "Use is going to + base verb for a prediction based on evidence."
+              },
+              {
+                "id": "o1",
+                "text": "It is going rain.",
+                "reaction": "Let’s say that another way: “It is going to rain.”",
+                "tip": "Use is going to + base verb for a prediction based on evidence."
+              },
+              {
+                "id": "o2",
+                "text": "It is going to rain.",
+                "reaction": "Thanks! We have the details we need now.",
+                "tip": "Use is going to + base verb for a prediction based on evidence."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "route-2",
+        "label": "Explore the city",
+        "character": "Ben",
+        "turns": [
+          {
+            "line": "How are we going to travel?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "We is going to take the train.",
+                "reaction": "Let’s say that another way: “We are going to take the train.”",
+                "tip": "We needs are going to followed by a base verb."
+              },
+              {
+                "id": "o1",
+                "text": "We are going to take the train.",
+                "reaction": "Thanks! Let’s check the next detail.",
+                "tip": "We needs are going to followed by a base verb."
+              },
+              {
+                "id": "o2",
+                "text": "We going take the train.",
+                "reaction": "Let’s say that another way: “We are going to take the train.”",
+                "tip": "We needs are going to followed by a base verb."
+              }
+            ]
+          },
+          {
+            "line": "We need to go and come back. Which ticket do we need?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "A single ticket, please.",
+                "reaction": "Let’s say that another way: “A return ticket, please.”",
+                "tip": "A return ticket covers both journeys."
+              },
+              {
+                "id": "o1",
+                "text": "A museum opening hour.",
+                "reaction": "Let’s say that another way: “A return ticket, please.”",
+                "tip": "A return ticket covers both journeys."
+              },
+              {
+                "id": "o2",
+                "text": "A return ticket, please.",
+                "reaction": "Thanks! Good. We can add that to our plan.",
+                "tip": "A return ticket covers both journeys."
+              }
+            ]
+          },
+          {
+            "line": "The market closes at five and it is raining. What can we do?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Let’s visit the art gallery because it is inside.",
+                "reaction": "Thanks! We have the details we need now.",
+                "tip": "Give a possible alternative and link the reason with because."
+              },
+              {
+                "id": "o1",
+                "text": "Let’s visit the closed market at six.",
+                "reaction": "Let’s say that another way: “Let’s visit the art gallery because it is inside.”",
+                "tip": "Give a possible alternative and link the reason with because."
+              },
+              {
+                "id": "o2",
+                "text": "Let’s visit yesterday because sunny.",
+                "reaction": "Let’s say that another way: “Let’s visit the art gallery because it is inside.”",
+                "tip": "Give a possible alternative and link the reason with because."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "next": "Our learning challenge"
+  },
+  {
+    "id": "club-13-v1",
+    "lessonId": "course-13",
+    "n": 13,
+    "title": "Our learning challenge",
+    "place": "The club phone workshop",
+    "character": "Mei",
+    "role": "Your club partner",
+    "setup": "After the trip, the club starts a five-minute English challenge. Help a member practise with a phone.",
+    "goal": "Choose a skill, explain how to practise and make a daily plan.",
+    "pair": {
+      "A": "You are free at six for five minutes and want pronunciation practice. You have a recording app. Ask B’s goal.",
+      "B": "You are free from six to six fifteen and want vocabulary practice. You have flashcards. Ask about A’s plan.",
+      "outcome": "Agree a five-minute routine with one speaking and one vocabulary action."
+    },
+    "routes": [
+      {
+        "id": "route-1",
+        "label": "Practise speaking",
+        "character": "Mei",
+        "turns": [
+          {
+            "line": "How do you want to speak English?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "I want speak clear.",
+                "reaction": "Let’s say that another way: “I want to speak clearly.”",
+                "tip": "Want takes to + verb; clearly describes how you speak."
+              },
+              {
+                "id": "o1",
+                "text": "I want to speak clearly.",
+                "reaction": "Thanks! Let’s check the next detail.",
+                "tip": "Want takes to + verb; clearly describes how you speak."
+              },
+              {
+                "id": "o2",
+                "text": "I want to clearly English.",
+                "reaction": "Let’s say that another way: “I want to speak clearly.”",
+                "tip": "Want takes to + verb; clearly describes how you speak."
+              }
+            ]
+          },
+          {
+            "line": "How can I hear my own pronunciation?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Only read the phone price.",
+                "reaction": "Let’s say that another way: “Record a sentence and listen to the recording.”",
+                "tip": "A recording lets you listen to your own speech."
+              },
+              {
+                "id": "o1",
+                "text": "Never listen to your recording.",
+                "reaction": "Let’s say that another way: “Record a sentence and listen to the recording.”",
+                "tip": "A recording lets you listen to your own speech."
+              },
+              {
+                "id": "o2",
+                "text": "Record a sentence and listen to the recording.",
+                "reaction": "Thanks! Good. We can add that to our plan.",
+                "tip": "A recording lets you listen to your own speech."
+              }
+            ]
+          },
+          {
+            "line": "How long should we practise each day?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Let’s practise for five minutes.",
+                "reaction": "Thanks! We have the details we need now.",
+                "tip": "For introduces the length of a session."
+              },
+              {
+                "id": "o1",
+                "text": "Let’s practise since five minutes yesterday.",
+                "reaction": "Let’s say that another way: “Let’s practise for five minutes.”",
+                "tip": "For introduces the length of a session."
+              },
+              {
+                "id": "o2",
+                "text": "Let’s practising five.",
+                "reaction": "Let’s say that another way: “Let’s practise for five minutes.”",
+                "tip": "For introduces the length of a session."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "route-2",
+        "label": "Practise vocabulary",
+        "character": "Mei",
+        "turns": [
+          {
+            "line": "I forget new words. What can I use?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Delete the word list and never review it.",
+                "reaction": "Let’s say that another way: “Use a flashcard and review the word later.”",
+                "tip": "Flashcards and later review support remembering words."
+              },
+              {
+                "id": "o1",
+                "text": "Only change the phone colour.",
+                "reaction": "Let’s say that another way: “Use a flashcard and review the word later.”",
+                "tip": "Flashcards and later review support remembering words."
+              },
+              {
+                "id": "o2",
+                "text": "Use a flashcard and review the word later.",
+                "reaction": "Thanks! Let’s check the next detail.",
+                "tip": "Flashcards and later review support remembering words."
+              }
+            ]
+          },
+          {
+            "line": "What does fluently mean here?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Speaking smoothly without many pauses.",
+                "reaction": "Thanks! Good. We can add that to our plan.",
+                "tip": "Fluently describes smooth speech."
+              },
+              {
+                "id": "o1",
+                "text": "Speaking very angrily.",
+                "reaction": "Let’s say that another way: “Speaking smoothly without many pauses.”",
+                "tip": "Fluently describes smooth speech."
+              },
+              {
+                "id": "o2",
+                "text": "Speaking only one word.",
+                "reaction": "Let’s say that another way: “Speaking smoothly without many pauses.”",
+                "tip": "Fluently describes smooth speech."
+              }
+            ]
+          },
+          {
+            "line": "How can you invite your partner to practise?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Can we to practise together?",
+                "reaction": "Let’s say that another way: “Can we practise together?”",
+                "tip": "After can, use the base verb without to or -s."
+              },
+              {
+                "id": "o1",
+                "text": "Can we practise together?",
+                "reaction": "Thanks! We have the details we need now.",
+                "tip": "After can, use the base verb without to or -s."
+              },
+              {
+                "id": "o2",
+                "text": "Can we practises together?",
+                "reaction": "Let’s say that another way: “Can we practise together?”",
+                "tip": "After can, use the base verb without to or -s."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "next": "Stories for film night"
+  },
+  {
+    "id": "club-14-v1",
+    "lessonId": "course-14",
+    "n": 14,
+    "title": "Stories for film night",
+    "place": "The club interview corner",
+    "character": "Aida",
+    "role": "Your club partner",
+    "setup": "The daily challenge ends with film night. Interview members about experiences and finished past events.",
+    "goal": "Ask about an experience and follow with a past-time question.",
+    "pair": {
+      "A": "You have seen a film at a festival. You went last year and thought it was exciting. Ask B about travelling.",
+      "B": "You have been to Italy. You went in June and bought a postcard. Ask A about the film and when they saw it.",
+      "outcome": "Report one experience and one past-time detail for each person."
+    },
+    "routes": [
+      {
+        "id": "route-1",
+        "label": "Interview a film fan",
+        "character": "Aida",
+        "turns": [
+          {
+            "line": "You look interested in this film. What would you like to ask?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Did you ever saw this film?",
+                "reaction": "Let’s say that another way: “Have you ever seen this film?”",
+                "tip": "Present perfect uses have + past participle: seen."
+              },
+              {
+                "id": "o1",
+                "text": "Have you ever saw this film?",
+                "reaction": "Let’s say that another way: “Have you ever seen this film?”",
+                "tip": "Present perfect uses have + past participle: seen."
+              },
+              {
+                "id": "o2",
+                "text": "Have you ever seen this film?",
+                "reaction": "Thanks! Let’s check the next detail.",
+                "tip": "Present perfect uses have + past participle: seen."
+              }
+            ]
+          },
+          {
+            "line": "Yes, I have seen it at the cinema.",
+            "options": [
+              {
+                "id": "o0",
+                "text": "When did you go to the cinema?",
+                "reaction": "Thanks! Good. We can add that to our plan.",
+                "tip": "Ask about a finished past time with did + base verb go."
+              },
+              {
+                "id": "o1",
+                "text": "When have you went yesterday?",
+                "reaction": "Let’s say that another way: “When did you go to the cinema?”",
+                "tip": "Ask about a finished past time with did + base verb go."
+              },
+              {
+                "id": "o2",
+                "text": "When did you went to the cinema?",
+                "reaction": "Let’s say that another way: “When did you go to the cinema?”",
+                "tip": "Ask about a finished past time with did + base verb go."
+              }
+            ]
+          },
+          {
+            "line": "I went last year. Have you seen it too?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "I have never saw it.",
+                "reaction": "Let’s say that another way: “I have never seen it. Is it exciting?”",
+                "tip": "Use have never + past participle seen."
+              },
+              {
+                "id": "o1",
+                "text": "I have never seen it. Is it exciting?",
+                "reaction": "Thanks! We have the details we need now.",
+                "tip": "Use have never + past participle seen."
+              },
+              {
+                "id": "o2",
+                "text": "I never have seeing it.",
+                "reaction": "Let’s say that another way: “I have never seen it. Is it exciting?”",
+                "tip": "Use have never + past participle seen."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "route-2",
+        "label": "Interview a traveller",
+        "character": "Aida",
+        "turns": [
+          {
+            "line": "Have you ever been abroad?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Yes, I have been to Italy.",
+                "reaction": "Thanks! Let’s check the next detail.",
+                "tip": "Have been describes a completed visit as an experience."
+              },
+              {
+                "id": "o1",
+                "text": "Yes, I have went to Italy.",
+                "reaction": "Let’s say that another way: “Yes, I have been to Italy.”",
+                "tip": "Have been describes a completed visit as an experience."
+              },
+              {
+                "id": "o2",
+                "text": "Yes, I has been to Italy.",
+                "reaction": "Let’s say that another way: “Yes, I have been to Italy.”",
+                "tip": "Have been describes a completed visit as an experience."
+              }
+            ]
+          },
+          {
+            "line": "What did you buy there?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "I buyed a postcard.",
+                "reaction": "Let’s say that another way: “I bought a postcard.”",
+                "tip": "Bought is the irregular past form of buy."
+              },
+              {
+                "id": "o1",
+                "text": "I bought a postcard.",
+                "reaction": "Thanks! Good. We can add that to our plan.",
+                "tip": "Bought is the irregular past form of buy."
+              },
+              {
+                "id": "o2",
+                "text": "I did bought a postcard.",
+                "reaction": "Let’s say that another way: “I bought a postcard.”",
+                "tip": "Bought is the irregular past form of buy."
+              }
+            ]
+          },
+          {
+            "line": "How was the trip?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "It were exciting.",
+                "reaction": "Let’s say that another way: “It was exciting. I visited a beautiful city.”",
+                "tip": "Use was with it and a past verb for a completed visit."
+              },
+              {
+                "id": "o1",
+                "text": "It exciting yesterday.",
+                "reaction": "Let’s say that another way: “It was exciting. I visited a beautiful city.”",
+                "tip": "Use was with it and a past verb for a completed visit."
+              },
+              {
+                "id": "o2",
+                "text": "It was exciting. I visited a beautiful city.",
+                "reaction": "Thanks! We have the details we need now.",
+                "tip": "Use was with it and a past verb for a completed visit."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "next": "Until we meet again"
+  },
+  {
+    "id": "club-15-v1",
+    "lessonId": "course-15",
+    "n": 15,
+    "title": "Until we meet again",
+    "place": "The farewell meal and bus stop",
+    "character": "Ella",
+    "role": "Your club partner",
+    "setup": "The club celebrates before its visitors leave. Help everyone enjoy the meal and reach the airport coach.",
+    "goal": "Complete a polite service conversation and confirm the next travel step.",
+    "pair": {
+      "A": "The airport coach leaves at ten from stop four. It costs £8 and accepts cards. Ask if B has finished lunch.",
+      "B": "You finish lunch at nine. Ask for the coach’s stop, departure time, fare and payment method.",
+      "outcome": "Agree when to leave lunch and confirm all four travel details."
+    },
+    "routes": [
+      {
+        "id": "route-1",
+        "label": "A farewell meal",
+        "character": "Ella",
+        "turns": [
+          {
+            "line": "Would you like still or sparkling water? You asked for no bubbles.",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Still water, please.",
+                "reaction": "Thanks! Let’s check the next detail.",
+                "tip": "Still water has no added bubbles."
+              },
+              {
+                "id": "o1",
+                "text": "Sparkling water, please.",
+                "reaction": "Let’s say that another way: “Still water, please.”",
+                "tip": "Still water has no added bubbles."
+              },
+              {
+                "id": "o2",
+                "text": "A return ticket, please.",
+                "reaction": "Let’s say that another way: “Still water, please.”",
+                "tip": "Still water has no added bubbles."
+              }
+            ]
+          },
+          {
+            "line": "You are ready to pay after the meal. What do you ask?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Could I have a room, please?",
+                "reaction": "Let’s say that another way: “Could I have the bill, please?”",
+                "tip": "Ask for the bill to find out what you must pay."
+              },
+              {
+                "id": "o1",
+                "text": "Could I have the bill, please?",
+                "reaction": "Thanks! Good. We can add that to our plan.",
+                "tip": "Ask for the bill to find out what you must pay."
+              },
+              {
+                "id": "o2",
+                "text": "Where are the changing rooms?",
+                "reaction": "Let’s say that another way: “Could I have the bill, please?”",
+                "tip": "Ask for the bill to find out what you must pay."
+              }
+            ]
+          },
+          {
+            "line": "The restaurant accepts credit cards.",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Can I pay at soup, please?",
+                "reaction": "Let’s say that another way: “Can I pay by credit card, please?”",
+                "tip": "By credit card is a correct payment phrase."
+              },
+              {
+                "id": "o1",
+                "text": "Can I pay yesterday?",
+                "reaction": "Let’s say that another way: “Can I pay by credit card, please?”",
+                "tip": "By credit card is a correct payment phrase."
+              },
+              {
+                "id": "o2",
+                "text": "Can I pay by credit card, please?",
+                "reaction": "Thanks! We have the details we need now.",
+                "tip": "By credit card is a correct payment phrase."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "route-2",
+        "label": "Catch the airport coach",
+        "character": "Ella",
+        "turns": [
+          {
+            "line": "Which coach goes to the airport? Ask the driver.",
+            "options": [
+              {
+                "id": "o0",
+                "text": "Is this coach medium?",
+                "reaction": "Let’s say that another way: “Does this coach go to the airport?”",
+                "tip": "Check the destination before boarding."
+              },
+              {
+                "id": "o1",
+                "text": "Does this coach go to the airport?",
+                "reaction": "Thanks! Let’s check the next detail.",
+                "tip": "Check the destination before boarding."
+              },
+              {
+                "id": "o2",
+                "text": "Could I have the soup?",
+                "reaction": "Let’s say that another way: “Does this coach go to the airport?”",
+                "tip": "Check the destination before boarding."
+              }
+            ]
+          },
+          {
+            "line": "It leaves at ten from stop four. Where should we wait?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "At stop ten, after four.",
+                "reaction": "Let’s say that another way: “At stop four, before ten.”",
+                "tip": "Use both the departure time and stop number."
+              },
+              {
+                "id": "o1",
+                "text": "At the hotel yesterday.",
+                "reaction": "Let’s say that another way: “At stop four, before ten.”",
+                "tip": "Use both the departure time and stop number."
+              },
+              {
+                "id": "o2",
+                "text": "At stop four, before ten.",
+                "reaction": "Thanks! Good. We can add that to our plan.",
+                "tip": "Use both the departure time and stop number."
+              }
+            ]
+          },
+          {
+            "line": "We are at the airport now. What do we do?",
+            "options": [
+              {
+                "id": "o0",
+                "text": "We get off the coach.",
+                "reaction": "Thanks! We have the details we need now.",
+                "tip": "Get off means leave a bus, coach or train."
+              },
+              {
+                "id": "o1",
+                "text": "We get up the coach.",
+                "reaction": "Let’s say that another way: “We get off the coach.”",
+                "tip": "Get off means leave a bus, coach or train."
+              },
+              {
+                "id": "o2",
+                "text": "We take off our destination.",
+                "reaction": "Let’s say that another way: “We get off the coach.”",
+                "tip": "Get off means leave a bus, coach or train."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "next": "Keep your memories in My English portfolio."
+  }
+]

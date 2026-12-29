@@ -1,0 +1,692 @@
+[
+  {
+    "lessonId": "course-01",
+    "title": "Neighbours above the Earth",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "The International Space Station, or ISS, is a place where people live and work above the Earth. It is an international project. Its partners include space agencies from the United States, Russia, Japan, Canada and Europe."
+      },
+      {
+        "label": "B",
+        "text": "The station travels around the Earth. It is also a science laboratory. People there study plants, materials and life in space. Their work helps us learn about living away from our planet."
+      },
+      {
+        "label": "C",
+        "text": "The first part of the station went into space in 1998. People began living there for long periods in 2000. The station is not a home on the Moon: it moves around the Earth."
+      }
+    ],
+    "words": [
+      {
+        "term": "partner",
+        "meaning": "a person or organisation working with others"
+      },
+      {
+        "term": "laboratory",
+        "meaning": "a place for scientific work"
+      },
+      {
+        "term": "planet",
+        "meaning": "a large object in space, such as Earth"
+      }
+    ],
+    "sourceTitle": "International Space Station",
+    "url": "https://en.wikipedia.org/wiki/International_Space_Station",
+    "authorsUrl": "https://en.wikipedia.org/w/index.php?title=International_Space_Station&action=history",
+    "publisher": "Wikipedia contributors",
+    "accessed": "2026-12-22",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Simplified and shortened for Elementary learners by English Room. Paragraph labels and activities are added; this is an adaptation, not a quotation.",
+    "taskIds": [
+      "online-reading-01-v1-headings",
+      "online-reading-01-v1-facts",
+      "online-reading-01-v1-words"
+    ],
+    "reaction": "Which fact surprised you? Tell a partner why. Use one word from the article."
+  },
+  {
+    "lessonId": "course-02",
+    "title": "The office of missing things",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "You cannot find your bag. Where can you go? In many public places, there is a lost-property office. A school or museum may have a special room or box for things that people find."
+      },
+      {
+        "label": "B",
+        "text": "In British English, people often say lost property. In American English, they often say lost and found. Both names describe a service that helps people get their things back."
+      },
+      {
+        "label": "C",
+        "text": "Some offices contact owners when they can identify them. They do not always keep unclaimed things for ever. Depending on the organisation, these items may later be sold, given away or thrown away."
+      }
+    ],
+    "words": [
+      {
+        "term": "missing",
+        "meaning": "not where you expect it to be"
+      },
+      {
+        "term": "owner",
+        "meaning": "the person a thing belongs to"
+      },
+      {
+        "term": "unclaimed",
+        "meaning": "not collected by its owner"
+      }
+    ],
+    "sourceTitle": "Lost and found",
+    "url": "https://en.wikipedia.org/wiki/Lost_and_found",
+    "authorsUrl": "https://en.wikipedia.org/w/index.php?title=Lost_and_found&action=history",
+    "publisher": "Wikipedia contributors",
+    "accessed": "2026-12-22",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Simplified and shortened for Elementary learners by English Room. Paragraph labels and activities are added; this is an adaptation, not a quotation.",
+    "taskIds": [
+      "online-reading-02-v1-headings",
+      "online-reading-02-v1-facts",
+      "online-reading-02-v1-words"
+    ],
+    "reaction": "Which fact surprised you? Tell a partner why. Use one word from the article."
+  },
+  {
+    "lessonId": "course-03",
+    "title": "A room that can melt",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "An ice hotel is a hotel made from snow and blocks of ice. It needs very cold weather. Many ice hotels are temporary: builders make them again for a new winter season."
+      },
+      {
+        "label": "B",
+        "text": "The rooms can have ice sculptures and ice furniture. However, guests do not simply sleep on bare ice. Beds can have a mattress and warm sleeping bags. The special room is part of the adventure."
+      },
+      {
+        "label": "C",
+        "text": "Different ice hotels offer different services. Some have a restaurant or a sauna. These hotels exist in several countries. Before choosing a room, a visitor needs to check what that particular hotel offers."
+      }
+    ],
+    "words": [
+      {
+        "term": "temporary",
+        "meaning": "lasting for a limited time"
+      },
+      {
+        "term": "sculpture",
+        "meaning": "a shape or figure made as art"
+      },
+      {
+        "term": "guest",
+        "meaning": "a person staying at a hotel"
+      }
+    ],
+    "sourceTitle": "Ice hotel",
+    "url": "https://en.wikipedia.org/wiki/Ice_hotel",
+    "authorsUrl": "https://en.wikipedia.org/w/index.php?title=Ice_hotel&action=history",
+    "publisher": "Wikipedia contributors",
+    "accessed": "2026-12-22",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Simplified and shortened for Elementary learners by English Room. Paragraph labels and activities are added; this is an adaptation, not a quotation.",
+    "taskIds": [
+      "online-reading-03-v1-headings",
+      "online-reading-03-v1-facts",
+      "online-reading-03-v1-words"
+    ],
+    "reaction": "Which fact surprised you? Tell a partner why. Use one word from the article."
+  },
+  {
+    "lessonId": "course-04",
+    "title": "A job with unusual neighbours",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "A zookeeper looks after animals in a zoo. Feeding the animals is only one part of the job. Keepers also prepare food, clean living areas and observe what the animals do."
+      },
+      {
+        "label": "B",
+        "text": "A keeper needs to notice changes. Is an animal eating normally? Does it look ill? If there is a health problem, the keeper contacts a veterinarian, a doctor for animals."
+      },
+      {
+        "label": "C",
+        "text": "Some keepers also teach visitors about animals. They answer questions and give talks. The job connects care, careful observation and communication. It is more than spending a day with a favourite animal."
+      }
+    ],
+    "words": [
+      {
+        "term": "observe",
+        "meaning": "to watch carefully"
+      },
+      {
+        "term": "veterinarian",
+        "meaning": "a doctor for animals"
+      },
+      {
+        "term": "visitor",
+        "meaning": "someone who comes to see a place"
+      }
+    ],
+    "sourceTitle": "Zookeeper",
+    "url": "https://en.wikipedia.org/wiki/Zookeeper",
+    "authorsUrl": "https://en.wikipedia.org/w/index.php?title=Zookeeper&action=history",
+    "publisher": "Wikipedia contributors",
+    "accessed": "2026-12-22",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Simplified and shortened for Elementary learners by English Room. Paragraph labels and activities are added; this is an adaptation, not a quotation.",
+    "taskIds": [
+      "online-reading-04-v1-headings",
+      "online-reading-04-v1-facts",
+      "online-reading-04-v1-words"
+    ],
+    "reaction": "Which fact surprised you? Tell a partner why. Use one word from the article."
+  },
+  {
+    "lessonId": "course-05",
+    "title": "Two wheels, many journeys",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "A bicycle usually has two wheels, one behind the other. A rider pushes the pedals to move it. We call a person who rides a bicycle a cyclist. Some bicycles also have a motor to help the rider."
+      },
+      {
+        "label": "B",
+        "text": "People use bicycles for different reasons. They ride to work or school, carry things, exercise or enjoy their free time. A bicycle can be both a useful form of transport and a way to have fun."
+      },
+      {
+        "label": "C",
+        "text": "A bicycle needs care. Its brakes help the rider stop, and its tyres need air. Riders also need to protect their bicycles from theft. Many bikes have a serial number that helps identify them."
+      }
+    ],
+    "words": [
+      {
+        "term": "cyclist",
+        "meaning": "a person who rides a bicycle"
+      },
+      {
+        "term": "pedal",
+        "meaning": "a part you push with your foot"
+      },
+      {
+        "term": "theft",
+        "meaning": "the act of stealing something"
+      }
+    ],
+    "sourceTitle": "Bicycle",
+    "url": "https://en.wikipedia.org/wiki/Bicycle",
+    "authorsUrl": "https://en.wikipedia.org/w/index.php?title=Bicycle&action=history",
+    "publisher": "Wikipedia contributors",
+    "accessed": "2026-12-22",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Simplified and shortened for Elementary learners by English Room. Paragraph labels and activities are added; this is an adaptation, not a quotation.",
+    "taskIds": [
+      "online-reading-05-v1-headings",
+      "online-reading-05-v1-facts",
+      "online-reading-05-v1-words"
+    ],
+    "reaction": "Which fact surprised you? Tell a partner why. Use one word from the article."
+  },
+  {
+    "lessonId": "course-06",
+    "title": "Summer here, winter there",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "A season is a part of the year. Seasons bring changes in weather and daylight. Many places have spring, summer, autumn and winter. Other places describe seasons differently, for example as wet and dry periods."
+      },
+      {
+        "label": "B",
+        "text": "The Earth is tilted as it travels around the Sun. When the north has summer, the south has winter. So a summer holiday does not happen in the same months everywhere on Earth."
+      },
+      {
+        "label": "C",
+        "text": "Seasons also affect plants and animals. Some animals move to other places, and some sleep for long periods. Plants change too. Looking outside can help us notice these changes, not just read a date on a calendar."
+      }
+    ],
+    "words": [
+      {
+        "term": "daylight",
+        "meaning": "the natural light during the day"
+      },
+      {
+        "term": "tilted",
+        "meaning": "leaning to one side"
+      },
+      {
+        "term": "season",
+        "meaning": "a part of the year with particular conditions"
+      }
+    ],
+    "sourceTitle": "Season",
+    "url": "https://en.wikipedia.org/wiki/Season",
+    "authorsUrl": "https://en.wikipedia.org/w/index.php?title=Season&action=history",
+    "publisher": "Wikipedia contributors",
+    "accessed": "2026-12-22",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Simplified and shortened for Elementary learners by English Room. Paragraph labels and activities are added; this is an adaptation, not a quotation.",
+    "taskIds": [
+      "online-reading-06-v1-headings",
+      "online-reading-06-v1-facts",
+      "online-reading-06-v1-words"
+    ],
+    "reaction": "Which fact surprised you? Tell a partner why. Use one word from the article."
+  },
+  {
+    "lessonId": "course-07",
+    "title": "A small instrument with a big journey",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "A ukulele is a small string instrument. It usually has four strings. A player uses fingers to make music. Ukuleles come in different sizes, so they do not all have exactly the same sound."
+      },
+      {
+        "label": "B",
+        "text": "The instrument developed in Hawaii from small Portuguese instruments. Portuguese immigrants brought these instruments to the islands in the nineteenth century. The ukulele became an important part of Hawaiian music."
+      },
+      {
+        "label": "C",
+        "text": "The ukulele is easy to carry because it is small. People play it alone or with others. It has also appeared in different styles of popular music. A small instrument can have a long and interesting cultural story."
+      }
+    ],
+    "words": [
+      {
+        "term": "string",
+        "meaning": "a thin length of material that makes musical sound"
+      },
+      {
+        "term": "immigrant",
+        "meaning": "a person who moves to live in another country"
+      },
+      {
+        "term": "instrument",
+        "meaning": "an object used to make music"
+      }
+    ],
+    "sourceTitle": "Ukulele",
+    "url": "https://en.wikipedia.org/wiki/Ukulele",
+    "authorsUrl": "https://en.wikipedia.org/w/index.php?title=Ukulele&action=history",
+    "publisher": "Wikipedia contributors",
+    "accessed": "2026-12-22",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Simplified and shortened for Elementary learners by English Room. Paragraph labels and activities are added; this is an adaptation, not a quotation.",
+    "taskIds": [
+      "online-reading-07-v1-headings",
+      "online-reading-07-v1-facts",
+      "online-reading-07-v1-words"
+    ],
+    "reaction": "Which fact surprised you? Tell a partner why. Use one word from the article."
+  },
+  {
+    "lessonId": "course-08",
+    "title": "The Underground is not always underground",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "The London Underground is a railway system in and around London. People also call it the Tube. The name comes from the round tunnels used by some of its trains."
+      },
+      {
+        "label": "B",
+        "text": "The name Underground can surprise visitors. Much of the network is actually above the ground. Passengers can travel through tunnels on one part of a journey and see the sky on another."
+      },
+      {
+        "label": "C",
+        "text": "The system grew from a railway that opened in 1863. Its famous map helps people understand connections between lines. Different colours show different lines. When planning a journey, passengers may need to change trains."
+      }
+    ],
+    "words": [
+      {
+        "term": "tunnel",
+        "meaning": "a passage under the ground"
+      },
+      {
+        "term": "network",
+        "meaning": "a group of connected routes"
+      },
+      {
+        "term": "passenger",
+        "meaning": "a person travelling in a vehicle"
+      }
+    ],
+    "sourceTitle": "London Underground",
+    "url": "https://en.wikipedia.org/wiki/London_Underground",
+    "authorsUrl": "https://en.wikipedia.org/w/index.php?title=London_Underground&action=history",
+    "publisher": "Wikipedia contributors",
+    "accessed": "2026-12-22",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Simplified and shortened for Elementary learners by English Room. Paragraph labels and activities are added; this is an adaptation, not a quotation.",
+    "taskIds": [
+      "online-reading-08-v1-headings",
+      "online-reading-08-v1-facts",
+      "online-reading-08-v1-words"
+    ],
+    "reaction": "Which fact surprised you? Tell a partner why. Use one word from the article."
+  },
+  {
+    "lessonId": "course-09",
+    "title": "Three travellers, two moonwalkers",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "In July 1969, Apollo 11 left Earth with three astronauts: Neil Armstrong, Buzz Aldrin and Michael Collins. They travelled towards the Moon. This was a carefully planned space mission."
+      },
+      {
+        "label": "B",
+        "text": "Armstrong and Aldrin landed on the Moon in the lunar module Eagle. Collins stayed in the command module and travelled around the Moon. The three astronauts did not all walk on its surface."
+      },
+      {
+        "label": "C",
+        "text": "Armstrong and Aldrin collected material from the Moon and returned to Collins. The crew then travelled back to Earth. Apollo 11 ended with a landing in the ocean on 24 July 1969. The mission made space history."
+      }
+    ],
+    "words": [
+      {
+        "term": "crew",
+        "meaning": "the people working together on a spacecraft"
+      },
+      {
+        "term": "surface",
+        "meaning": "the outside or top layer of something"
+      },
+      {
+        "term": "mission",
+        "meaning": "an important planned task or journey"
+      }
+    ],
+    "sourceTitle": "Apollo 11",
+    "url": "https://en.wikipedia.org/wiki/Apollo_11",
+    "authorsUrl": "https://en.wikipedia.org/w/index.php?title=Apollo_11&action=history",
+    "publisher": "Wikipedia contributors",
+    "accessed": "2026-12-22",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Simplified and shortened for Elementary learners by English Room. Paragraph labels and activities are added; this is an adaptation, not a quotation.",
+    "taskIds": [
+      "online-reading-09-v1-headings",
+      "online-reading-09-v1-facts",
+      "online-reading-09-v1-words"
+    ],
+    "reaction": "Which fact surprised you? Tell a partner why. Use one word from the article."
+  },
+  {
+    "lessonId": "course-10",
+    "title": "Could a smaller home feel bigger?",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "The tiny-house movement is about living in smaller, simpler homes. Some people choose a tiny home to spend less money or use fewer resources. But a small home is not automatically cheap or easy to own."
+      },
+      {
+        "label": "B",
+        "text": "There is less space for furniture and belongings. Storage can be a challenge. A person needs to think carefully about what to keep and how to use each part of the home."
+      },
+      {
+        "label": "C",
+        "text": "A tiny home can be difficult for someone who wants to invite many guests. Rules about where people can put these homes can also be a problem. Choosing a home means thinking about everyday needs, not only its size."
+      }
+    ],
+    "words": [
+      {
+        "term": "storage",
+        "meaning": "space for keeping things"
+      },
+      {
+        "term": "belongings",
+        "meaning": "the things a person owns"
+      },
+      {
+        "term": "resource",
+        "meaning": "something useful, such as energy or materials"
+      }
+    ],
+    "sourceTitle": "Tiny house movement",
+    "url": "https://en.wikipedia.org/wiki/Tiny_house_movement",
+    "authorsUrl": "https://en.wikipedia.org/w/index.php?title=Tiny-house_movement&action=history",
+    "publisher": "Wikipedia contributors",
+    "accessed": "2026-12-22",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Simplified and shortened for Elementary learners by English Room. Paragraph labels and activities are added; this is an adaptation, not a quotation.",
+    "taskIds": [
+      "online-reading-10-v1-headings",
+      "online-reading-10-v1-facts",
+      "online-reading-10-v1-words"
+    ],
+    "reaction": "Which fact surprised you? Tell a partner why. Use one word from the article."
+  },
+  {
+    "lessonId": "course-11",
+    "title": "A bank that collects food",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "A food bank is an organisation that collects food to help people who cannot buy enough to eat. It is a charity, not a shop that tries to make a profit. Different food banks work in different ways."
+      },
+      {
+        "label": "B",
+        "text": "Some food banks give food directly to people. Others supply smaller organisations, such as food pantries or soup kitchens. These groups then help people in their local communities."
+      },
+      {
+        "label": "C",
+        "text": "Volunteers can help collect and sort food. The aim is to get useful supplies to people who need them. A food bank connects people who can give food with people who need support."
+      }
+    ],
+    "words": [
+      {
+        "term": "charity",
+        "meaning": "an organisation that helps people in need"
+      },
+      {
+        "term": "volunteer",
+        "meaning": "someone who helps without being paid"
+      },
+      {
+        "term": "supply",
+        "meaning": "to provide something that is needed"
+      }
+    ],
+    "sourceTitle": "Food bank",
+    "url": "https://en.wikipedia.org/wiki/Food_bank",
+    "authorsUrl": "https://en.wikipedia.org/w/index.php?title=Food_bank&action=history",
+    "publisher": "Wikipedia contributors",
+    "accessed": "2026-12-22",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Simplified and shortened for Elementary learners by English Room. Paragraph labels and activities are added; this is an adaptation, not a quotation.",
+    "taskIds": [
+      "online-reading-11-v1-headings",
+      "online-reading-11-v1-facts",
+      "online-reading-11-v1-words"
+    ],
+    "reaction": "Which fact surprised you? Tell a partner why. Use one word from the article."
+  },
+  {
+    "lessonId": "course-12",
+    "title": "A park with hot surprises",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Yellowstone is a national park in the United States. Most of it is in Wyoming, with smaller parts in Montana and Idaho. It became a national park in 1872. The region has a much longer human history."
+      },
+      {
+        "label": "B",
+        "text": "The park is famous for natural hot-water features. A geyser sends hot water into the air. Old Faithful is one well-known example. There are also hot springs and other unusual features."
+      },
+      {
+        "label": "C",
+        "text": "Yellowstone has lakes, rivers, mountains and forests as well as hot-water features. It is also known for wildlife. A visitor planning a trip has many different things to learn about before choosing what to see."
+      }
+    ],
+    "words": [
+      {
+        "term": "geyser",
+        "meaning": "a natural feature that sends hot water into the air"
+      },
+      {
+        "term": "wildlife",
+        "meaning": "animals living in natural conditions"
+      },
+      {
+        "term": "landscape",
+        "meaning": "the natural features of an area"
+      }
+    ],
+    "sourceTitle": "Yellowstone National Park",
+    "url": "https://en.wikipedia.org/wiki/Yellowstone_National_Park",
+    "authorsUrl": "https://en.wikipedia.org/w/index.php?title=Yellowstone_National_Park&action=history",
+    "publisher": "Wikipedia contributors",
+    "accessed": "2026-12-22",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Simplified and shortened for Elementary learners by English Room. Paragraph labels and activities are added; this is an adaptation, not a quotation.",
+    "taskIds": [
+      "online-reading-12-v1-headings",
+      "online-reading-12-v1-facts",
+      "online-reading-12-v1-words"
+    ],
+    "reaction": "Which fact surprised you? Tell a partner why. Use one word from the article."
+  },
+  {
+    "lessonId": "course-13",
+    "title": "Small cards, another day",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Spaced repetition means returning to information after gaps in time. Learners often use flashcards. A card has a question on one side and an answer on the other. The learner tries to remember before looking."
+      },
+      {
+        "label": "B",
+        "text": "New or difficult cards appear more often. Easier cards can wait longer before the next review. The idea is to spend more attention on information that is harder to remember."
+      },
+      {
+        "label": "C",
+        "text": "You can use an app, but you do not have to. Paper flashcards can also work. This method is often used for vocabulary. It is one learning tool; learning a language also needs opportunities to understand and use it."
+      }
+    ],
+    "words": [
+      {
+        "term": "flashcard",
+        "meaning": "a card with a question and an answer for study"
+      },
+      {
+        "term": "review",
+        "meaning": "to study something again"
+      },
+      {
+        "term": "gap",
+        "meaning": "a space or period between things"
+      }
+    ],
+    "sourceTitle": "Spaced repetition",
+    "url": "https://en.wikipedia.org/wiki/Spaced_repetition",
+    "authorsUrl": "https://en.wikipedia.org/w/index.php?title=Spaced_repetition&action=history",
+    "publisher": "Wikipedia contributors",
+    "accessed": "2026-12-22",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Simplified and shortened for Elementary learners by English Room. Paragraph labels and activities are added; this is an adaptation, not a quotation.",
+    "taskIds": [
+      "online-reading-13-v1-headings",
+      "online-reading-13-v1-facts",
+      "online-reading-13-v1-words"
+    ],
+    "reaction": "Which fact surprised you? Tell a partner why. Use one word from the article."
+  },
+  {
+    "lessonId": "course-14",
+    "title": "Many roads, many stories",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "The Silk Road was a network of trade routes. It connected different parts of Asia and linked them with other regions. Its name can be misleading: it was not one long road used by every traveller."
+      },
+      {
+        "label": "B",
+        "text": "People carried goods along these routes. They also exchanged ideas and cultural practices. Travel and trade brought different communities into contact. Central Asia had an important place in these connections."
+      },
+      {
+        "label": "C",
+        "text": "The name comes from the trade in silk, but the routes carried more than silk. Today the name still appears in places and projects. Almaty and Bishkek both have a street named after the Silk Road."
+      }
+    ],
+    "words": [
+      {
+        "term": "trade",
+        "meaning": "buying, selling or exchanging goods"
+      },
+      {
+        "term": "route",
+        "meaning": "a way from one place to another"
+      },
+      {
+        "term": "goods",
+        "meaning": "things that people buy or sell"
+      }
+    ],
+    "sourceTitle": "Silk Road",
+    "url": "https://en.wikipedia.org/wiki/Silk_Road",
+    "authorsUrl": "https://en.wikipedia.org/w/index.php?title=Silk_Road&action=history",
+    "publisher": "Wikipedia contributors",
+    "accessed": "2026-12-22",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Simplified and shortened for Elementary learners by English Room. Paragraph labels and activities are added; this is an adaptation, not a quotation.",
+    "taskIds": [
+      "online-reading-14-v1-headings",
+      "online-reading-14-v1-facts",
+      "online-reading-14-v1-words"
+    ],
+    "reaction": "Which fact surprised you? Tell a partner why. Use one word from the article."
+  },
+  {
+    "lessonId": "course-15",
+    "title": "A meal on the move",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Street food is prepared food sold in a street or another public place. You can find it in markets and parks too. Sellers may work from a small stall, a cart or a food truck."
+      },
+      {
+        "label": "B",
+        "text": "Some dishes belong strongly to one region. Others travel and become popular in new places. Street food can tell us something about local tastes and about the movement of people and ideas."
+      },
+      {
+        "label": "C",
+        "text": "People usually buy street food to eat straight away. It is often cheaper than a restaurant meal. But price is not the only question: food safety and clean preparation are important too."
+      }
+    ],
+    "words": [
+      {
+        "term": "stall",
+        "meaning": "a small place for selling things"
+      },
+      {
+        "term": "cart",
+        "meaning": "a small vehicle for carrying or selling things"
+      },
+      {
+        "term": "dish",
+        "meaning": "food prepared in a particular way"
+      }
+    ],
+    "sourceTitle": "Street food",
+    "url": "https://en.wikipedia.org/wiki/Street_food",
+    "authorsUrl": "https://en.wikipedia.org/w/index.php?title=Street_food&action=history",
+    "publisher": "Wikipedia contributors",
+    "accessed": "2026-12-22",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "note": "Simplified and shortened for Elementary learners by English Room. Paragraph labels and activities are added; this is an adaptation, not a quotation.",
+    "taskIds": [
+      "online-reading-15-v1-headings",
+      "online-reading-15-v1-facts",
+      "online-reading-15-v1-words"
+    ],
+    "reaction": "Which fact surprised you? Tell a partner why. Use one word from the article."
+  }
+]

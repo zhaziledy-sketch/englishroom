@@ -1,0 +1,74 @@
+{
+  "en": {
+    "language": "English",
+    "title": "About the program",
+    "subtitle": "English Room · Interactive English Practice",
+    "abstractLabel": "Program annotation",
+    "paragraphs": [
+      "English Room is an interactive educational program for university students practising English at Elementary level (A1–A2). Its 15 thematic lessons accompany English File Elementary, Fourth Edition, and connect everyday communication with the textbook’s topics, vocabulary and grammar. The program supports classroom learning, revision and independent practice at an individual pace.",
+      "Each lesson brings together Reading, Listening, Speaking and Writing. Learners work with original reading texts and varied comprehension activities, recorded dialogues, accessible grammar explanations and thematic word banks. English definitions, examples and optional Kazakh translations support vocabulary learning. Role cards, speaking recordings and editable writing tasks help learners move from a model to their own spoken and written messages.",
+      "Saved progress, explanations of checked answers and mistake review support a cycle of practice and revision. Automatically scored activities and basic Writing checks have up to five attempts per task. Cumulative grammar tests follow lessons 5, 10 and 15. A personalised course certificate becomes available after a final-test result of at least 80% (48 out of 60). Basic automated Writing feedback checks task signals and selected language patterns; teachers can provide a separate review of content and style."
+    ],
+    "audienceLabel": "Intended learners",
+    "audience": "University students and other adult learners consolidating A1–A2 English.",
+    "aimLabel": "Program aim",
+    "aim": "To develop practical communication through connected work on language skills, vocabulary, grammar and reflection on errors.",
+    "outcomesLabel": "Learning objectives",
+    "outcomes": ["Understand the main idea and relevant details in short texts and dialogues.", "Use topic vocabulary and familiar grammar in everyday situations.", "Ask and answer questions, record spoken practice and write short messages.", "Use feedback to revise answers and monitor personal practice."],
+    "formatLabel": "Study format",
+    "format": "15 overview and practice lessons, approximately 45–50 minutes each, with optional further practice. Best used alongside a main English course.",
+    "keywordsLabel": "Keywords",
+    "keywords": "Elementary English; A1–A2; integrated skills; independent learning; interactive practice; formative feedback.",
+    "authorsLabel": "Program authors",
+    "start": "Open all lessons",
+    "back": "Back to English Room"
+  },
+  "ru": {
+    "language": "Русский",
+    "title": "О программе",
+    "subtitle": "English Room · Интерактивная практика английского языка",
+    "abstractLabel": "Аннотация программы",
+    "paragraphs": [
+      "English Room — интерактивная образовательная программа для студентов, изучающих английский язык на уровне Elementary (A1–A2). Программа включает 15 тематических занятий, согласованных с темами, лексикой и грамматикой учебника English File Elementary, Fourth Edition. Она предназначена для сопровождения аудиторного обучения, повторения материала и самостоятельной практики в индивидуальном темпе.",
+      "Каждое занятие объединяет Reading, Listening, Speaking и Writing. В программе представлены авторские тексты с разнообразными заданиями на понимание прочитанного, записанные диалоги, доступные объяснения грамматических правил и тематические словарные блоки. Освоению лексики помогают определения на английском языке, примеры употребления и казахский перевод. Ролевые карточки, запись устных ответов и редактируемые письменные задания обеспечивают переход от образца к собственному высказыванию.",
+      "Сохранение прогресса, объяснение проверенных ответов и работа над ошибками поддерживают последовательный цикл практики и повторения. Для автоматически оцениваемых заданий и базовой проверки Writing предусмотрено до пяти попыток на каждое задание. После 5-го, 10-го и 15-го занятий доступны накопительные тесты по грамматике. После успешного итогового теста с результатом не ниже 80% (48 из 60) студент может получить именной сертификат о прохождении курса. Базовая автоматическая проверка Writing учитывает признаки выполнения задания и отдельные языковые конструкции; преподаватель может отдельно оценить содержание и стиль работы."
+    ],
+    "audienceLabel": "Целевая аудитория",
+    "audience": "Студенты вузов и другие взрослые обучающиеся, закрепляющие английский язык на уровне A1–A2.",
+    "aimLabel": "Цель программы",
+    "aim": "Развитие практических коммуникативных умений через взаимосвязанную работу над речевыми навыками, лексикой, грамматикой и осознанным исправлением ошибок.",
+    "outcomesLabel": "Учебные задачи",
+    "outcomes": ["Понимать основную мысль и значимые детали коротких текстов и диалогов.", "Применять тематическую лексику и изученные грамматические конструкции в повседневных ситуациях.", "Задавать вопросы, отвечать на них, записывать устную речь и составлять короткие письменные сообщения.", "Использовать обратную связь для доработки ответов и отслеживать собственную практику."],
+    "formatLabel": "Формат обучения",
+    "format": "15 обзорно-практических занятий продолжительностью около 45–50 минут с дополнительными материалами для самостоятельной работы. Рекомендуется использовать вместе с основным курсом английского языка.",
+    "keywordsLabel": "Ключевые слова",
+    "keywords": "английский язык Elementary; A1–A2; интеграция речевых навыков; самостоятельное обучение; интерактивные задания; формирующая обратная связь.",
+    "authorsLabel": "Авторы программы",
+    "start": "Открыть все уроки",
+    "back": "Вернуться в English Room"
+  },
+  "kk": {
+    "language": "Қазақша",
+    "title": "Бағдарлама туралы",
+    "subtitle": "English Room · Ағылшын тілін интерактивті меңгеру тәжірибесі",
+    "abstractLabel": "Бағдарлама аңдатпасы",
+    "paragraphs": [
+      "English Room — ағылшын тілін Elementary (A1–A2) деңгейінде меңгеріп жүрген студенттерге арналған интерактивті білім беру бағдарламасы. Бағдарлама English File Elementary, Fourth Edition оқулығының тақырыптары, лексикасы және грамматикасымен үйлестірілген 15 тақырыптық сабақты қамтиды. Ол аудиториялық оқуды толықтыруға, материалды қайталауға және жеке қарқынмен өз бетінше жаттығуға арналған.",
+      "Әр сабақ Reading, Listening, Speaking және Writing бағыттарын біріктіреді. Бағдарламада оқығанды түсінуге арналған әртүрлі тапсырмалары бар авторлық мәтіндер, жазылған диалогтер, грамматикалық ережелердің түсінікті түсіндірмелері және тақырыптық сөздік топтамалары ұсынылған. Ағылшын тіліндегі анықтамалар, қолданыс мысалдары мен қазақша аудармалар сөздік қорды кеңейтуге көмектеседі. Рөлдік карточкалар, ауызша жауаптарды жазу және өңдеуге болатын жазбаша тапсырмалар үлгіден өз ойын жеткізуге көшуге жағдай жасайды.",
+      "Оқу барысын сақтау, тексерілген жауаптарды түсіндіру және қателермен жұмыс істеу жаттығу мен қайталаудың бірізділігін қамтамасыз етеді. Автоматты түрде бағаланатын тапсырмалар мен Writing бөлімінің базалық тексеруіне әр тапсырма бойынша беске дейін мүмкіндік беріледі. 5, 10 және 15-сабақтардан кейін жинақтаушы грамматикалық тесттер қарастырылған. Қорытынды тесттен кемінде 80% (60 сұрақтың 48-і) нәтиже алған білім алушы курсты аяқтағаны туралы аты-жөні көрсетілген сертификат ала алады. Writing бөлімінің базалық автоматты тексеруі тапсырма талаптарының орындалу белгілері мен жекелеген тілдік құрылымдарды тексереді; оқытушы жұмыстың мазмұны мен стилін бөлек бағалай алады."
+    ],
+    "audienceLabel": "Мақсатты аудитория",
+    "audience": "Ағылшын тілінің A1–A2 деңгейін бекітетін жоғары оқу орнының студенттері және басқа ересек білім алушылар.",
+    "aimLabel": "Бағдарламаның мақсаты",
+    "aim": "Тілдік дағдыларды, лексика мен грамматиканы өзара байланысты меңгеру және қателерді саналы түзету арқылы практикалық қарым-қатынас дағдыларын дамыту.",
+    "outcomesLabel": "Оқу міндеттері",
+    "outcomes": ["Қысқа мәтіндер мен диалогтердің негізгі ойын және маңызды мәліметтерін түсіну.", "Тақырыптық лексика мен үйренген грамматикалық құрылымдарды күнделікті жағдаяттарда қолдану.", "Сұрақ қойып, жауап беру, ауызша сөйлеуді жазу және қысқа жазбаша хабарламалар құрастыру.", "Жауаптарды жетілдіру үшін кері байланысты пайдалану және өз оқу тәжірибесін қадағалау."],
+    "formatLabel": "Оқу форматы",
+    "format": "Қосымша өзіндік жұмыс материалдары бар, әрқайсысы шамамен 45–50 минутқа созылатын 15 шолу және практикалық сабақ. Ағылшын тілінің негізгі курсымен бірге қолдану ұсынылады.",
+    "keywordsLabel": "Түйін сөздер",
+    "keywords": "Elementary ағылшын тілі; A1–A2; тілдік дағдыларды кіріктіру; өз бетінше оқу; интерактивті тапсырмалар; қалыптастырушы кері байланыс.",
+    "authorsLabel": "Бағдарлама авторлары",
+    "start": "Барлық сабақты ашу",
+    "back": "English Room бетіне оралу"
+  }
+}

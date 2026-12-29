@@ -1,0 +1,92 @@
+[
+  {
+    "lessonId": "course-01",
+    "taskIds": [
+      "reading-adventure-01-v1-2"
+    ]
+  },
+  {
+    "lessonId": "course-02",
+    "taskIds": [
+      "reading-adventure-02-v1-factfile"
+    ]
+  },
+  {
+    "lessonId": "course-03",
+    "taskIds": [
+      "reading-adventure-03-v1-completion"
+    ]
+  },
+  {
+    "lessonId": "course-04",
+    "taskIds": [
+      "reading-adventure-04-v1-storymap"
+    ]
+  },
+  {
+    "lessonId": "course-05",
+    "taskIds": [
+      "reading-adventure-05-v2-true-false"
+    ]
+  },
+  {
+    "lessonId": "course-06",
+    "taskIds": [
+      "reading-adventure-06-v1-1"
+    ]
+  },
+  {
+    "lessonId": "course-07",
+    "taskIds": [
+      "reading-adventure-07-v1-factfile"
+    ]
+  },
+  {
+    "lessonId": "course-08",
+    "taskIds": [
+      "reading-adventure-08-v2-2"
+    ]
+  },
+  {
+    "lessonId": "course-09",
+    "taskIds": [
+      "reading-adventure-09-v1-storymap"
+    ]
+  },
+  {
+    "lessonId": "course-10",
+    "taskIds": [
+      "reading-adventure-10-v1-true-false"
+    ]
+  },
+  {
+    "lessonId": "course-11",
+    "taskIds": [
+      "reading-adventure-11-v1-vocabulary"
+    ]
+  },
+  {
+    "lessonId": "course-12",
+    "taskIds": [
+      "reading-adventure-12-v1-factfile"
+    ]
+  },
+  {
+    "lessonId": "course-13",
+    "taskIds": [
+      "reading-adventure-13-v1-1"
+    ]
+  },
+  {
+    "lessonId": "course-14",
+    "taskIds": [
+      "reading-adventure-14-v1-2"
+    ]
+  },
+  {
+    "lessonId": "course-15",
+    "taskIds": [
+      "reading-adventure-15-v1-true-false"
+    ]
+  }
+]

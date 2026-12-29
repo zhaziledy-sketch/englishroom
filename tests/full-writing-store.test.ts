@@ -1,0 +1,10 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {DatabaseSync} from 'node:sqlite';
+import {readFileSync} from 'node:fs';
+import {reserveFullWriting,fullWritingRows} from '../lib/full-writing-store.ts';
+function database(){const db=new DatabaseSync(':memory:');db.exec(readFileSync(new URL('../drizzle/0003_harsh_blob.sql',import.meta.url),'utf8'));return db;}
+function reserve(db:DatabaseSync,id:string,now:number,user='student-a',lesson='course-01'){return db.prepare(reserveFullWriting).run(id,user,lesson,'My writing.',now,now,user,lesson,now-120000,user,now-60000).changes;}
+test('five saved/pending full reviews exhaust slots and duplicate request IDs cannot reserve another',()=>{const db=database();for(let i=0;i<5;i++){assert.equal(reserve(db,'r'+i,100000+i*61000),1);db.prepare("UPDATE full_writing_checks SET status='succeeded',result='{}' WHERE id=?").run('r'+i);}assert.equal(reserve(db,'six',500000),0);assert.equal(reserve(db,'r0',500000),0);assert.equal(db.prepare('SELECT COUNT(*) AS n FROM full_writing_checks').get()!.n,5);assert.equal(reserve(db,'other-lesson',500000,'student-a','course-02'),1);db.close();});
+test('provider failures and expired pending requests do not use one of the five successful attempts',()=>{const db=database();assert.equal(reserve(db,'failed',1000),1);db.prepare("UPDATE full_writing_checks SET status='failed' WHERE id='failed'").run();assert.equal(reserve(db,'expired',2000),1);assert.equal(reserve(db,'fresh',130001),1);assert.equal(reserve(db,'fresh-2',130002),1);assert.equal(reserve(db,'rate-limited',130003),0);db.close();});
+test('history returns only the signed-in learner’s successful reviews for the requested lesson',()=>{const db=database();reserve(db,'mine',100000);reserve(db,'theirs',100000,'student-b');db.exec("UPDATE full_writing_checks SET status='succeeded',result='{}'");const rows=db.prepare(fullWritingRows).all('student-a','course-01');assert.equal(rows.length,1);assert.equal(rows[0].id,'mine');assert.equal(db.prepare(fullWritingRows).all('student-a','course-02').length,0);db.close();});

@@ -1,0 +1,722 @@
+[
+  {
+    "lessonId": "course-01",
+    "audio": "Alex: Hello! My name is Alex. What's your name? Mira: I'm Mira. Nice to meet you. Alex: Nice to meet you, too. Where are you from? Mira: I'm from Astana. And you? Alex: I'm from Almaty.",
+    "lq": [
+      {
+        "prompt": "What name does the woman give?",
+        "options": [
+          "Mira",
+          "Dana",
+          "Lina"
+        ]
+      },
+      {
+        "prompt": "Which city does Mira say she is from?",
+        "options": [
+          "Almaty",
+          "Astana",
+          "London"
+        ]
+      },
+      {
+        "prompt": "Which city does Alex say he is from?",
+        "options": [
+          "Astana",
+          "Bristol",
+          "Almaty"
+        ]
+      }
+    ],
+    "pair": {
+      "task": "Complete an English-club profile with a partner.",
+      "steps": [
+        "Read your own role card. Choose three words from the word bank.",
+        "Ask and answer the questions. Listen to your partner.",
+        "Agree on the result and report it in two sentences."
+      ],
+      "A": "Your first name is Dana and your surname is Sato. You are from Japan. Your class is on Monday. Ask for your partner's country and class day.",
+      "B": "Your first name is Omar and your surname is Green. You are from England. Your class is on Tuesday. Ask for your partner's surname and class day.",
+      "C": "Check the profiles. Ask each person for their first name, surname and country. Do not ask for real contact details.",
+      "outcome": "Introduce your partner and say their class day."
+    },
+    "writing": "Write a four-sentence English-club profile. Include a first name, surname, country and class day. Add an invented age or email address if you want. Use at least four words or phrases from the lesson word bank. You can change names and use invented details.",
+    "checklist": [
+      "My message includes the information in the task.",
+      "I use at least four words or phrases from the word bank.",
+      "I check my verbs, spelling and punctuation."
+    ]
+  },
+  {
+    "lessonId": "course-02",
+    "audio": "Assistant: Is this your black bag? Student: No, my bag is small and green. Assistant: Are these your keys? Student: Yes, thank you. My phone is white, but it is at home. Assistant: Here is your green bag.",
+    "lq": [
+      {
+        "prompt": "Which bag does the student describe?",
+        "options": [
+          "Small and green",
+          "Big and black",
+          "Small and white"
+        ]
+      },
+      {
+        "prompt": "Which objects does the student recognise as theirs?",
+        "options": [
+          "The black bag",
+          "The keys",
+          "The assistant's phone"
+        ]
+      },
+      {
+        "prompt": "Where is the student's phone?",
+        "options": [
+          "In the black bag",
+          "At school",
+          "At home"
+        ]
+      }
+    ],
+    "pair": {
+      "task": "Return lost things to their owners.",
+      "steps": [
+        "Read your own role card. Choose three words from the word bank.",
+        "Ask and answer the questions. Listen to your partner.",
+        "Agree on the result and report it in two sentences."
+      ],
+      "A": "You lost a black wallet and your headphones. Ask the lost-property assistant about both.",
+      "B": "You have a black wallet, a red diary and white headphones. Ask the visitor which things are theirs.",
+      "C": "You lost your glasses and a phone charger. Ask for them and describe their colour.",
+      "outcome": "Say which objects belong to each person."
+    },
+    "writing": "Write a lost-property message of four sentences. Describe a missing bag and name three objects inside. Give the bag's colour and ask if anyone has it. Use at least four words or phrases from the lesson word bank. You can change names and use invented details.",
+    "checklist": [
+      "My message includes the information in the task.",
+      "I use at least four words or phrases from the word bank.",
+      "I check my verbs, spelling and punctuation."
+    ]
+  },
+  {
+    "lessonId": "course-03",
+    "audio": "Receptionist: Welcome. Your room is twelve. Guest: Sorry, again, please? Receptionist: Room twelve. Guest: Thank you. Barista: A coffee? Guest: A tea, please, with milk. To take away. Barista: Two pounds, please.",
+    "lq": [
+      {
+        "prompt": "What room number does the receptionist repeat?",
+        "options": [
+          "Twelve",
+          "Twenty",
+          "Two"
+        ]
+      },
+      {
+        "prompt": "What drink does the guest order?",
+        "options": [
+          "Black coffee",
+          "Tea with milk",
+          "Orange juice"
+        ]
+      },
+      {
+        "prompt": "Where will the guest have the drink?",
+        "options": [
+          "At the café table",
+          "At reception only",
+          "Away from the café"
+        ]
+      }
+    ],
+    "pair": {
+      "task": "Check in at a hotel, then order a drink.",
+      "steps": [
+        "Read your own role card. Choose three words from the word bank.",
+        "Ask and answer the questions. Listen to your partner.",
+        "Agree on the result and report it in two sentences."
+      ],
+      "A": "You need a single room. Check the room number. Then order a tea to take away.",
+      "B": "You are the receptionist and then the barista. A single room is available. Offer tea or coffee and ask whether the guest wants to take it away.",
+      "C": "You need a double room for two people. Ask where the lift is, then order a coffee.",
+      "outcome": "Report the room type and each drink order."
+    },
+    "writing": "Write a short message to a hotel. Ask for a single or double room, ask where reception is and add a polite request. Use at least four words or phrases from the lesson word bank. You can change names and use invented details.",
+    "checklist": [
+      "My message includes the information in the task.",
+      "I use at least four words or phrases from the word bank.",
+      "I check my verbs, spelling and punctuation."
+    ]
+  },
+  {
+    "lessonId": "course-04",
+    "audio": "Interviewer: Do you work in an office, Eli? Eli: No, I work in a restaurant. Interviewer: Are you a waiter? Eli: No, I am a cook. I start at ten and finish at six. I do not work on Mondays.",
+    "lq": [
+      {
+        "prompt": "Where does Eli work?",
+        "options": [
+          "In a restaurant",
+          "In an office",
+          "At a school"
+        ]
+      },
+      {
+        "prompt": "Which job does Eli have?",
+        "options": [
+          "Waiter",
+          "Cook",
+          "Teacher"
+        ]
+      },
+      {
+        "prompt": "On which day does Eli not work?",
+        "options": [
+          "Tuesday",
+          "Friday",
+          "Monday"
+        ]
+      }
+    ],
+    "pair": {
+      "task": "Find out your partner's job and workplace.",
+      "steps": [
+        "Read your own role card. Choose three words from the word bank.",
+        "Ask and answer the questions. Listen to your partner.",
+        "Agree on the result and report it in two sentences."
+      ],
+      "A": "You are a receptionist at a hotel. You start at eight. Ask your partner about their job and workplace.",
+      "B": "You are a chef in a restaurant. You start at ten. Ask when your partner starts work.",
+      "C": "You are a nurse in a hospital. You sometimes work at night. Join the conversation and ask about working hours.",
+      "outcome": "Report each job, workplace and starting time."
+    },
+    "writing": "Write four or five sentences about three people and their jobs. Add a workplace and starting time for one person. Use at least four words or phrases from the lesson word bank. You can change names and use invented details.",
+    "checklist": [
+      "My message includes the information in the task.",
+      "I use at least four words or phrases from the word bank.",
+      "I check my verbs, spelling and punctuation."
+    ]
+  },
+  {
+    "lessonId": "course-05",
+    "audio": "Mina: I usually get up at seven, but on Fridays I get up at six. My class starts at eight. I finish at two and meet my sister at three. In the evening I am free after seven.",
+    "lq": [
+      {
+        "prompt": "What time does Mina get up on Fridays?",
+        "options": [
+          "At six",
+          "At seven",
+          "At eight"
+        ]
+      },
+      {
+        "prompt": "When does Mina finish class?",
+        "options": [
+          "At three",
+          "At two",
+          "At seven"
+        ]
+      },
+      {
+        "prompt": "When is Mina free in the evening?",
+        "options": [
+          "Before six",
+          "Only at three",
+          "After seven"
+        ]
+      }
+    ],
+    "pair": {
+      "task": "Compare routines and choose a time to meet.",
+      "steps": [
+        "Read your own role card. Choose three words from the word bank.",
+        "Ask and answer the questions. Listen to your partner.",
+        "Agree on the result and report it in two sentences."
+      ],
+      "A": "You usually do homework from four to five. You relax after seven. Ask your partner about their evening.",
+      "B": "You often have dinner at seven and are free at eight. Ask about your partner's homework time.",
+      "C": "You sometimes work until seven. Ask whether everyone can meet at eight.",
+      "outcome": "Agree on one meeting time and describe one difference in your routines."
+    },
+    "writing": "Write a short weekday routine. Say when you have breakfast and do homework. Use usually, sometimes or never, and say how you relax. Use at least four words or phrases from the lesson word bank. You can change names and use invented details.",
+    "checklist": [
+      "My message includes the information in the task.",
+      "I use at least four words or phrases from the word bank.",
+      "I check my verbs, spelling and punctuation."
+    ]
+  },
+  {
+    "lessonId": "course-06",
+    "audio": "Hello from the park! I usually run here on Sundays, but today I am walking with my cousin. She is taking photos. It is sunny now, but we are not swimming. We are going to a café after our walk.",
+    "lq": [
+      {
+        "prompt": "What does the speaker usually do in the park?",
+        "options": [
+          "Run",
+          "Swim",
+          "Cook"
+        ]
+      },
+      {
+        "prompt": "What is the speaker doing today?",
+        "options": [
+          "Running",
+          "Walking",
+          "Swimming"
+        ]
+      },
+      {
+        "prompt": "What is the weather like now?",
+        "options": [
+          "Snowy",
+          "Rainy",
+          "Sunny"
+        ]
+      }
+    ],
+    "pair": {
+      "task": "Describe what is usual and what is happening today.",
+      "steps": [
+        "Read your own role card. Choose three words from the word bank.",
+        "Ask and answer the questions. Listen to your partner.",
+        "Agree on the result and report it in two sentences."
+      ],
+      "A": "You usually read in the garden. Today it is windy, so you are reading inside. Ask your partner what they are doing.",
+      "B": "You usually swim on Fridays. Today you are cooking at home. Describe the change.",
+      "C": "You are looking at the weather. Today is cloudy and cool. Ask about yesterday and what everyone usually does.",
+      "outcome": "Report one usual action, one action happening now and the weather."
+    },
+    "writing": "Write four sentences about today. Describe the weather, what you usually do and what you are doing now. Include one sentence about another person. Use at least four words or phrases from the lesson word bank. You can change names and use invented details.",
+    "checklist": [
+      "My message includes the information in the task.",
+      "I use at least four words or phrases from the word bank.",
+      "I check my verbs, spelling and punctuation."
+    ]
+  },
+  {
+    "lessonId": "course-07",
+    "audio": "Ella: Do you like live music? Max: Yes, I do. Ella: There is a concert on Friday at seven. Would you like to come? Max: I work until seven. Is there another event? Ella: There is a free concert on Saturday at six. Max: Great! Let us meet at five thirty.",
+    "lq": [
+      {
+        "prompt": "What kind of music does Ella ask about?",
+        "options": [
+          "Live music",
+          "Only piano music",
+          "Only violin music"
+        ]
+      },
+      {
+        "prompt": "Why does Max ask about another event instead of accepting the Friday invitation?",
+        "options": [
+          "He hates music",
+          "He works until seven",
+          "He has no ticket"
+        ]
+      },
+      {
+        "prompt": "When do they agree to meet on Saturday?",
+        "options": [
+          "At six",
+          "At seven",
+          "At five thirty"
+        ]
+      }
+    ],
+    "pair": {
+      "task": "Find a music event you both want to attend.",
+      "steps": [
+        "Read your own role card. Choose three words from the word bank.",
+        "Ask and answer the questions. Listen to your partner.",
+        "Agree on the result and report it in two sentences."
+      ],
+      "A": "You love piano music. You are free on Saturday from five. Invite your partner to the library concert at six.",
+      "B": "You like violin music and are free after five. Ask when and where to meet.",
+      "C": "You play the drums. Ask both people about their favourite instruments and help agree on a meeting time.",
+      "outcome": "Name the event and agree on a meeting place and time."
+    },
+    "writing": "Write a short invitation to a music event. Name an instrument, give the day and time, say why it sounds fun and ask your friend to come. Use at least four words or phrases from the lesson word bank. You can change names and use invented details.",
+    "checklist": [
+      "My message includes the information in the task.",
+      "I use at least four words or phrases from the word bank.",
+      "I check my verbs, spelling and punctuation."
+    ]
+  },
+  {
+    "lessonId": "course-08",
+    "audio": "Tourist: Is the museum on the left? Local: No. Go straight to the park, then turn right. The museum is opposite the bookshop. Tourist: Thank you. Assistant: Can I help? Tourist: This blue T-shirt in medium, please. Assistant: Sorry, medium is sold out. We have small.",
+    "lq": [
+      {
+        "prompt": "Which direction comes after the park?",
+        "options": [
+          "Turn right",
+          "Turn left",
+          "Go back"
+        ]
+      },
+      {
+        "prompt": "What is opposite the museum?",
+        "options": [
+          "The bank",
+          "The bookshop",
+          "The hotel"
+        ]
+      },
+      {
+        "prompt": "Which T-shirt size is available?",
+        "options": [
+          "Medium",
+          "Extra large",
+          "Small"
+        ]
+      }
+    ],
+    "pair": {
+      "task": "Give directions to a clothes shop, then ask for a shirt.",
+      "steps": [
+        "Read your own role card. Choose three words from the word bank.",
+        "Ask and answer the questions. Listen to your partner.",
+        "Agree on the result and report it in two sentences."
+      ],
+      "A": "Start at the station. Ask for the way to a shop and then for a shirt in medium.",
+      "B": "Give these directions: straight on, left at the traffic lights, across the bridge. The shop is opposite the bank. Then become the shop assistant.",
+      "C": "You need a small shirt. Ask where the changing rooms are and repeat the directions to check them.",
+      "outcome": "Repeat the route and say which size each customer needs."
+    },
+    "writing": "Write directions from a station to a clothes shop. Include a turn, a bridge or traffic lights, and what is opposite the shop. Add one question for the shop assistant. Use at least four words or phrases from the lesson word bank. You can change names and use invented details.",
+    "checklist": [
+      "My message includes the information in the task.",
+      "I use at least four words or phrases from the word bank.",
+      "I check my verbs, spelling and punctuation."
+    ]
+  },
+  {
+    "lessonId": "course-09",
+    "audio": "I had a strange Saturday. I went to the station at nine, but my train left at eight thirty. I did not go to the coast. I called my cousin and we had lunch near the station. Then I walked home. It was a good day after all.",
+    "lq": [
+      {
+        "prompt": "What time did the speaker go to the station?",
+        "options": [
+          "At nine",
+          "At eight thirty",
+          "At ten"
+        ]
+      },
+      {
+        "prompt": "Why did the speaker not go to the coast?",
+        "options": [
+          "The café was closed",
+          "The train left before nine",
+          "The cousin had no lunch"
+        ]
+      },
+      {
+        "prompt": "Who had lunch with the speaker?",
+        "options": [
+          "The grandmother",
+          "A teacher",
+          "The cousin"
+        ]
+      }
+    ],
+    "pair": {
+      "task": "Tell a partner about a short visit and put the events in order.",
+      "steps": [
+        "Read your own role card. Choose three words from the word bank.",
+        "Ask and answer the questions. Listen to your partner.",
+        "Agree on the result and report it in two sentences."
+      ],
+      "A": "Your cousin came three days ago. Yesterday morning you walked by the river. Last night you watched a film. Tell the story and ask a question.",
+      "B": "Yesterday morning you crossed a bridge and arrived at a museum at eleven. Last night you had dinner at home. Tell your story.",
+      "C": "Ask both speakers what happened first and what they did last night.",
+      "outcome": "Report two past activities and when they happened."
+    },
+    "writing": "Write a four-sentence message about a recent day. Include a visitor or place, two past actions and two past-time phrases. Use at least four words or phrases from the lesson word bank. You can change names and use invented details.",
+    "checklist": [
+      "My message includes the information in the task.",
+      "I use at least four words or phrases from the word bank.",
+      "I check my verbs, spelling and punctuation."
+    ]
+  },
+  {
+    "lessonId": "course-10",
+    "audio": "Before the lesson there were four chairs in the room. Now there are three. The teacher says one chair is in the next room. The red bag is still under the table. Nobody knows why the clock stopped. Maybe the battery is old.",
+    "lq": [
+      {
+        "prompt": "How many chairs are in the room now?",
+        "options": [
+          "Three",
+          "Four",
+          "Two"
+        ]
+      },
+      {
+        "prompt": "Where is the red bag?",
+        "options": [
+          "On the shelf",
+          "Under the table",
+          "In the cupboard"
+        ]
+      },
+      {
+        "prompt": "What is only a guess?",
+        "options": [
+          "A chair is in the next room",
+          "There are three chairs now",
+          "The clock battery is old"
+        ]
+      }
+    ],
+    "pair": {
+      "task": "Describe a room before and after a small change.",
+      "steps": [
+        "Read your own role card. Choose three words from the word bank.",
+        "Ask and answer the questions. Listen to your partner.",
+        "Agree on the result and report it in two sentences."
+      ],
+      "A": "Before: an armchair was behind the table. Now: it is between the table and a shelf. Tell your partner.",
+      "B": "Before: two cups were on the shelf. Now: they are in the cupboard. Tell your partner.",
+      "C": "Ask what changed. Ask about the armchair, shelf, fridge and cupboard.",
+      "outcome": "Describe two changes with before and now."
+    },
+    "writing": "Write four sentences about a room before and now. Describe two objects and their positions. Use was or were at least once. Use at least four words or phrases from the lesson word bank. You can change names and use invented details.",
+    "checklist": [
+      "My message includes the information in the task.",
+      "I use at least four words or phrases from the word bank.",
+      "I check my verbs, spelling and punctuation."
+    ]
+  },
+  {
+    "lessonId": "course-11",
+    "audio": "We have some rice, but we do not have any milk. Please buy two bottles of milk and three apples. Do not buy sugar; there is a full bag at home. The milk is two pounds a bottle, and each apple is one pound.",
+    "lq": [
+      {
+        "prompt": "Which food do they already have?",
+        "options": [
+          "Rice",
+          "Milk",
+          "Apples"
+        ]
+      },
+      {
+        "prompt": "How much milk should the listener buy?",
+        "options": [
+          "Three bottles",
+          "Two bottles",
+          "One bottle"
+        ]
+      },
+      {
+        "prompt": "Which item should not be bought?",
+        "options": [
+          "Milk",
+          "Apples",
+          "Sugar"
+        ]
+      }
+    ],
+    "pair": {
+      "task": "Compare what you have and make one shopping list.",
+      "steps": [
+        "Read your own role card. Choose three words from the word bank.",
+        "Ask and answer the questions. Listen to your partner.",
+        "Agree on the result and report it in two sentences."
+      ],
+      "A": "You have bread, apples and one packet of rice. Ask what your partner has.",
+      "B": "You have bananas and carrots but no milk or water. Ask what to buy.",
+      "C": "Keep the list. Ask how many bottles and how much rice the group needs.",
+      "outcome": "Produce a list of missing items with amounts or containers."
+    },
+    "writing": "Write a shopping message. Say what you already have and list three things to buy. Include an amount and a container. Use at least four words or phrases from the lesson word bank. You can change names and use invented details.",
+    "checklist": [
+      "My message includes the information in the task.",
+      "I use at least four words or phrases from the word bank.",
+      "I check my verbs, spelling and punctuation."
+    ]
+  },
+  {
+    "lessonId": "course-12",
+    "audio": "We are going to meet at the station at ten. Then we are going to visit the museum. Oh, I have a new message: the museum is closed today. Let us go to the park first and have lunch at twelve. The boat trip at two is still available.",
+    "lq": [
+      {
+        "prompt": "Where are they going to meet?",
+        "options": [
+          "At the station",
+          "At the museum",
+          "At the park"
+        ]
+      },
+      {
+        "prompt": "Why does the plan change?",
+        "options": [
+          "The station is closed",
+          "The museum is closed",
+          "The boat is full"
+        ]
+      },
+      {
+        "prompt": "What is still available at two?",
+        "options": [
+          "The museum tour",
+          "Lunch",
+          "The boat trip"
+        ]
+      }
+    ],
+    "pair": {
+      "task": "Plan a day with two places to visit and a lunch stop.",
+      "steps": [
+        "Read your own role card. Choose three words from the word bank.",
+        "Ask and answer the questions. Listen to your partner.",
+        "Agree on the result and report it in two sentences."
+      ],
+      "A": "You want to visit an art gallery in the morning. Suggest meeting at the railway station at ten.",
+      "B": "You want lunch at the market and a museum visit in the afternoon. The castle is closed.",
+      "C": "Ask which tickets to book and whether the group wants to rent bikes.",
+      "outcome": "Agree on a meeting point, two visits and a lunch stop."
+    },
+    "writing": "Write a short day-out plan. Give the meeting place, two places you are going to visit and one thing to book or rent. Use at least four words or phrases from the lesson word bank. You can change names and use invented details.",
+    "checklist": [
+      "My message includes the information in the task.",
+      "I use at least four words or phrases from the word bank.",
+      "I check my verbs, spelling and punctuation."
+    ]
+  },
+  {
+    "lessonId": "course-13",
+    "audio": "I want to understand English times. I need to practise listening, not just looking at word lists. Every evening at seven I listen to three short messages and write the times. On Friday I ask my partner to give me a new message. I can also use paper if my phone is not working.",
+    "lq": [
+      {
+        "prompt": "What does the speaker want to understand?",
+        "options": [
+          "English times",
+          "Food names",
+          "Countries"
+        ]
+      },
+      {
+        "prompt": "What does the speaker do after listening?",
+        "options": [
+          "Only look at word lists",
+          "Write the times",
+          "Take photos of the phone"
+        ]
+      },
+      {
+        "prompt": "What can replace a phone?",
+        "options": [
+          "A train ticket",
+          "A camera",
+          "Paper"
+        ]
+      }
+    ],
+    "pair": {
+      "task": "Choose a small English goal and a way to practise it.",
+      "steps": [
+        "Read your own role card. Choose three words from the word bank.",
+        "Ask and answer the questions. Listen to your partner.",
+        "Agree on the result and report it in two sentences."
+      ],
+      "A": "You want to ask questions politely. Choose three phrases and ask your partner to practise.",
+      "B": "You want to remember times in English. Ask your partner to say three times for you to write.",
+      "C": "Ask what each person needs to learn and suggest a plan that also works without an app.",
+      "outcome": "Agree on what to practise, when and how to check it."
+    },
+    "writing": "Write a short English-practice plan. Say what you want to learn, what you need to practise and how you will try to remember it. Include an option without a phone. Use at least four words or phrases from the lesson word bank. You can change names and use invented details.",
+    "checklist": [
+      "My message includes the information in the task.",
+      "I use at least four words or phrases from the word bank.",
+      "I check my verbs, spelling and punctuation."
+    ]
+  },
+  {
+    "lessonId": "course-14",
+    "audio": "A: Have you ever tried skiing? B: Yes, I have. A: When did you try it? B: Last winter, with my brother. It was fun, but I fell a lot. A: Have you ever tried snowboarding? B: No, never. I would like to try it next year.",
+    "lq": [
+      {
+        "prompt": "Which experience has the second speaker tried?",
+        "options": [
+          "Skiing",
+          "Snowboarding",
+          "Surfing"
+        ]
+      },
+      {
+        "prompt": "When did the experience happen?",
+        "options": [
+          "Last summer",
+          "Last winter",
+          "Next year"
+        ]
+      },
+      {
+        "prompt": "What has the speaker never tried?",
+        "options": [
+          "Skiing",
+          "Visiting a brother",
+          "Snowboarding"
+        ]
+      }
+    ],
+    "pair": {
+      "task": "Find one experience you share and ask when it happened.",
+      "steps": [
+        "Read your own role card. Choose three words from the word bank.",
+        "Ask and answer the questions. Listen to your partner.",
+        "Agree on the result and report it in two sentences."
+      ],
+      "A": "You have been to Italy and eaten Italian food. You went last year. Ask your partner about food or travel.",
+      "B": "You have spoken English with visitors and sung in a school concert. The concert was in May. Ask your partner a follow-up.",
+      "C": "You have seen a live concert and bought a souvenir. Ask the group which experiences they share.",
+      "outcome": "Report one experience and a past-simple detail about it."
+    },
+    "writing": "Write four or five sentences about some experiences, real or invented. Use have or has plus participles. Give a past-time detail for one finished event. Use at least four words or phrases from the lesson word bank. You can change names and use invented details.",
+    "checklist": [
+      "My message includes the information in the task.",
+      "I use at least four words or phrases from the word bank.",
+      "I check my verbs, spelling and punctuation."
+    ]
+  },
+  {
+    "lessonId": "course-15",
+    "audio": "Announcement: The two o’clock airport bus is cancelled. The next bus leaves at two thirty from stop four. Café assistant: We have no chicken sandwiches today. We have vegetable soup and cheese sandwiches for four pounds. Customer: Soup and water, please. Can you repeat the bus stop? Assistant: Stop four.",
+    "lq": [
+      {
+        "prompt": "Which service is cancelled?",
+        "options": [
+          "The two o'clock airport bus",
+          "The two thirty bus",
+          "The town train"
+        ]
+      },
+      {
+        "prompt": "Which stop does the next bus use?",
+        "options": [
+          "Stop two",
+          "Stop four",
+          "Stop three"
+        ]
+      },
+      {
+        "prompt": "What does the customer finally order?",
+        "options": [
+          "A chicken sandwich",
+          "A cheese sandwich and tea",
+          "Soup and water"
+        ]
+      }
+    ],
+    "pair": {
+      "task": "Order lunch, pay and check transport for the next journey.",
+      "steps": [
+        "Read your own role card. Choose three words from the word bank.",
+        "Ask and answer the questions. Listen to your partner.",
+        "Agree on the result and report it in two sentences."
+      ],
+      "A": "You want soup, a sandwich and still water. Ask to pay by credit card. Then ask about the coach to the airport.",
+      "B": "You are the waiter, then the travel assistant. Offer still or sparkling water. The airport coach leaves at two thirty; the town bus leaves at two.",
+      "C": "You want a sandwich and sparkling water. Ask about the train and compare it with the coach.",
+      "outcome": "Report each order and confirm which transport to take and when."
+    },
+    "writing": "Write a travel message. Say what you order at a café, how you want to pay and which bus, coach or train you need. Add a departure time. Use at least four words or phrases from the lesson word bank. You can change names and use invented details.",
+    "checklist": [
+      "My message includes the information in the task.",
+      "I use at least four words or phrases from the word bank.",
+      "I check my verbs, spelling and punctuation."
+    ]
+  }
+]

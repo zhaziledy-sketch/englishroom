@@ -1,0 +1,6 @@
+'use client';
+import type {SpeakingRecording} from '@/lib/speaking-recordings';
+import {textbookForLesson} from '@/lib/textbook-alignment';
+import {useEffect,useState} from 'react';
+export function SkillFocus({lessonId,skill}:{lessonId:string;skill:'Speaking'|'Listening'|'Writing'}){return <div className="skill-focus"><b>{skill} · linked to your textbook</b><p>{textbookForLesson(lessonId).map(u=>u.code+' · '+u.title).join(' / ')}</p></div>}
+export function SavedOldSpeaking({lessonId}:{lessonId:string}){const [saved,setSaved]=useState<SpeakingRecording[]>([]);useEffect(()=>{fetch('/api/speaking?lesson='+lessonId,{cache:'no-store'}).then(r=>r.json()).then((j:any)=>setSaved((j.recordings??[]).filter((r:SpeakingRecording)=>r.taskId==='conversation'))).catch(()=>{})},[lessonId]);if(!saved.length)return null;return <details className="c-history"><summary>Recordings from the earlier speaking task · {saved.length}</summary><p>These recordings were saved before the textbook task was updated.</p>{saved.map(r=><div key={r.id}><p>{new Date(r.created).toLocaleString('en-GB')} · role {r.role}</p><audio controls preload="none" src={'/api/speaking?lesson='+lessonId+'&id='+r.id}/><a href={'/api/speaking?lesson='+lessonId+'&id='+r.id+'&download=1'}>Download earlier recording</a></div>)}</details>}

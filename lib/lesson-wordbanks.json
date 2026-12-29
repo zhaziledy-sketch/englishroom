@@ -1,0 +1,587 @@
+[
+  {
+    "lessonId": "course-01",
+    "groups": [
+      {
+        "title": "People & class",
+        "terms": [
+          "student",
+          "partner",
+          "class",
+          "city",
+          "spell",
+          "nationality",
+          "language",
+          "email address",
+          "number",
+          "friend",
+          "classmate",
+          "neighbour",
+          "hello",
+          "goodbye",
+          "friendly",
+          "shy",
+          "together",
+          "introduce yourself"
+        ]
+      },
+      {
+        "title": "Useful conversation",
+        "terms": [
+          "What's your name?",
+          "I'm from…",
+          "Nice to meet you.",
+          "Sorry, again, please?",
+          "How are you?",
+          "Can you repeat that?"
+        ]
+      }
+    ]
+  },
+  {
+    "lessonId": "course-02",
+    "groups": [
+      {
+        "title": "Objects, colours & size",
+        "terms": [
+          "notebook",
+          "pencil",
+          "keys",
+          "phone",
+          "chair",
+          "classroom",
+          "small",
+          "book",
+          "pen",
+          "eraser",
+          "ruler",
+          "pencil case",
+          "watch",
+          "umbrella",
+          "laptop",
+          "red",
+          "blue",
+          "green",
+          "black",
+          "white"
+        ]
+      },
+      {
+        "title": "Useful instructions",
+        "terms": [
+          "What is it?",
+          "Is this your…?",
+          "These are my…",
+          "Please open your book."
+        ]
+      }
+    ]
+  },
+  {
+    "lessonId": "course-03",
+    "groups": [
+      {
+        "title": "Hotel & café",
+        "terms": [
+          "reservation",
+          "receptionist",
+          "room number",
+          "check in",
+          "order",
+          "milk",
+          "black coffee",
+          "pound",
+          "hotel",
+          "passport",
+          "guest",
+          "night",
+          "breakfast",
+          "included",
+          "floor",
+          "key card",
+          "check out",
+          "café",
+          "customer",
+          "barista"
+        ]
+      },
+      {
+        "title": "Useful service language",
+        "terms": [
+          "I have a reservation.",
+          "Can you repeat that?",
+          "have it here",
+          "bill"
+        ]
+      }
+    ]
+  },
+  {
+    "lessonId": "course-04",
+    "groups": [
+      {
+        "title": "Jobs & workplaces",
+        "terms": [
+          "job",
+          "office",
+          "hospital",
+          "workplace",
+          "school",
+          "restaurant",
+          "shop",
+          "factory",
+          "farm",
+          "doctor",
+          "dentist",
+          "driver",
+          "manager",
+          "police officer",
+          "farmer",
+          "colleague",
+          "boss",
+          "uniform",
+          "busy",
+          "day off"
+        ]
+      },
+      {
+        "title": "Useful work language",
+        "terms": [
+          "What do you do?",
+          "Where do you work?",
+          "What time do you start?",
+          "finish work"
+        ]
+      }
+    ]
+  },
+  {
+    "lessonId": "course-05",
+    "groups": [
+      {
+        "title": "Family & daily life",
+        "terms": [
+          "family",
+          "mother",
+          "father",
+          "sister",
+          "brother",
+          "parents",
+          "husband",
+          "wife",
+          "child",
+          "wake up",
+          "take a shower",
+          "brush your teeth",
+          "leave home",
+          "go to class",
+          "have dinner",
+          "get home",
+          "go to bed",
+          "always",
+          "every day",
+          "once a week"
+        ]
+      },
+      {
+        "title": "Useful routine language",
+        "terms": [
+          "What time do you…?",
+          "in the evening",
+          "after class",
+          "on Fridays"
+        ]
+      }
+    ]
+  },
+  {
+    "lessonId": "course-06",
+    "groups": [
+      {
+        "title": "Actions & weather",
+        "terms": [
+          "clean",
+          "wash",
+          "study",
+          "write",
+          "listen",
+          "talk",
+          "walk",
+          "run",
+          "dance",
+          "sing",
+          "sleep",
+          "wear",
+          "rain",
+          "snow",
+          "weather",
+          "park",
+          "today",
+          "now",
+          "at the moment",
+          "right now"
+        ]
+      },
+      {
+        "title": "Useful action language",
+        "terms": [
+          "What are you doing?",
+          "I'm working…",
+          "She isn't sleeping.",
+          "It's raining."
+        ]
+      }
+    ]
+  },
+  {
+    "lessonId": "course-07",
+    "groups": [
+      {
+        "title": "Music, dates & free time",
+        "terms": [
+          "invite",
+          "concert",
+          "live music",
+          "event",
+          "free",
+          "outside",
+          "hobby",
+          "free time",
+          "band",
+          "singer",
+          "song",
+          "dancing",
+          "reading",
+          "interesting",
+          "boring",
+          "available",
+          "ticket",
+          "quarter to ten"
+        ]
+      },
+      {
+        "title": "Useful invitations",
+        "terms": [
+          "Do you like…?",
+          "Would you like to come?",
+          "When is it?",
+          "Let's go together.",
+          "Sounds good.",
+          "Sorry, I can't."
+        ]
+      }
+    ]
+  },
+  {
+    "lessonId": "course-08",
+    "groups": [
+      {
+        "title": "Clothes & places in town",
+        "terms": [
+          "map",
+          "street",
+          "road",
+          "corner",
+          "crossing",
+          "bank",
+          "post office",
+          "pharmacy",
+          "supermarket",
+          "clothes shop",
+          "entrance",
+          "exit",
+          "T-shirt",
+          "shirt",
+          "trousers",
+          "shoes",
+          "large",
+          "size",
+          "near",
+          "far"
+        ]
+      },
+      {
+        "title": "Useful shop & direction phrases",
+        "terms": [
+          "How do I get to…?",
+          "Do you have it in…?",
+          "Can I try it on?",
+          "How much is it?"
+        ]
+      }
+    ]
+  },
+  {
+    "lessonId": "course-09",
+    "groups": [
+      {
+        "title": "Past events & feelings",
+        "terms": [
+          "yesterday",
+          "last weekend",
+          "ago",
+          "then",
+          "after that",
+          "finally",
+          "was",
+          "were",
+          "had",
+          "went",
+          "saw",
+          "ate",
+          "bought",
+          "visited",
+          "walked",
+          "called",
+          "watched",
+          "missed",
+          "tired",
+          "happy"
+        ]
+      },
+      {
+        "title": "Useful story language",
+        "terms": [
+          "Did you go…?",
+          "Where were you?",
+          "I didn't…",
+          "What was it like?"
+        ]
+      }
+    ]
+  },
+  {
+    "lessonId": "course-10",
+    "groups": [
+      {
+        "title": "Rooms, furniture & position",
+        "terms": [
+          "room",
+          "house",
+          "flat",
+          "living room",
+          "bedroom",
+          "bathroom",
+          "kitchen",
+          "hall",
+          "stairs",
+          "desk",
+          "window",
+          "lamp",
+          "bed",
+          "sofa",
+          "wardrobe",
+          "curtains",
+          "mirror",
+          "wall",
+          "under",
+          "above"
+        ]
+      },
+      {
+        "title": "Useful room language",
+        "terms": [
+          "There was…",
+          "There were…",
+          "What changed?",
+          "Maybe…"
+        ]
+      }
+    ]
+  },
+  {
+    "lessonId": "course-11",
+    "groups": [
+      {
+        "title": "Food, containers & prices",
+        "terms": [
+          "shopping list",
+          "sugar",
+          "orange",
+          "potato",
+          "tomato",
+          "onion",
+          "egg",
+          "cheese",
+          "butter",
+          "yogurt",
+          "fish",
+          "meat",
+          "chicken",
+          "pasta",
+          "juice",
+          "loaf",
+          "kilogram",
+          "litre",
+          "price",
+          "cheap"
+        ]
+      },
+      {
+        "title": "Useful quantity language",
+        "terms": [
+          "How many…?",
+          "How much…?",
+          "We need some…",
+          "We don't have any…"
+        ]
+      }
+    ]
+  },
+  {
+    "lessonId": "course-12",
+    "groups": [
+      {
+        "title": "Trips, plans & travel",
+        "terms": [
+          "day out",
+          "plan",
+          "boat trip",
+          "tomorrow",
+          "next week",
+          "Saturday",
+          "Sunday",
+          "meeting point",
+          "timetable",
+          "opening hours",
+          "closing time",
+          "booking",
+          "ticket",
+          "return ticket",
+          "single ticket",
+          "bus",
+          "train",
+          "on foot",
+          "backpack",
+          "weather forecast"
+        ]
+      },
+      {
+        "title": "Useful planning language",
+        "terms": [
+          "We're going to…",
+          "What are you going to do?",
+          "It opens at…",
+          "We can't go because…"
+        ]
+      }
+    ]
+  },
+  {
+    "lessonId": "course-13",
+    "groups": [
+      {
+        "title": "Learning, communication & phones",
+        "terms": [
+          "practise",
+          "clearly",
+          "dialogue",
+          "phrase",
+          "aloud",
+          "repeat",
+          "word list",
+          "word",
+          "sentence",
+          "question",
+          "answer",
+          "pronunciation",
+          "vocabulary",
+          "grammar",
+          "meaning",
+          "mistake",
+          "feedback",
+          "recording",
+          "notes",
+          "app"
+        ]
+      },
+      {
+        "title": "Useful learning language",
+        "terms": [
+          "I want to learn…",
+          "I need to practise…",
+          "for five minutes",
+          "Can we practise together?"
+        ]
+      }
+    ]
+  },
+  {
+    "lessonId": "course-14",
+    "groups": [
+      {
+        "title": "Films, interviews & experiences",
+        "terms": [
+          "film",
+          "cinema",
+          "ticket",
+          "experience",
+          "ever",
+          "never",
+          "tried",
+          "last year",
+          "travel",
+          "abroad",
+          "trip",
+          "holiday",
+          "souvenir",
+          "beautiful",
+          "exciting",
+          "unusual",
+          "singer",
+          "song",
+          "concert",
+          "festival"
+        ]
+      },
+      {
+        "title": "Useful interview language",
+        "terms": [
+          "Have you ever…?",
+          "I've never tried…",
+          "When did you go?",
+          "What was it like?"
+        ]
+      }
+    ]
+  },
+  {
+    "lessonId": "course-15",
+    "groups": [
+      {
+        "title": "Meals, payment & transport",
+        "terms": [
+          "menu",
+          "vegetarian",
+          "salad",
+          "pasta",
+          "chicken",
+          "fish",
+          "vegetables",
+          "still water",
+          "sparkling water",
+          "allergy",
+          "nuts",
+          "bill",
+          "cash",
+          "card",
+          "change",
+          "bus stop",
+          "passenger",
+          "departure",
+          "delayed",
+          "destination"
+        ]
+      },
+      {
+        "title": "Useful journey language",
+        "terms": [
+          "Could I have…?",
+          "Is there a vegetarian option?",
+          "What time does it leave?",
+          "get off"
+        ]
+      }
+    ]
+  }
+]

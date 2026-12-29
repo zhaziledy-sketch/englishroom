@@ -1,0 +1,3 @@
+// A single INSERT reserves a slot atomically before any paid provider call.
+export const reserveFullWriting=`INSERT INTO full_writing_checks(id,student_id,lesson_id,text,status,created,updated) SELECT ?,?,?,?,'pending',?,? WHERE (SELECT COUNT(*) FROM full_writing_checks WHERE student_id=? AND lesson_id=? AND (status='succeeded' OR (status='pending' AND updated>?)))<5 AND (SELECT COUNT(*) FROM full_writing_checks WHERE student_id=? AND created>?)<2`;
+export const fullWritingRows='SELECT id,lesson_id,text,status,result,created FROM full_writing_checks WHERE student_id=? AND lesson_id=? AND status=\'succeeded\' ORDER BY created';

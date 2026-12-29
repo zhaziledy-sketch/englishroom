@@ -1,0 +1,755 @@
+[
+  {
+    "lessonId": "course-01",
+    "title": "The New Student with Four Names",
+    "genre": "A classroom comedy",
+    "text": "It is the first day of English Club. Dana puts four name cards on one desk. A new student looks worried. ‘Are you four people?’ he asks. ‘No, **I am one person**,’ Dana says. ‘These are my friends’ cards.’ Omar is the club organiser. **His card** is beside the door, but he is in the wrong classroom. Aida is the photographer. Her camera is ready, but her name card says ‘Teacher’. ‘**I am not the teacher**,’ she laughs. The real teacher arrives with a fifth card. It says ‘Visitor’. ‘We are all visitors on the first day,’ she says. Dana introduces everyone again. This time each person takes one card. The new student smiles. ‘Good. Now I only need to remember three names, not a whole football team.’ Omar finally finds the room. ‘Is this English Club?’ ‘Yes, it is. You are the organiser!’ everyone replies.",
+    "words": [
+      {
+        "term": "organiser",
+        "meaning": "a person who plans an event"
+      },
+      {
+        "term": "visitor",
+        "meaning": "a person coming to a place"
+      },
+      {
+        "term": "introduce",
+        "meaning": "to tell people someone’s name"
+      }
+    ],
+    "sourceTitle": "Starting your group project",
+    "url": "https://library.leeds.ac.uk/info/1401/academic-skills/110/group-work",
+    "publisher": "University of Leeds Library",
+    "authorsUrl": "https://library.leeds.ac.uk/info/1401/academic-skills/110/group-work",
+    "accessed": "2026-12-22",
+    "license": "",
+    "licenseUrl": "",
+    "note": "Original fictional story by English Room, inspired by the topic of the linked background article. Characters, dialogue and comic events are invented; this is not a quotation from that article.",
+    "taskIds": [
+      "reading-adventure-01-v1-title",
+      "reading-adventure-01-v1-vocabulary",
+      "reading-adventure-01-v1-1"
+    ],
+    "grammarFocus": [
+      {
+        "topicId": "grammar-1a-v1",
+        "code": "1A",
+        "title": "Be: positive forms and subject pronouns",
+        "example": "I am one person"
+      },
+      {
+        "topicId": "grammar-1b-v1",
+        "code": "1B",
+        "title": "Be: negatives and questions",
+        "example": "I am not the teacher"
+      },
+      {
+        "topicId": "grammar-1c-v1",
+        "code": "1C",
+        "title": "Possessive adjectives",
+        "example": "His card"
+      }
+    ],
+    "reaction": "Introduce a character with a different name and one funny problem."
+  },
+  {
+    "lessonId": "course-02",
+    "title": "The Case of the Travelling Backpack",
+    "genre": "A lost-property mystery",
+    "text": "After a campus film night, three students visit the lost-property desk. On the table are a large green backpack, **an umbrella** and two **small blue headphones**. ‘Whose backpack is this?’ asks the assistant. ‘It is Ben’s backpack,’ says Aida. ‘His name is inside.’ Ben opens it. There is a red scarf, a sandwich and a photograph of a white cat. ‘The bag is mine, but the scarf isn’t,’ he says. Jo reads the scarf’s label. It says ‘Milo’. ‘That is my cat’s name!’ she laughs. Her cat sometimes sleeps in Ben’s open bag. The headphones are Aida’s, and the umbrella is Jo’s. ‘**Let’s check** the sandwich,’ says Ben. The assistant shakes her head. ‘Take your things. Leave the sandwich in its box.’ Ben goes home without lunch, but with an excellent story. Milo is waiting beside the empty food bowl.",
+    "words": [
+      {
+        "term": "label",
+        "meaning": "a small piece of paper or cloth giving information"
+      },
+      {
+        "term": "scarf",
+        "meaning": "clothing worn around the neck"
+      },
+      {
+        "term": "assistant",
+        "meaning": "a person who helps customers"
+      }
+    ],
+    "sourceTitle": "Lost and found",
+    "url": "https://en.wikipedia.org/wiki/Lost_and_found",
+    "publisher": "Wikipedia contributors",
+    "authorsUrl": "https://en.wikipedia.org/w/index.php?title=Lost_and_found&action=history",
+    "accessed": "2026-12-22",
+    "license": "",
+    "licenseUrl": "",
+    "note": "Original fictional story by English Room, inspired by the topic of the linked background article. Characters, dialogue and comic events are invented; this is not a quotation from that article.",
+    "taskIds": [
+      "reading-adventure-02-v1-summary",
+      "reading-adventure-02-v1-2",
+      "reading-adventure-02-v1-1"
+    ],
+    "grammarFocus": [
+      {
+        "topicId": "grammar-2a-v1",
+        "code": "2A",
+        "title": "A/an and singular/plural nouns",
+        "example": "an umbrella"
+      },
+      {
+        "topicId": "grammar-2b-v1",
+        "code": "2B",
+        "title": "Adjectives",
+        "example": "small blue headphones"
+      },
+      {
+        "topicId": "grammar-2c-v1",
+        "code": "2C",
+        "title": "Imperatives and let's",
+        "example": "Let’s check"
+      }
+    ],
+    "reaction": "Write a two-sentence lost-property notice for a surprising object."
+  },
+  {
+    "lessonId": "course-03",
+    "title": "The Hotel That Needed a Freezer",
+    "genre": "A travel mishap",
+    "text": "Maya books a room in an ice hotel. At reception she asks, ‘Can I have a warm room, please?’ The receptionist smiles. ‘You can have a warm sleeping bag. The room is made of ice.’ Maya looks at the ice chairs and ice sculptures. ‘Can I take a chair home?’ ‘No, you can’t. It won’t survive the journey.’ First Maya checks in. Next she puts her backpack in the room. Then she visits the café and orders hot tea. ‘Is the cup made of ice too?’ she asks. ‘No. Does your tea need a little milk?’ Maya relaxes. That night she sleeps in the special bag and feels comfortable. In the morning she sends her friend a photograph of the room. Her friend replies, ‘Beautiful! Bring me a souvenir.’ Maya looks at the ice chair again. Perhaps a photograph is the best souvenir after all.",
+    "words": [
+      {
+        "term": "souvenir",
+        "meaning": "something kept to remember a place"
+      },
+      {
+        "term": "reception",
+        "meaning": "the place where hotel guests arrive"
+      },
+      {
+        "term": "comfortable",
+        "meaning": "feeling physically relaxed"
+      }
+    ],
+    "sourceTitle": "Ice hotel",
+    "url": "https://en.wikipedia.org/wiki/Ice_hotel",
+    "publisher": "Wikipedia contributors",
+    "authorsUrl": "https://en.wikipedia.org/w/index.php?title=Ice_hotel&action=history",
+    "accessed": "2026-12-22",
+    "license": "",
+    "licenseUrl": "",
+    "note": "Original fictional story by English Room, inspired by the topic of the linked background article. Characters, dialogue and comic events are invented; this is not a quotation from that article.",
+    "taskIds": [
+      "reading-adventure-03-v1-title",
+      "reading-adventure-03-v1-1",
+      "reading-adventure-03-v1-2"
+    ],
+    "grammarFocus": [],
+    "reaction": "Choose a souvenir Maya can take home and explain why."
+  },
+  {
+    "lessonId": "course-04",
+    "title": "A Penguin with a Timetable",
+    "genre": "A day at work",
+    "text": "Lina works at a small zoo. **She prepares food** and cleans the penguins’ area. She does not feed them sandwiches. Her colleague Omar answers visitors’ questions. ‘**Do penguins have a timetable?**’ a child asks. ‘They know when lunch arrives,’ Omar replies. One morning, a penguin called Pip stands beside the gate with a piece of paper. It is Lina’s timetable. ‘**Where does Pip find these things?**’ she asks. Nobody knows. Lina takes the paper, but Pip follows her. She stops; he stops. She walks; he walks. At twelve, Lina checks the timetable. ‘Ah! What time does lunch start? Twelve!’ She gets the penguins’ food. Pip returns happily to the others. The visitors clap. Omar writes a new job title on his notebook: ‘Pip, assistant manager’. Lina adds one more rule: keep important papers away from curious penguins.",
+    "words": [
+      {
+        "term": "colleague",
+        "meaning": "a person you work with"
+      },
+      {
+        "term": "curious",
+        "meaning": "wanting to know more"
+      },
+      {
+        "term": "gate",
+        "meaning": "a door in a fence"
+      }
+    ],
+    "sourceTitle": "Zookeeper",
+    "url": "https://en.wikipedia.org/wiki/Zookeeper",
+    "publisher": "Wikipedia contributors",
+    "authorsUrl": "https://en.wikipedia.org/w/index.php?title=Zookeeper&action=history",
+    "accessed": "2026-12-22",
+    "license": "",
+    "licenseUrl": "",
+    "note": "Original fictional story by English Room, inspired by the topic of the linked background article. Characters, dialogue and comic events are invented; this is not a quotation from that article.",
+    "taskIds": [
+      "reading-adventure-04-v1-summary",
+      "reading-adventure-04-v1-1",
+      "reading-adventure-04-v1-2"
+    ],
+    "grammarFocus": [
+      {
+        "topicId": "grammar-3a-v1",
+        "code": "3A",
+        "title": "Present simple: positive and negative",
+        "example": "She prepares food"
+      },
+      {
+        "topicId": "grammar-3b-v1",
+        "code": "3B",
+        "title": "Present simple: questions and short answers",
+        "example": "Do penguins have a timetable?"
+      },
+      {
+        "topicId": "grammar-3c-v1",
+        "code": "3C",
+        "title": "Word order in questions",
+        "example": "Where does Pip find these things?"
+      }
+    ],
+    "reaction": "Invent an unusual job title for an animal and describe one duty."
+  },
+  {
+    "lessonId": "course-05",
+    "title": "The Bicycle and the Monday Routine",
+    "genre": "A routine with a surprise",
+    "text": "Amina usually rides her bicycle to college. On Mondays she has English at nine. **She always leaves** home **at eight thirty** and often meets Ben at the library. **Amina’s brother**, Ben, knows her weekly routine. One Tuesday she cannot find her bicycle. She looks in the garden, behind the house and beside the gate. Nothing. ‘Where is it?’ she asks Ben on the phone. Ben checks their family planner. Every Monday, Amina rides to college in the morning. After class, she often takes the bus home with her cousin. Her bicycle stays at college. ‘It is probably still at college,’ Ben says. Amina takes the bus there. Her bicycle is waiting beside the library. It even has a dry seat under the roof. ‘You remember my routine,’ she tells Ben. At home, she puts a note on the door: ‘Check the planner. Remember your bicycle!’",
+    "words": [
+      {
+        "term": "roof",
+        "meaning": "the top covering of a building"
+      },
+      {
+        "term": "seat",
+        "meaning": "the part of a bicycle you sit on"
+      },
+      {
+        "term": "probably",
+        "meaning": "used when something is likely but not certain"
+      }
+    ],
+    "sourceTitle": "Bicycle",
+    "url": "https://en.wikipedia.org/wiki/Bicycle",
+    "publisher": "Wikipedia contributors",
+    "authorsUrl": "https://en.wikipedia.org/w/index.php?title=Bicycle&action=history",
+    "accessed": "2026-12-22",
+    "license": "",
+    "licenseUrl": "",
+    "note": "Original fictional story by English Room, inspired by the topic of the linked background article. Characters, dialogue and comic events are invented; this is not a quotation from that article.",
+    "taskIds": [
+      "reading-adventure-05-v2-title",
+      "reading-adventure-05-v2-2",
+      "reading-adventure-05-v2-1"
+    ],
+    "grammarFocus": [
+      {
+        "topicId": "grammar-4a-v1",
+        "code": "4A",
+        "title": "Possessive 's and Whose…?",
+        "example": "Amina’s brother"
+      },
+      {
+        "topicId": "grammar-4b-v1",
+        "code": "4B",
+        "title": "In, on, at and to",
+        "example": "at eight thirty"
+      },
+      {
+        "topicId": "grammar-4c-v1",
+        "code": "4C",
+        "title": "Frequency adverbs and expressions",
+        "example": "She always leaves"
+      }
+    ],
+    "reaction": "Tell a partner about a small thing you sometimes forget."
+  },
+  {
+    "lessonId": "course-06",
+    "title": "Two Summers in One Call",
+    "genre": "A weather misunderstanding",
+    "text": "Noor and her cousin Ella have a video call every Sunday. Noor lives in the north of the world, and Ella lives in Australia. Noor usually wears a light shirt in July. Today **she is sitting** beside an open window. ‘I am making a cold drink,’ she says. Ella is wearing a thick jumper and holding hot chocolate. ‘Are you ill?’ Noor asks. ‘No. It is winter here!’ Ella shows her the garden. It is cloudy, and the trees are moving in the wind. ‘But it is summer,’ Noor says. ‘It is summer where you are,’ Ella replies. The cousins laugh. **Noor normally talks about her sunny walks; today she is learning** something about seasons. They plan their next call. ‘Bring your drink,’ says Ella. ‘Mine will be hot, and yours will be cold. Our cups can have different weather too.’ Noor says, ‘**I can swim**, but Ella can play the guitar.’",
+    "words": [
+      {
+        "term": "jumper",
+        "meaning": "a warm piece of clothing for the upper body"
+      },
+      {
+        "term": "season",
+        "meaning": "a part of the year such as summer or winter"
+      },
+      {
+        "term": "cousin",
+        "meaning": "the child of your aunt or uncle"
+      }
+    ],
+    "sourceTitle": "Season",
+    "url": "https://en.wikipedia.org/wiki/Season",
+    "publisher": "Wikipedia contributors",
+    "authorsUrl": "https://en.wikipedia.org/w/index.php?title=Season&action=history",
+    "accessed": "2026-12-22",
+    "license": "",
+    "licenseUrl": "",
+    "note": "Original fictional story by English Room, inspired by the topic of the linked background article. Characters, dialogue and comic events are invented; this is not a quotation from that article.",
+    "taskIds": [
+      "reading-adventure-06-v1-summary",
+      "reading-adventure-06-v1-vocabulary",
+      "reading-adventure-06-v1-2"
+    ],
+    "grammarFocus": [
+      {
+        "topicId": "grammar-5a-v1",
+        "code": "5A",
+        "title": "Can and can't",
+        "example": "I can swim"
+      },
+      {
+        "topicId": "grammar-5b-v1",
+        "code": "5B",
+        "title": "Present continuous",
+        "example": "she is sitting"
+      },
+      {
+        "topicId": "grammar-5c-v1",
+        "code": "5C",
+        "title": "Present simple or present continuous?",
+        "example": "Noor normally talks about her sunny walks; today she is learning"
+      }
+    ],
+    "reaction": "Describe what both cousins are doing now, then compare their usual weather."
+  },
+  {
+    "lessonId": "course-07",
+    "title": "The Smallest Band on Campus",
+    "genre": "An invitation story",
+    "text": "Ada **loves playing** the ukulele. Tom likes singing, but he does not like singing alone. First Ada sends him an invitation to a free campus concert. ‘Come and listen to us,’ she writes. Tom thinks ‘us’ means a large band. Next he arrives with four friends and a huge bag of snacks. Finally he sees the stage: there is Ada, one ukulele and a very small microphone. ‘Where is the band?’ he asks. Ada gives him another microphone. ‘Here. You and me.’ Tom looks at his friends. They **wave at him**. He takes a deep breath and begins. Ada plays, and the friends sing with them. Soon other students join in. After the song, Tom asks Ada, ‘Who is “us” in your message?’ She smiles. ‘I mean you and me. I hope you want to join.’ Their band is small, but its first audience is very loud. ‘**Do you like music?**’ Ada asks him. Tom nods.",
+    "words": [
+      {
+        "term": "stage",
+        "meaning": "a place where people perform"
+      },
+      {
+        "term": "audience",
+        "meaning": "the people listening to a performance"
+      },
+      {
+        "term": "invitation",
+        "meaning": "a message asking someone to come"
+      }
+    ],
+    "sourceTitle": "Ukulele",
+    "url": "https://en.wikipedia.org/wiki/Ukulele",
+    "publisher": "Wikipedia contributors",
+    "authorsUrl": "https://en.wikipedia.org/w/index.php?title=Ukulele&action=history",
+    "accessed": "2026-12-22",
+    "license": "",
+    "licenseUrl": "",
+    "note": "Original fictional story by English Room, inspired by the topic of the linked background article. Characters, dialogue and comic events are invented; this is not a quotation from that article.",
+    "taskIds": [
+      "reading-adventure-07-v1-title",
+      "reading-adventure-07-v1-1",
+      "reading-adventure-07-v1-2"
+    ],
+    "grammarFocus": [
+      {
+        "topicId": "grammar-6a-v1",
+        "code": "6A",
+        "title": "Object pronouns",
+        "example": "wave at him"
+      },
+      {
+        "topicId": "grammar-6b-v1",
+        "code": "6B",
+        "title": "Like + verb-ing",
+        "example": "loves playing"
+      },
+      {
+        "topicId": "grammar-6c-v1",
+        "code": "6C",
+        "title": "Be or do?",
+        "example": "Do you like music?"
+      }
+    ],
+    "reaction": "Write a friendly invitation to an event you would enjoy."
+  },
+  {
+    "lessonId": "course-08",
+    "title": "The Underground Shopping Trip",
+    "genre": "A London adventure",
+    "text": "Ali visits London with his friend Jo. He wants to buy a jacket before a university event. He wants to travel on the Underground. ‘Go to the station, then follow the blue line on the map,’ Jo tells him. They get on a train and sit near a window. A few minutes later, Ali points outside. ‘We are above the ground! Is this the wrong train?’ Jo laughs. ‘Not every part of the Underground is underground.’ At the station, they follow signs for a clothes shop. Ali asks the assistant, ‘Do you have this jacket in medium?’ ‘Yes. The changing rooms are downstairs.’ Ali tries on a blue jacket and buys it. Then Jo checks the map for the event. ‘Use the north exit, go straight on and turn left at the bank.’ They take the north exit and arrive on time. Ali sends his brother a message: ‘London’s Underground has sky, and my new jacket has very useful pockets.’",
+    "words": [
+      {
+        "term": "exit",
+        "meaning": "a way out of a building"
+      },
+      {
+        "term": "underground",
+        "meaning": "the railway system in London, also called the Tube"
+      },
+      {
+        "term": "point",
+        "meaning": "to show where something is with your finger"
+      }
+    ],
+    "sourceTitle": "London Underground",
+    "url": "https://en.wikipedia.org/wiki/London_Underground",
+    "publisher": "Wikipedia contributors",
+    "authorsUrl": "https://en.wikipedia.org/w/index.php?title=London_Underground&action=history",
+    "accessed": "2026-12-22",
+    "license": "",
+    "licenseUrl": "",
+    "note": "Original fictional story by English Room, inspired by the topic of the linked background article. Characters, dialogue and comic events are invented; this is not a quotation from that article.",
+    "taskIds": [
+      "reading-adventure-08-v2-summary",
+      "reading-adventure-08-v2-completion",
+      "reading-adventure-08-v2-1"
+    ],
+    "grammarFocus": [],
+    "reaction": "Invent a better name for the Underground and give one reason."
+  },
+  {
+    "lessonId": "course-09",
+    "title": "The Astronaut Who Stayed Upstairs",
+    "genre": "A history-club surprise",
+    "text": "At history club, Ben gives a short talk about Apollo 11. Before the talk, he shows a selfie from a space museum. ‘I was there on Saturday,’ he says. ‘My sister was the photographer.’ ‘**The crew were** Neil Armstrong, Buzz Aldrin and Michael Collins,’ he begins. ‘**They went** towards the Moon in July 1969.’ On his first slide, Ben writes ‘Three moonwalkers’. Aida raises her hand. ‘Did all three astronauts walk on the Moon?’ Ben checks his next slide. Armstrong and Aldrin landed in the lunar module, Eagle. **They collected material** from the surface. Collins stayed in the command module and travelled around the Moon. Ben changes the title to ‘Two moonwalkers and one very important pilot’. ‘So Collins did not go?’ asks Tom. ‘He went to the Moon, but he did not walk on it,’ Aida explains. The students look at the different roles again. Before the club meeting, Ben had one simple story. Now he has a more interesting one: sometimes the person who stays behind still has an essential job.",
+    "words": [
+      {
+        "term": "crew",
+        "meaning": "the people working on a spacecraft"
+      },
+      {
+        "term": "surface",
+        "meaning": "the outside layer of something"
+      },
+      {
+        "term": "essential",
+        "meaning": "very important and necessary"
+      }
+    ],
+    "sourceTitle": "Apollo 11",
+    "url": "https://en.wikipedia.org/wiki/Apollo_11",
+    "publisher": "Wikipedia contributors",
+    "authorsUrl": "https://en.wikipedia.org/w/index.php?title=Apollo_11&action=history",
+    "accessed": "2026-12-22",
+    "license": "",
+    "licenseUrl": "",
+    "note": "Original fictional story by English Room, inspired by the topic of the linked background article. Characters, dialogue and comic events are invented; this is not a quotation from that article.",
+    "taskIds": [
+      "reading-adventure-09-v1-title",
+      "reading-adventure-09-v1-1",
+      "reading-adventure-09-v1-2"
+    ],
+    "grammarFocus": [
+      {
+        "topicId": "grammar-7a-v1",
+        "code": "7A",
+        "title": "Past simple of be: was/were",
+        "example": "The crew were"
+      },
+      {
+        "topicId": "grammar-7b-v1",
+        "code": "7B",
+        "title": "Past simple: regular verbs",
+        "example": "They collected material"
+      },
+      {
+        "topicId": "grammar-7c-v1",
+        "code": "7C",
+        "title": "Past simple: irregular verbs",
+        "example": "They went"
+      }
+    ],
+    "reaction": "Give Ben’s corrected presentation a new title."
+  },
+  {
+    "lessonId": "course-10",
+    "title": "The House with a Missing Bedroom",
+    "genre": "A tiny-home tour",
+    "text": "Maya invites her cousin into her new tiny house. ‘There is a kitchen on the left, and **there are some books** under the stairs,’ she says. Her cousin looks around. ‘There aren’t any doors to the bedrooms.’ ‘That is because there is only one bedroom, above your head.’ He looks up and sees a small bed. Before Maya moved in, **there were two large cupboards** in the house. There was also an old armchair beside the window. Now the armchair is gone, and the table folds against the wall. ‘Where do guests sleep?’ her cousin asks. Maya opens the sofa into a bed. ‘Here.’ He sits down with his coffee, and she begins folding the table. ‘Wait!’ he says. ‘My coffee is still on it!’ Maya stops. A tiny house can have many clever ideas. It still needs enough time for a cup of coffee. ‘**Did you move the armchair?**’ her cousin asks. Maya says yes.",
+    "words": [
+      {
+        "term": "fold",
+        "meaning": "to bend something so it takes less space"
+      },
+      {
+        "term": "cupboard",
+        "meaning": "furniture with doors for storing things"
+      },
+      {
+        "term": "guest",
+        "meaning": "someone visiting or staying in your home"
+      }
+    ],
+    "sourceTitle": "Tiny house movement",
+    "url": "https://en.wikipedia.org/wiki/Tiny_house_movement",
+    "publisher": "Wikipedia contributors",
+    "authorsUrl": "https://en.wikipedia.org/w/index.php?title=Tiny-house_movement&action=history",
+    "accessed": "2026-12-22",
+    "license": "",
+    "licenseUrl": "",
+    "note": "Original fictional story by English Room, inspired by the topic of the linked background article. Characters, dialogue and comic events are invented; this is not a quotation from that article.",
+    "taskIds": [
+      "reading-adventure-10-v1-summary",
+      "reading-adventure-10-v1-1",
+      "reading-adventure-10-v1-2"
+    ],
+    "grammarFocus": [
+      {
+        "topicId": "grammar-8a-v1",
+        "code": "8A",
+        "title": "Past simple: mixed verb review",
+        "example": "Did you move the armchair?"
+      },
+      {
+        "topicId": "grammar-8b-v1",
+        "code": "8B",
+        "title": "There is/are and some/any",
+        "example": "there are some books"
+      },
+      {
+        "topicId": "grammar-8c-v1",
+        "code": "8C",
+        "title": "There was/were",
+        "example": "there were two large cupboards"
+      }
+    ],
+    "reaction": "Choose one clever piece of furniture for a tiny home and describe it."
+  },
+  {
+    "lessonId": "course-11",
+    "title": "Twenty Apples and One Very Small Car",
+    "genre": "A food-bank challenge",
+    "text": "Our class wants to help a local food bank. Jo makes a shopping list: twenty apples, three bags of rice and six bottles of water. ‘**How much rice** do we need?’ Ben asks. ‘Three bags, not three grains!’ Jo replies. There are **some empty boxes** by the door, but there aren’t any large bags. The class buys everything on the list. Then they reach Ben’s car. It is very small, and his football kit fills the back seat. ‘How many apples can sit in the front?’ he asks. ‘Apples do not need seats,’ says Jo. They put the apples in boxes, move the football kit into Ben’s backpack and place the water safely on the floor. Everything fits. At the food bank, a volunteer thanks them. Ben looks at his car. ‘Next time, I will bring fewer footballs and more boxes.’ Jo compares the prices: a big bag of rice is **cheaper than** three small bags.",
+    "words": [
+      {
+        "term": "volunteer",
+        "meaning": "a person who helps without being paid"
+      },
+      {
+        "term": "grain",
+        "meaning": "one small piece of rice or a similar food"
+      },
+      {
+        "term": "kit",
+        "meaning": "clothes and equipment used for a sport"
+      }
+    ],
+    "sourceTitle": "Food bank",
+    "url": "https://en.wikipedia.org/wiki/Food_bank",
+    "publisher": "Wikipedia contributors",
+    "authorsUrl": "https://en.wikipedia.org/w/index.php?title=Food_bank&action=history",
+    "accessed": "2026-12-22",
+    "license": "",
+    "licenseUrl": "",
+    "note": "Original fictional story by English Room, inspired by the topic of the linked background article. Characters, dialogue and comic events are invented; this is not a quotation from that article.",
+    "taskIds": [
+      "reading-adventure-11-v1-title",
+      "reading-adventure-11-v1-2",
+      "reading-adventure-11-v1-1"
+    ],
+    "grammarFocus": [
+      {
+        "topicId": "grammar-9a-v1",
+        "code": "9A",
+        "title": "Countable/uncountable nouns; a/an, some/any",
+        "example": "some empty boxes"
+      },
+      {
+        "topicId": "grammar-9b-v1",
+        "code": "9B",
+        "title": "Quantifiers: how much, how many and a lot of",
+        "example": "How much rice"
+      },
+      {
+        "topicId": "grammar-9c-v1",
+        "code": "9C",
+        "title": "Comparative adjectives",
+        "example": "cheaper than"
+      }
+    ],
+    "reaction": "Plan three things your class could collect for a community project."
+  },
+  {
+    "lessonId": "course-12",
+    "title": "The Most Punctual Geyser?",
+    "genre": "A day-trip plan",
+    "text": "Lily and Max are planning a visit to Yellowstone National Park. **They are going to see** a geyser called Old Faithful. A geyser sends hot water into the air. ‘It has the best name in the park,’ Max says. ‘Does it keep a diary too?’ First they are going to ask at the visitor centre about the next predicted eruption. Next they are going to walk to the viewing area. Finally they are going to wait and watch. ‘We are not going to ask it to hurry,’ Lily says. In their plan, the early bus is **the cheapest** way to reach their hotel. The later bus is nearly full, so it **is going to be crowded**. Max packs his camera and a notebook. On the first page he writes, ‘Do not confuse a prediction with a promise.’ Lily adds, ‘And do not ask a geyser for its phone number.’",
+    "words": [
+      {
+        "term": "geyser",
+        "meaning": "a natural feature that sends hot water into the air"
+      },
+      {
+        "term": "eruption",
+        "meaning": "a sudden release of hot water, rock or gas"
+      },
+      {
+        "term": "prediction",
+        "meaning": "an idea about what may happen"
+      }
+    ],
+    "sourceTitle": "Yellowstone National Park",
+    "url": "https://en.wikipedia.org/wiki/Yellowstone_National_Park",
+    "publisher": "Wikipedia contributors",
+    "authorsUrl": "https://en.wikipedia.org/w/index.php?title=Yellowstone_National_Park&action=history",
+    "accessed": "2026-12-22",
+    "license": "",
+    "licenseUrl": "",
+    "note": "Original fictional story by English Room, inspired by the topic of the linked background article. Characters, dialogue and comic events are invented; this is not a quotation from that article.",
+    "taskIds": [
+      "reading-adventure-12-v1-summary",
+      "reading-adventure-12-v1-1",
+      "reading-adventure-12-v1-2"
+    ],
+    "grammarFocus": [
+      {
+        "topicId": "grammar-10a-v1",
+        "code": "10A",
+        "title": "Superlative adjectives",
+        "example": "the cheapest"
+      },
+      {
+        "topicId": "grammar-10b-v1",
+        "code": "10B",
+        "title": "Be going to: plans",
+        "example": "They are going to see"
+      },
+      {
+        "topicId": "grammar-10c-v1",
+        "code": "10C",
+        "title": "Be going to: predictions",
+        "example": "is going to be crowded"
+      }
+    ],
+    "reaction": "Write a funny but useful reminder for a day trip."
+  },
+  {
+    "lessonId": "course-13",
+    "title": "The Flashcard in the Fridge",
+    "genre": "A memory trick",
+    "text": "Anna **wants to remember** useful English words. She writes ‘milk’ on a flashcard and puts it beside the fridge. She **reads the card carefully**. Then she turns it over and tries to remember the word before checking the answer. Later she reviews it again. She needs to leave a gap between reviews, not stare at the same answer all evening. Her brother finds another card on the front door. It says ‘keys’. ‘Useful,’ he says. The next morning Anna runs back into the kitchen. ‘I forgot my keys!’ Her brother points at the door. ‘Didn’t the card help?’ Anna laughs. ‘I remembered the English word very well. I forgot the real objects.’ She takes her keys and makes one more card: ‘Learning a word and doing a job are different things.’ This card is much too long for the fridge. Anna also **uses the internet** on her phone, but she likes practising with paper cards too.",
+    "words": [
+      {
+        "term": "flashcard",
+        "meaning": "a study card with a question or word and an answer"
+      },
+      {
+        "term": "review",
+        "meaning": "to study something again"
+      },
+      {
+        "term": "gap",
+        "meaning": "a period of time between things"
+      }
+    ],
+    "sourceTitle": "Spaced repetition",
+    "url": "https://en.wikipedia.org/wiki/Spaced_repetition",
+    "publisher": "Wikipedia contributors",
+    "authorsUrl": "https://en.wikipedia.org/w/index.php?title=Spaced_repetition&action=history",
+    "accessed": "2026-12-22",
+    "license": "",
+    "licenseUrl": "",
+    "note": "Original fictional story by English Room, inspired by the topic of the linked background article. Characters, dialogue and comic events are invented; this is not a quotation from that article.",
+    "taskIds": [
+      "reading-adventure-13-v1-title",
+      "reading-adventure-13-v1-categories",
+      "reading-adventure-13-v1-2"
+    ],
+    "grammarFocus": [
+      {
+        "topicId": "grammar-11a-v1",
+        "code": "11A",
+        "title": "Adverbs: manner and modifiers",
+        "example": "reads the card carefully"
+      },
+      {
+        "topicId": "grammar-11b-v1",
+        "code": "11B",
+        "title": "Verb + to + infinitive",
+        "example": "wants to remember"
+      },
+      {
+        "topicId": "grammar-11c-v1",
+        "code": "11C",
+        "title": "The or no article",
+        "example": "uses the internet"
+      }
+    ],
+    "reaction": "Choose one useful place for a word card and explain your choice."
+  },
+  {
+    "lessonId": "course-14",
+    "title": "A Postcard from the Silk Road",
+    "genre": "A travel-club conversation",
+    "text": "Tara brings a postcard to travel club. It shows a Silk Road city. ‘**I have visited** this city,’ she says. ‘**I went there last summer**.’ Dan looks at the map. ‘Have you travelled along the whole Silk Road?’ Tara laughs. ‘It was a network of routes, not one road with a start sign and a finish sign.’ She has seen old buildings and has spoken to a local guide. Last summer she bought the postcard near a museum. Dan has never visited the city, but he has read about traders who carried goods and shared ideas. ‘Have you tried the local food?’ he asks. ‘Yes, I have. But this postcard does not taste very good.’ Dan looks surprised. Tara turns it over. Her little brother has drawn a huge plate of soup on the back. ‘He thinks every journey should begin with lunch,’ she explains. ‘**Where did you buy the postcard?**’ Dan asks. ‘Near the museum,’ Tara replies.",
+    "words": [
+      {
+        "term": "trader",
+        "meaning": "a person who buys and sells goods"
+      },
+      {
+        "term": "postcard",
+        "meaning": "a card with a picture that people send"
+      },
+      {
+        "term": "guide",
+        "meaning": "a person who gives visitors information"
+      }
+    ],
+    "sourceTitle": "Silk Road",
+    "url": "https://en.wikipedia.org/wiki/Silk_Road",
+    "publisher": "Wikipedia contributors",
+    "authorsUrl": "https://en.wikipedia.org/w/index.php?title=Silk_Road&action=history",
+    "accessed": "2026-12-22",
+    "license": "",
+    "licenseUrl": "",
+    "note": "Original fictional story by English Room, inspired by the topic of the linked background article. Characters, dialogue and comic events are invented; this is not a quotation from that article.",
+    "taskIds": [
+      "reading-adventure-14-v1-summary",
+      "reading-adventure-14-v1-storymap",
+      "reading-adventure-14-v1-1"
+    ],
+    "grammarFocus": [
+      {
+        "topicId": "grammar-12a-v1",
+        "code": "12A",
+        "title": "Present perfect",
+        "example": "I have visited"
+      },
+      {
+        "topicId": "grammar-12b-v1",
+        "code": "12B",
+        "title": "Present perfect or past simple?",
+        "example": "I went there last summer"
+      },
+      {
+        "topicId": "grammar-12c-v1",
+        "code": "12C",
+        "title": "Revision: forming questions",
+        "example": "Where did you buy the postcard?"
+      }
+    ],
+    "reaction": "Design a postcard message using one experience and one finished-time sentence."
+  },
+  {
+    "lessonId": "course-15",
+    "title": "The Mystery of the Extra Sandwich",
+    "genre": "A café-and-bus mystery",
+    "text": "Jo and Sam buy lunch from a street-food stall before a student trip. Jo asks, ‘Could I have soup and still water, please?’ Sam orders a sandwich and tea. ‘How many sandwiches do we need?’ Jo asks. ‘One,’ says Sam. The seller gives them a paper bag, and they walk to the bus stop. ‘What time does the bus leave?’ Sam asks. ‘At two thirty. Which stop does it leave from?’ Jo checks their tickets: stop four. They have ten minutes. Jo opens the bag and finds two sandwiches, tea and water, but no soup. ‘Did you order two sandwiches?’ she asks. ‘No.’ They return to the stall. The seller is holding another bag and laughing. ‘You have my lunch, and I have yours!’ They exchange bags and reach stop four with two minutes to spare. This time Jo checks the food before checking the bus.",
+    "words": [
+      {
+        "term": "stall",
+        "meaning": "a small place where someone sells things"
+      },
+      {
+        "term": "exchange",
+        "meaning": "to give one thing and receive another"
+      },
+      {
+        "term": "still water",
+        "meaning": "water without bubbles"
+      }
+    ],
+    "sourceTitle": "Street food",
+    "url": "https://en.wikipedia.org/wiki/Street_food",
+    "publisher": "Wikipedia contributors",
+    "authorsUrl": "https://en.wikipedia.org/w/index.php?title=Street_food&action=history",
+    "accessed": "2026-12-22",
+    "license": "",
+    "licenseUrl": "",
+    "note": "Original fictional story by English Room, inspired by the topic of the linked background article. Characters, dialogue and comic events are invented; this is not a quotation from that article.",
+    "taskIds": [
+      "reading-adventure-15-v1-title",
+      "reading-adventure-15-v1-1",
+      "reading-adventure-15-v1-2"
+    ],
+    "grammarFocus": [],
+    "reaction": "Write a polite question Jo could ask to check the bag before leaving."
+  }
+]

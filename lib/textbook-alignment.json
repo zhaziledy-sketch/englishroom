@@ -1,0 +1,450 @@
+{
+  "book": "English File Fourth Edition Elementary Student’s Book",
+  "printedContentsPages": [
+    2,
+    3
+  ],
+  "pdfContentsPages": [
+    3,
+    4
+  ],
+  "units": [
+    {
+      "code": "1A",
+      "title": "Welcome to the class",
+      "printedPage": 6,
+      "pdfPage": 7,
+      "lessonId": "course-01",
+      "language": "be: positive; subject pronouns",
+      "vocabulary": "days; numbers 0–20",
+      "activityId": "book-topic-1a-v1"
+    },
+    {
+      "code": "1B",
+      "title": "One world",
+      "printedPage": 8,
+      "pdfPage": 9,
+      "lessonId": "course-01",
+      "language": "be: negatives and questions",
+      "vocabulary": "countries; numbers 21–100",
+      "activityId": "book-topic-1b-v1"
+    },
+    {
+      "code": "1C",
+      "title": "What’s your email?",
+      "printedPage": 10,
+      "pdfPage": 11,
+      "lessonId": "course-01",
+      "language": "possessive adjectives",
+      "vocabulary": "classroom language; alphabet",
+      "activityId": "book-topic-1c-v1"
+    },
+    {
+      "code": "2A",
+      "title": "Are you tidy or untidy?",
+      "printedPage": 14,
+      "pdfPage": 15,
+      "lessonId": "course-02",
+      "language": "singular and plural nouns",
+      "vocabulary": "everyday things; in, on, under",
+      "activityId": "book-topic-2a-v1"
+    },
+    {
+      "code": "2B",
+      "title": "Made in America",
+      "printedPage": 16,
+      "pdfPage": 17,
+      "lessonId": "course-02",
+      "language": "adjectives; adjective–noun order",
+      "vocabulary": "colours; very, really, quite",
+      "activityId": "book-topic-2b-v1"
+    },
+    {
+      "code": "2C",
+      "title": "Slow down!",
+      "printedPage": 18,
+      "pdfPage": 19,
+      "lessonId": "course-02",
+      "language": "imperatives; let’s",
+      "vocabulary": "feelings",
+      "activityId": "book-topic-2c-v1"
+    },
+    {
+      "code": "PE1",
+      "title": "Checking in",
+      "printedPage": 12,
+      "pdfPage": 13,
+      "lessonId": "course-03",
+      "language": "checking in at a hotel",
+      "vocabulary": "hotel facilities; room numbers",
+      "activityId": "book-topic-pe1-v1"
+    },
+    {
+      "code": "PE2",
+      "title": "Buying a coffee",
+      "printedPage": 28,
+      "pdfPage": 29,
+      "lessonId": "course-03",
+      "language": "ordering a drink; telling the time",
+      "vocabulary": "coffee sizes; prices; clock times",
+      "activityId": "book-topic-pe2-v1"
+    },
+    {
+      "code": "3A",
+      "title": "Britain: the good and the bad",
+      "printedPage": 22,
+      "pdfPage": 23,
+      "lessonId": "course-04",
+      "language": "present simple: positive and negative",
+      "vocabulary": "everyday verb phrases",
+      "activityId": "book-topic-3a-v1"
+    },
+    {
+      "code": "3B",
+      "title": "9 to 5",
+      "printedPage": 24,
+      "pdfPage": 25,
+      "lessonId": "course-04",
+      "language": "present simple: questions",
+      "vocabulary": "jobs",
+      "activityId": "book-topic-3b-v1"
+    },
+    {
+      "code": "3C",
+      "title": "Love me, love my dog",
+      "printedPage": 26,
+      "pdfPage": 27,
+      "lessonId": "course-04",
+      "language": "word order in questions",
+      "vocabulary": "question words",
+      "activityId": "book-topic-3c-v1"
+    },
+    {
+      "code": "4A",
+      "title": "Family photos",
+      "printedPage": 30,
+      "pdfPage": 31,
+      "lessonId": "course-05",
+      "language": "possessive ’s; Whose…?",
+      "vocabulary": "family",
+      "activityId": "book-topic-4a-v1"
+    },
+    {
+      "code": "4B",
+      "title": "From morning to night",
+      "printedPage": 32,
+      "pdfPage": 33,
+      "lessonId": "course-05",
+      "language": "prepositions of time and place",
+      "vocabulary": "daily routines",
+      "activityId": "book-topic-4b-v1"
+    },
+    {
+      "code": "4C",
+      "title": "Blue Zones",
+      "printedPage": 34,
+      "pdfPage": 35,
+      "lessonId": "course-05",
+      "language": "frequency adverbs and expressions",
+      "vocabulary": "months; habits",
+      "activityId": "book-topic-4c-v1"
+    },
+    {
+      "code": "5A",
+      "title": "Vote for me!",
+      "printedPage": 38,
+      "pdfPage": 39,
+      "lessonId": "course-06",
+      "language": "can/can’t for ability",
+      "vocabulary": "practical verb phrases",
+      "activityId": "book-topic-5a-v1"
+    },
+    {
+      "code": "5B",
+      "title": "A quiet life?",
+      "printedPage": 40,
+      "pdfPage": 41,
+      "lessonId": "course-06",
+      "language": "present continuous",
+      "vocabulary": "noise and activities",
+      "activityId": "book-topic-5b-v1"
+    },
+    {
+      "code": "5C",
+      "title": "A city for all seasons",
+      "printedPage": 42,
+      "pdfPage": 43,
+      "lessonId": "course-06",
+      "language": "present simple or present continuous",
+      "vocabulary": "weather and seasons",
+      "activityId": "book-topic-5c-v1"
+    },
+    {
+      "code": "6A",
+      "title": "A North African story",
+      "printedPage": 46,
+      "pdfPage": 47,
+      "lessonId": "course-07",
+      "language": "object pronouns",
+      "vocabulary": "people and objects in a story",
+      "activityId": "book-topic-6a-v1"
+    },
+    {
+      "code": "6B",
+      "title": "The third Friday in June",
+      "printedPage": 48,
+      "pdfPage": 49,
+      "lessonId": "course-07",
+      "language": "like + verb-ing",
+      "vocabulary": "dates; ordinal numbers",
+      "activityId": "book-topic-6b-v1"
+    },
+    {
+      "code": "6C",
+      "title": "Making music",
+      "printedPage": 50,
+      "pdfPage": 51,
+      "lessonId": "course-07",
+      "language": "be or do?",
+      "vocabulary": "music; giving opinions",
+      "activityId": "book-topic-6c-v1"
+    },
+    {
+      "code": "PE3",
+      "title": "Buying clothes",
+      "printedPage": 44,
+      "pdfPage": 45,
+      "lessonId": "course-08",
+      "language": "asking for a size; trying on clothes",
+      "vocabulary": "clothes; changing rooms",
+      "activityId": "book-topic-pe3-v1"
+    },
+    {
+      "code": "PE4",
+      "title": "Asking the way",
+      "printedPage": 60,
+      "pdfPage": 61,
+      "lessonId": "course-08",
+      "language": "giving and checking directions",
+      "vocabulary": "left; right; straight on; landmarks",
+      "activityId": "book-topic-pe4-v1"
+    },
+    {
+      "code": "7A",
+      "title": "Selfies",
+      "printedPage": 54,
+      "pdfPage": 55,
+      "lessonId": "course-09",
+      "language": "past simple of be: was/were",
+      "vocabulary": "word formation; people in photos",
+      "activityId": "book-topic-7a-v1"
+    },
+    {
+      "code": "7B",
+      "title": "Wrong name, wrong place",
+      "printedPage": 56,
+      "pdfPage": 57,
+      "lessonId": "course-09",
+      "language": "past simple: regular verbs",
+      "vocabulary": "past-time expressions",
+      "activityId": "book-topic-7b-v1"
+    },
+    {
+      "code": "7C",
+      "title": "Happy New Year?",
+      "printedPage": 58,
+      "pdfPage": 59,
+      "lessonId": "course-09",
+      "language": "past simple: irregular verbs",
+      "vocabulary": "go, have, get",
+      "activityId": "book-topic-7c-v1"
+    },
+    {
+      "code": "8A",
+      "title": "A murder mystery",
+      "printedPage": 62,
+      "pdfPage": 63,
+      "lessonId": "course-10",
+      "language": "past simple: regular and irregular verbs",
+      "vocabulary": "irregular verbs; evidence",
+      "activityId": "book-topic-8a-v1"
+    },
+    {
+      "code": "8B",
+      "title": "A house with a history",
+      "printedPage": 64,
+      "pdfPage": 65,
+      "lessonId": "course-10",
+      "language": "there is/are; some/any",
+      "vocabulary": "rooms and furniture",
+      "activityId": "book-topic-8b-v1"
+    },
+    {
+      "code": "8C",
+      "title": "Room 333",
+      "printedPage": 66,
+      "pdfPage": 67,
+      "lessonId": "course-10",
+      "language": "there was/were",
+      "vocabulary": "positions and movement",
+      "activityId": "book-topic-8c-v1"
+    },
+    {
+      "code": "9A",
+      "title": "#mydinnerlastnight",
+      "printedPage": 70,
+      "pdfPage": 71,
+      "lessonId": "course-11",
+      "language": "countable/uncountable nouns; a/an; some/any",
+      "vocabulary": "food and drink",
+      "activityId": "book-topic-9a-v1"
+    },
+    {
+      "code": "9B",
+      "title": "White gold",
+      "printedPage": 72,
+      "pdfPage": 73,
+      "lessonId": "course-11",
+      "language": "how much/many; a lot of",
+      "vocabulary": "food containers",
+      "activityId": "book-topic-9b-v1"
+    },
+    {
+      "code": "9C",
+      "title": "Facts and figures",
+      "printedPage": 74,
+      "pdfPage": 75,
+      "lessonId": "course-11",
+      "language": "comparative adjectives",
+      "vocabulary": "high numbers",
+      "activityId": "book-topic-9c-v1"
+    },
+    {
+      "code": "10A",
+      "title": "The most dangerous place…",
+      "printedPage": 78,
+      "pdfPage": 79,
+      "lessonId": "course-12",
+      "language": "superlative adjectives",
+      "vocabulary": "places and buildings",
+      "activityId": "book-topic-10a-v1"
+    },
+    {
+      "code": "10B",
+      "title": "Five continents in a day",
+      "printedPage": 80,
+      "pdfPage": 81,
+      "lessonId": "course-12",
+      "language": "be going to: plans",
+      "vocabulary": "city holidays; future time",
+      "activityId": "book-topic-10b-v1"
+    },
+    {
+      "code": "10C",
+      "title": "The fortune teller",
+      "printedPage": 82,
+      "pdfPage": 83,
+      "lessonId": "course-12",
+      "language": "be going to: predictions",
+      "vocabulary": "verb phrases",
+      "activityId": "book-topic-10c-v1"
+    },
+    {
+      "code": "11A",
+      "title": "Culture shock",
+      "printedPage": 86,
+      "pdfPage": 87,
+      "lessonId": "course-13",
+      "language": "adverbs of manner and modifiers",
+      "vocabulary": "common adverbs",
+      "activityId": "book-topic-11a-v1"
+    },
+    {
+      "code": "11B",
+      "title": "Experiences or things?",
+      "printedPage": 88,
+      "pdfPage": 89,
+      "lessonId": "course-13",
+      "language": "verb + to + infinitive",
+      "vocabulary": "verbs followed by an infinitive",
+      "activityId": "book-topic-11b-v1"
+    },
+    {
+      "code": "11C",
+      "title": "How smart is your phone?",
+      "printedPage": 90,
+      "pdfPage": 91,
+      "lessonId": "course-13",
+      "language": "the or no article",
+      "vocabulary": "phones and the internet",
+      "activityId": "book-topic-11c-v1"
+    },
+    {
+      "code": "12A",
+      "title": "I’ve seen it ten times!",
+      "printedPage": 94,
+      "pdfPage": 95,
+      "lessonId": "course-14",
+      "language": "present perfect",
+      "vocabulary": "past participles",
+      "activityId": "book-topic-12a-v1"
+    },
+    {
+      "code": "12B",
+      "title": "He’s been everywhere!",
+      "printedPage": 96,
+      "pdfPage": 97,
+      "lessonId": "course-14",
+      "language": "present perfect or past simple",
+      "vocabulary": "irregular verbs",
+      "activityId": "book-topic-12b-v1"
+    },
+    {
+      "code": "12C",
+      "title": "The English File interview",
+      "printedPage": 98,
+      "pdfPage": 99,
+      "lessonId": "course-14",
+      "language": "revision: question formation",
+      "vocabulary": "interview questions",
+      "activityId": "book-topic-12c-v1"
+    },
+    {
+      "code": "PE5",
+      "title": "Ordering a meal",
+      "printedPage": 76,
+      "pdfPage": 77,
+      "lessonId": "course-15",
+      "language": "ordering; requesting the bill",
+      "vocabulary": "menus; still/sparkling water",
+      "activityId": "book-topic-pe5-v1"
+    },
+    {
+      "code": "PE6",
+      "title": "Getting to the airport",
+      "printedPage": 92,
+      "pdfPage": 93,
+      "lessonId": "course-15",
+      "language": "checking transport; departure times",
+      "vocabulary": "public transport",
+      "activityId": "book-topic-pe6-v1"
+    }
+  ],
+  "lessonTitles": {
+    "course-01": "Welcome to class: people & details",
+    "course-02": "Things, colours & instructions",
+    "course-03": "Practical English: hotel & coffee",
+    "course-04": "Everyday life, work & questions",
+    "course-05": "Family, routines & Blue Zones",
+    "course-06": "Abilities, daily life & seasons",
+    "course-07": "Stories, dates & making music",
+    "course-08": "Practical English: clothes & directions",
+    "course-09": "Selfies, mistakes & New Year",
+    "course-10": "Home, history & a mystery",
+    "course-11": "Dinner, quantities & comparisons",
+    "course-12": "Places, plans & predictions",
+    "course-13": "Culture, experiences & smart phones",
+    "course-14": "Films, experiences & interviews",
+    "course-15": "Practical English: meals & airport"
+  }
+}

@@ -1,0 +1,3613 @@
+{
+  "format": 1,
+  "archiveSha256": "d105b03caa11a9937b3dcc216886b2e92c7e1e50f456a4c86522825f937cde2d",
+  "parts": [
+    {
+      "file": "assets-000.part",
+      "bytes": 2400000,
+      "sha256": "d877a529d716c54e0099e6d4736fbd946477564bcacf98fd5694f8f407b6a208"
+    },
+    {
+      "file": "assets-001.part",
+      "bytes": 2400000,
+      "sha256": "8505692632cf461b85ff47ca88a44bd763ebbdedbadb58a8d5e70333317b1bc4"
+    },
+    {
+      "file": "assets-002.part",
+      "bytes": 2400000,
+      "sha256": "db1fb7d0d20289b45521117d8e1b84240de252fd3ad828c39fc7306db020574b"
+    },
+    {
+      "file": "assets-003.part",
+      "bytes": 2400000,
+      "sha256": "f46d9bfb1a02719b9c7b6bb10128d0e7b496d7d75b09c03050fc3d3ba661604e"
+    },
+    {
+      "file": "assets-004.part",
+      "bytes": 2400000,
+      "sha256": "94acc840af6e63dea594585f28e76062f6c11b133f0986f306707ccb4b10d0b5"
+    },
+    {
+      "file": "assets-005.part",
+      "bytes": 2400000,
+      "sha256": "fa674cf176408d11d52f22b5935107c8c771f288efdb62dbf943781f312f62aa"
+    },
+    {
+      "file": "assets-006.part",
+      "bytes": 2400000,
+      "sha256": "b4b69ea81fcbe1ba97935978c3c754380f8e698dcf24e959fdbf5cca67b5f31c"
+    },
+    {
+      "file": "assets-007.part",
+      "bytes": 2400000,
+      "sha256": "1fe95e397c4e6d8ac94c02c79fb2e92d7456e624165462a85c2a06edb3cc23c2"
+    },
+    {
+      "file": "assets-008.part",
+      "bytes": 2400000,
+      "sha256": "ce99a5288adb72b7740db205e38dc3fbee447e6c9194d1687b9740c7f581721f"
+    },
+    {
+      "file": "assets-009.part",
+      "bytes": 2400000,
+      "sha256": "88bdf820fed7d9da739b763ae9626ff4a0787374673dd0c9c5fa604fd731d88f"
+    },
+    {
+      "file": "assets-010.part",
+      "bytes": 2400000,
+      "sha256": "7f20f3474095c05aaff1bbb2e0ca39d1ea38e596e88180a29aa78a0920d8b1ee"
+    },
+    {
+      "file": "assets-011.part",
+      "bytes": 2400000,
+      "sha256": "c2d75f3c351490bb63dadc16d9d8aeed4b4fa8eb9f63efe7b379367820274b28"
+    },
+    {
+      "file": "assets-012.part",
+      "bytes": 2400000,
+      "sha256": "71d01ca9facbb8bd27c0ee15038bcb014672ca905079e1cb53ad858d6a5220b1"
+    },
+    {
+      "file": "assets-013.part",
+      "bytes": 2400000,
+      "sha256": "97283eccd9b57f0b5b5a88114e0908f640d7754ebc567f97d417f3f1ba6bbc63"
+    },
+    {
+      "file": "assets-014.part",
+      "bytes": 2400000,
+      "sha256": "f47525570a42f937f8325f6b5dc102aeb3128fdb681eb084fdb4f60155c2f2ec"
+    },
+    {
+      "file": "assets-015.part",
+      "bytes": 2400000,
+      "sha256": "7b531d5c2f4e5b2e8b5fe1995e03a92a22910894476e94f194d753c6fadc40de"
+    },
+    {
+      "file": "assets-016.part",
+      "bytes": 996163,
+      "sha256": "a03ad88f7ca3696aaa6f8e6d5a80c0e571e82118f541fec22e02fdfb9d8ea500"
+    }
+  ],
+  "files": [
+    {
+      "path": "public/audio/course-01-dialogue-0f72e7fc455d.mp3",
+      "bytes": 286316,
+      "sha256": "8e39d1a95e20391bdb0905a86e7253868c2feae909f2c63d61702740ea244ee4"
+    },
+    {
+      "path": "public/audio/course-01-dialogue-fa5c74278cb0.mp3",
+      "bytes": 540620,
+      "sha256": "ba2844c3ba97309e50983e78eeb8682105c3a30fe28b89c69b8b017ec047877b"
+    },
+    {
+      "path": "public/audio/course-01-phrases-7d73c0450e2a.mp3",
+      "bytes": 168236,
+      "sha256": "e256e300d4608e177eccb32f4a221dd9456d725fd90e0ff5f740f260578e5bb6"
+    },
+    {
+      "path": "public/audio/course-01-phrases-a0c09d50c5da.mp3",
+      "bytes": 262412,
+      "sha256": "28c0805a2556070f8e35a593ed18139c50060a11e0af069bf456571d0c14c0ef"
+    },
+    {
+      "path": "public/audio/course-02-dialogue-1b343c74b5d1.mp3",
+      "bytes": 241676,
+      "sha256": "a2f2ea5e7c41f68eea2783d4a1771c10208fc5a2c66b981110de40558698768c"
+    },
+    {
+      "path": "public/audio/course-02-dialogue-6344a94ecf5e.mp3",
+      "bytes": 508652,
+      "sha256": "f0d530fcdea17f4cf1c97c73cf099156573cd098b3bf8a4d51b7a41df332ae97"
+    },
+    {
+      "path": "public/audio/course-02-phrases-56090f06f1a4.mp3",
+      "bytes": 183212,
+      "sha256": "c7a0ae1adcf1f2f781ec15b08d1292b32e84d29150f51e63b55c125d72c38d0a"
+    },
+    {
+      "path": "public/audio/course-02-phrases-dba642c3bab4.mp3",
+      "bytes": 187820,
+      "sha256": "a73507657c9f88c9c7eba98a9a15df50a89bed22cfc4f3c296b6a4876d858c32"
+    },
+    {
+      "path": "public/audio/course-03-dialogue-0153509cef0c.mp3",
+      "bytes": 614636,
+      "sha256": "0c8714d80cd2c09d91505062d7f67e63e2fff40a6369c67f87c8b7db1692c7dd"
+    },
+    {
+      "path": "public/audio/course-03-dialogue-9a91d3ae245e.mp3",
+      "bytes": 304460,
+      "sha256": "55a46c4fa8defa77410371948c01df4f6f3679674632966cc9f9e77a4db6d560"
+    },
+    {
+      "path": "public/audio/course-03-phrases-6f83f787e4a6.mp3",
+      "bytes": 218060,
+      "sha256": "b49be1014e94c457e27fe1f53f8bd8fec3aa466ee3c25fc9478061e9dbceb9d0"
+    },
+    {
+      "path": "public/audio/course-03-phrases-f66b8739d0dc.mp3",
+      "bytes": 186380,
+      "sha256": "a8b60ffe535e4ff8153654947050cf01b4c0c4b9e983625e1f85dfdac209e265"
+    },
+    {
+      "path": "public/audio/course-04-dialogue-4f001cfc61ca.mp3",
+      "bytes": 237932,
+      "sha256": "d4348605f8414c39760de752f883e6ba52c0f8af6690ce1bfcd7fa8512ba9ebd"
+    },
+    {
+      "path": "public/audio/course-04-dialogue-c99fe34c7045.mp3",
+      "bytes": 509804,
+      "sha256": "0c8601471d1e841611f92a0d10443f9c8917d1cd87f8345b857fe606c3dfe7e2"
+    },
+    {
+      "path": "public/audio/course-04-phrases-2bd80a472d77.mp3",
+      "bytes": 197900,
+      "sha256": "a3c9817cf5064d129408601725b12c6e061c04c33434fc1e8a05277b72900fbf"
+    },
+    {
+      "path": "public/audio/course-04-phrases-899a2ca6ca7a.mp3",
+      "bytes": 170540,
+      "sha256": "aa8aef2b468f23213abfabee5e74a6e2f35bb1dae84514d0468aed2f220f3562"
+    },
+    {
+      "path": "public/audio/course-05-dialogue-3e0e0443fc43.mp3",
+      "bytes": 527372,
+      "sha256": "482179d422e726f72ecbcf6d18d12f3b11f4261ecadc96c76e3304ebf0f5252f"
+    },
+    {
+      "path": "public/audio/course-05-dialogue-a5f7a5f55269.mp3",
+      "bytes": 190412,
+      "sha256": "79c0cb1dec839d5569caa496490002c2c946a068dff12ce18a6bbda8b33861df"
+    },
+    {
+      "path": "public/audio/course-05-phrases-43868c3b6b40.mp3",
+      "bytes": 189260,
+      "sha256": "60c77810a7a0d7becd7a57f03ad925f6763d7d08106e7bd6b75359d09e9c8391"
+    },
+    {
+      "path": "public/audio/course-05-phrases-f7ccb5331e80.mp3",
+      "bytes": 219788,
+      "sha256": "bd22f85b2cf292b5620073d09c26385d0586ae5abc822e7dc73d75fda1a65a1c"
+    },
+    {
+      "path": "public/audio/course-06-dialogue-633c672d26f9.mp3",
+      "bytes": 502316,
+      "sha256": "3e3e1357290cc7105f132d24b505c10a39170a3c1294c0f898df7a7179727f7e"
+    },
+    {
+      "path": "public/audio/course-06-dialogue-cdb3516615b5.mp3",
+      "bytes": 233324,
+      "sha256": "5bff8aa3bd97353514236cd6e95a761f1f873d76714015156032e19001bde0cc"
+    },
+    {
+      "path": "public/audio/course-06-phrases-46e991005a02.mp3",
+      "bytes": 193580,
+      "sha256": "8eebd96929b229c2e5717bd65ec4b53daf868a65c7a30cb9404505ba88f883d6"
+    },
+    {
+      "path": "public/audio/course-06-phrases-481ddae42080.mp3",
+      "bytes": 191276,
+      "sha256": "e8ba769fc4716990b5993d009770b38815198fbc217eab915c8ff0cdc6925040"
+    },
+    {
+      "path": "public/audio/course-07-dialogue-04ffbbb5f056.mp3",
+      "bytes": 526796,
+      "sha256": "ae265f28ce88aaab4acfde4428223a239859251c236d1cd6b04d86939ec61538"
+    },
+    {
+      "path": "public/audio/course-07-dialogue-faf76ad9706f.mp3",
+      "bytes": 325772,
+      "sha256": "d39a598b5536b636c581d651527d193f0fbdc12fce34feb95e75a08ac4fd204a"
+    },
+    {
+      "path": "public/audio/course-07-phrases-73f0c2dec5d1.mp3",
+      "bytes": 187820,
+      "sha256": "e58b75ae744e04d00cf8750ea860eb977655c70ff0440de29459cb5cdccc35cb"
+    },
+    {
+      "path": "public/audio/course-07-phrases-e0210a6a0416.mp3",
+      "bytes": 196460,
+      "sha256": "3c6566b695c75f81103d04ef14c94b8be471157a2ed30cff3db18dc5d3dbb356"
+    },
+    {
+      "path": "public/audio/course-08-dialogue-9387c09a020a.mp3",
+      "bytes": 529964,
+      "sha256": "a485f47bd1b48008489a2ad2f00e35c6ad24677f729125773d4a3ba0bed2b242"
+    },
+    {
+      "path": "public/audio/course-08-dialogue-e44f47d77014.mp3",
+      "bytes": 330668,
+      "sha256": "b696ff20ff6fbe61b1c79888112a2dac4098cdd187c5c9b119a5feabfed6c593"
+    },
+    {
+      "path": "public/audio/course-08-phrases-1b0f132572dc.mp3",
+      "bytes": 223244,
+      "sha256": "24fffdcbddf07d6cd947c1a2a8f4553eeaaf1986b16fc6844086fa437f219f46"
+    },
+    {
+      "path": "public/audio/course-08-phrases-366351063db4.mp3",
+      "bytes": 179180,
+      "sha256": "80c29458b7991f39885f45ac81fc9dcf0649e5483156e43f68c77a1dae8e100f"
+    },
+    {
+      "path": "public/audio/course-09-dialogue-14758e96a6ac.mp3",
+      "bytes": 248300,
+      "sha256": "d32093787d3a6ae85c5828c3ec7a992cd320ae1aa0c870e2d197e2513fdf8f74"
+    },
+    {
+      "path": "public/audio/course-09-dialogue-9dfb4b7d7a5c.mp3",
+      "bytes": 510668,
+      "sha256": "aac1c8320ad8c7b0d80dc4e9a0be827183dc67362391f269820f37413ee67204"
+    },
+    {
+      "path": "public/audio/course-09-phrases-cf4866ed17a1.mp3",
+      "bytes": 176588,
+      "sha256": "f2c955a55eecdcb9c03c012bccf43827a8035bbe3fbb6633b37edc6dfbdaea89"
+    },
+    {
+      "path": "public/audio/course-09-phrases-eb418cb0cddc.mp3",
+      "bytes": 180332,
+      "sha256": "fbff3514d46025a6f8e54c8050388a34bf773a9503d10d6b795a0b52289d26f1"
+    },
+    {
+      "path": "public/audio/course-10-dialogue-c9ee65c63fb9.mp3",
+      "bytes": 487052,
+      "sha256": "c594cfae9c83d35ca51fdd83a8621e98175473fad3867e1e7dcbb423e03d2b00"
+    },
+    {
+      "path": "public/audio/course-10-dialogue-ddaca72abd04.mp3",
+      "bytes": 239948,
+      "sha256": "5929f1fcb900df26279d65b4e9ec617fad48e7ec802e658be807caed967c8bb7"
+    },
+    {
+      "path": "public/audio/course-10-phrases-163a8120dd06.mp3",
+      "bytes": 180332,
+      "sha256": "cafc6836d350719f8370e945fe3536ef81e1e091692a9a24d690a5af6e560b99"
+    },
+    {
+      "path": "public/audio/course-10-phrases-e501622d9394.mp3",
+      "bytes": 187244,
+      "sha256": "412d5dccfeedc1f5f81da2831885825c4f21f02c44c333724b2f2c2c62e7e50e"
+    },
+    {
+      "path": "public/audio/course-11-dialogue-6f8e166fee02.mp3",
+      "bytes": 525356,
+      "sha256": "5fafbc3ddb2114add3c7a51e2fa3436779c595713927bc0f77ee88ae28404a98"
+    },
+    {
+      "path": "public/audio/course-11-dialogue-83d55807bc93.mp3",
+      "bytes": 225260,
+      "sha256": "510ad0e988088d2c86fd839830e4e2d03987e29ff8a1e7969b145291fcfc5c91"
+    },
+    {
+      "path": "public/audio/course-11-phrases-8bcbcceda7f0.mp3",
+      "bytes": 198764,
+      "sha256": "2accd68da99d6a375bbabf983b68bf6b958858bd1e77909f1b992e12bf5c81d8"
+    },
+    {
+      "path": "public/audio/course-11-phrases-b47c7b65b0d4.mp3",
+      "bytes": 193868,
+      "sha256": "600e27b95d9d4a4de338d156120f43f601ee6d8e344b9070c669f8543d78104a"
+    },
+    {
+      "path": "public/audio/course-12-dialogue-87cc6589d28d.mp3",
+      "bytes": 246284,
+      "sha256": "30885ced5475d4b55f96df5d4032b8a2a7b8ad526c3259e2271f453cbc2afa1a"
+    },
+    {
+      "path": "public/audio/course-12-dialogue-96a9cea7af16.mp3",
+      "bytes": 483308,
+      "sha256": "2038550ac1e54f2e9c00de6c988a1f395fcec87ecf8901f910ef12d39c88c785"
+    },
+    {
+      "path": "public/audio/course-12-phrases-265e2dd3519d.mp3",
+      "bytes": 198188,
+      "sha256": "52aada55099c8d5d7a94f70c36b43aacb192551c96e6e01a850866be35b83439"
+    },
+    {
+      "path": "public/audio/course-12-phrases-f25a198d8ff0.mp3",
+      "bytes": 218636,
+      "sha256": "87b40ca3904494d9d0f607e34e5557cc1fb3c8cc74fd27456526ee5dde4d5427"
+    },
+    {
+      "path": "public/audio/course-13-dialogue-0ff84d6b3b7c.mp3",
+      "bytes": 539468,
+      "sha256": "7661ab3ed026dd069e7ef98daf5ccac2745573f554bce94a69366e1ea9c22bd4"
+    },
+    {
+      "path": "public/audio/course-13-dialogue-ace5b2c7bb3e.mp3",
+      "bytes": 283436,
+      "sha256": "7ebf7fa63666c1224acdfb0f8f31651c87dcd7fbfef94013a5f9762c7bc7cc0a"
+    },
+    {
+      "path": "public/audio/course-13-phrases-876ba3f0b3e1.mp3",
+      "bytes": 216044,
+      "sha256": "c0258560a5988890fd0d9afb1b7a515ba7583bdd9f87b5c4c6342b8cd8d62a10"
+    },
+    {
+      "path": "public/audio/course-13-phrases-f65cb1d7c015.mp3",
+      "bytes": 195884,
+      "sha256": "748bfbb1360b74adf6b481dfa28b339517db7664a1b6b4d9a753d701e3990804"
+    },
+    {
+      "path": "public/audio/course-14-dialogue-8b203b58b13d.mp3",
+      "bytes": 303884,
+      "sha256": "62e60b5eb19e7a09634efa32ce9df3f09460134e61ad12cdbb2e455a57f2eef5"
+    },
+    {
+      "path": "public/audio/course-14-dialogue-d352836918b0.mp3",
+      "bytes": 490796,
+      "sha256": "c48b972e9de3d1b3a1dace2bad60bf7edcd43a2b8f15cab898df5415cc833e95"
+    },
+    {
+      "path": "public/audio/course-14-phrases-27dea71dd524.mp3",
+      "bytes": 189548,
+      "sha256": "d6f76a092f10ef3418cf4d8bf8ecf741854b115f95fc3fa12e6c3464144683de"
+    },
+    {
+      "path": "public/audio/course-14-phrases-543595488849.mp3",
+      "bytes": 191852,
+      "sha256": "4e829d3b8c5cb45bd842dc6aef8d0652b1501431f212201c292fc6a0d9d91efe"
+    },
+    {
+      "path": "public/audio/course-15-dialogue-9665f74c4a09.mp3",
+      "bytes": 309932,
+      "sha256": "2834d57e0cd893a94b7179506f4b6f8ccefb04167e9bf89e1dcc5b4839a261fc"
+    },
+    {
+      "path": "public/audio/course-15-dialogue-f06358466bc1.mp3",
+      "bytes": 580364,
+      "sha256": "76d971ec434eaaa88c980d740bb4bfe822e663129e3f9ef06b7fa03088ccc712"
+    },
+    {
+      "path": "public/audio/course-15-phrases-0dc9bed7c56e.mp3",
+      "bytes": 202508,
+      "sha256": "ba7aa44570723801e9cab404cb6deff2f81513c497ff58a24cdd09c24a89d15e"
+    },
+    {
+      "path": "public/audio/course-15-phrases-6f24ad0d0b06.mp3",
+      "bytes": 210284,
+      "sha256": "b3d1df7c6aeb4db917885dac42c920b38a0da33eb240416c049b3602cedbaa27"
+    },
+    {
+      "path": "public/audio/glossary/word-000d56fac83ff9e6.mp3",
+      "bytes": 17132,
+      "sha256": "031027e36bc6ee4f8450c4490155c2ead99ba60086bdbfe42487a0df2ad48ad2"
+    },
+    {
+      "path": "public/audio/glossary/word-00635f54d422be03.mp3",
+      "bytes": 17132,
+      "sha256": "d9b21aa359e556aaa4509f9faa10436f05fef79ceabfe328f494a6daf151bca5"
+    },
+    {
+      "path": "public/audio/glossary/word-00d07836e74fa73e.mp3",
+      "bytes": 17132,
+      "sha256": "2b5e18c3afd16e88523c6ccd69873b72554c2f8fcaeb38c22b50aecd1843887e"
+    },
+    {
+      "path": "public/audio/glossary/word-01259ef4e1fbb6c1.mp3",
+      "bytes": 18668,
+      "sha256": "3a45f1de5bb55a20a365343a3d9e6e1af252c4e0acd0e5329d59539dcd61b97d"
+    },
+    {
+      "path": "public/audio/glossary/word-0133e9da13c95567.mp3",
+      "bytes": 18476,
+      "sha256": "215dbff1cd5a30ab8d371174e63f89aebe16da9070c7ffb36548e2a55307d1c1"
+    },
+    {
+      "path": "public/audio/glossary/word-02e42ba4c81613ff.mp3",
+      "bytes": 17132,
+      "sha256": "4e275224a0b4c6ebc0c93e19ccb5a9ac12a5d3b02d8b87b7b20fd7d3e4ff4080"
+    },
+    {
+      "path": "public/audio/glossary/word-036cb25da54d9d8d.mp3",
+      "bytes": 17132,
+      "sha256": "44e5456285d7bf182384ef714b8f6a8ff764acdddb414ea5a7c21d47746e488c"
+    },
+    {
+      "path": "public/audio/glossary/word-03c41acc0a263072.mp3",
+      "bytes": 21164,
+      "sha256": "d1b4c2545f287893e05924247c70958c8d6468af9e146c8e489715cdc9d9e3ca"
+    },
+    {
+      "path": "public/audio/glossary/word-0454b124aa8fa193.mp3",
+      "bytes": 17132,
+      "sha256": "93456d3fbc7775b5fc402ee6d50940ecfe17f68235a269d721e2a98706da92f3"
+    },
+    {
+      "path": "public/audio/glossary/word-058bb07de7978646.mp3",
+      "bytes": 17132,
+      "sha256": "523582734717211f7efeb68d6b362c2db406c375ad955c66973fb52b4b5c479b"
+    },
+    {
+      "path": "public/audio/glossary/word-05aaedf7a98493cd.mp3",
+      "bytes": 17132,
+      "sha256": "1f3ba4ef2d2b84d7921a01492413ea29b4c81bb1ae5880943696403478b2761a"
+    },
+    {
+      "path": "public/audio/glossary/word-07b654caefefe8df.mp3",
+      "bytes": 17132,
+      "sha256": "32eaf6f50d7dbec4f8b82d20d06f79ada66a650c5536516f83d246dc0a75a62b"
+    },
+    {
+      "path": "public/audio/glossary/word-087326b4e1bdf4af.mp3",
+      "bytes": 17132,
+      "sha256": "998f03fe716ff8966a0cb5c2773eb2e3e100925ef66b8db1e0ca09bc0cd09305"
+    },
+    {
+      "path": "public/audio/glossary/word-093f33025dfc8327.mp3",
+      "bytes": 17132,
+      "sha256": "0624d00280b493ad3510a1359e9dc28e2a5c15306fb7627df6e4db7331f61c3e"
+    },
+    {
+      "path": "public/audio/glossary/word-09699f95e614ae69.mp3",
+      "bytes": 17132,
+      "sha256": "af35725351f903cbb48d540b34235a899118fecc9de57eccc88b0b26905e8682"
+    },
+    {
+      "path": "public/audio/glossary/word-0a660eb6c6004548.mp3",
+      "bytes": 17324,
+      "sha256": "c9d9d54d6c49af2a1da7a97c596e2cb8c4031d084e7fb903ff644307a6243e9b"
+    },
+    {
+      "path": "public/audio/glossary/word-0a83171921632afe.mp3",
+      "bytes": 17132,
+      "sha256": "f1a9a41ee24725ca09cd49bac240d80c05015cfb0338d5ec47e22db6f2a2a0f2"
+    },
+    {
+      "path": "public/audio/glossary/word-0abad11d4a68c155.mp3",
+      "bytes": 17132,
+      "sha256": "9ca58c6c21ff86a88c9cb65378075571f1217babb91944a306b755e18f937d0b"
+    },
+    {
+      "path": "public/audio/glossary/word-0b2b0679fecba20d.mp3",
+      "bytes": 17900,
+      "sha256": "806d4f92295f379dedae64ee11dd937411eb6aa94bb9f21069b85dc0f96658be"
+    },
+    {
+      "path": "public/audio/glossary/word-0b6d44f0e3a9af85.mp3",
+      "bytes": 17132,
+      "sha256": "36196e5b25f87948ca00e5c0e21b5c1d8a93e7e6623d5e2bd70444a320b8e832"
+    },
+    {
+      "path": "public/audio/glossary/word-0c0c838ff05d09fd.mp3",
+      "bytes": 17132,
+      "sha256": "27d26e0d1ff255fab5fc60c203d7ccfe4a0b5d1b49947ba6e70e7cce3e048a88"
+    },
+    {
+      "path": "public/audio/glossary/word-0ca5242cd5f60e98.mp3",
+      "bytes": 17132,
+      "sha256": "c6f1bbfe9964d77e16665fb1b83689a409301cc854b85430407f148c1d12dbae"
+    },
+    {
+      "path": "public/audio/glossary/word-0d0220ba1a73fb5e.mp3",
+      "bytes": 19052,
+      "sha256": "fa20fc47be04b4e3c4bd27228e9d8042028fcbef761e22f5e037d9c766c31f1b"
+    },
+    {
+      "path": "public/audio/glossary/word-0d642b02822bf27d.mp3",
+      "bytes": 17132,
+      "sha256": "52fd7a9d86bd77c98d2c860d87c6ab5eec478ac75d093600ec477ba67cc808c6"
+    },
+    {
+      "path": "public/audio/glossary/word-0e4ed93e9263d309.mp3",
+      "bytes": 18860,
+      "sha256": "b54cb3e6e04a154a32feec501b97ae058ba2d5ae8146c2bfd76d505534850429"
+    },
+    {
+      "path": "public/audio/glossary/word-0ee58f8dfde581df.mp3",
+      "bytes": 17132,
+      "sha256": "3ac35241ead3052aacafe2ed2bf98cf7f6477221841ac8b58a6000da3338c407"
+    },
+    {
+      "path": "public/audio/glossary/word-0f69a2d9622e53a0.mp3",
+      "bytes": 18476,
+      "sha256": "3b260e1fc78da0df5375902facd51433def7add6ad64374422260fa6186c872f"
+    },
+    {
+      "path": "public/audio/glossary/word-0f914aa297a994ef.mp3",
+      "bytes": 17132,
+      "sha256": "a8f013354394dfd745c43d9ef7abad1236590eec8022aa019c39ddfe09687b7e"
+    },
+    {
+      "path": "public/audio/glossary/word-10137839ee394ba3.mp3",
+      "bytes": 17132,
+      "sha256": "a6dd6314becfc1ed4a8b5ac15f30a36a4aeb1672bd4fa1d2c75f8ddc129b24b9"
+    },
+    {
+      "path": "public/audio/glossary/word-10694366327eb79b.mp3",
+      "bytes": 19244,
+      "sha256": "b41ee5e3e3e5d6b53c29170bbbb400b7457c3a49dddf496f7b7690408f0e6d52"
+    },
+    {
+      "path": "public/audio/glossary/word-10f9fe18338f199f.mp3",
+      "bytes": 17132,
+      "sha256": "fa1abe5b4f11f91f87d47fea767307fe15dc9c65c2f2f55c4f42d291fc8f80fc"
+    },
+    {
+      "path": "public/audio/glossary/word-115f5ab6e0951a24.mp3",
+      "bytes": 17132,
+      "sha256": "36afe0a731f8073d1988f7049e6261afa98a3219d5b89d49fde605a074ddbcbb"
+    },
+    {
+      "path": "public/audio/glossary/word-11772149387b9560.mp3",
+      "bytes": 17132,
+      "sha256": "c4d5d435794f319031546edaec05dab908da9269bbebd642399bbb543b557430"
+    },
+    {
+      "path": "public/audio/glossary/word-118488c04faa7d85.mp3",
+      "bytes": 17132,
+      "sha256": "2840cc65f277c414ecad4e352672c0b8c8f5ec63ff024dbaffce99e129f32331"
+    },
+    {
+      "path": "public/audio/glossary/word-12d6f20441b0ded1.mp3",
+      "bytes": 17132,
+      "sha256": "dfb42812302ee0e37e07e5f534c11de1d1b62d5a24a88cf3fadf8eb5cd6d6edb"
+    },
+    {
+      "path": "public/audio/glossary/word-12ee256546749f21.mp3",
+      "bytes": 17132,
+      "sha256": "f1bc2dc000bce05055703809685fd5a0de59f2a3d494769b0759b0ca2882bc1c"
+    },
+    {
+      "path": "public/audio/glossary/word-13ce3f300ae37c73.mp3",
+      "bytes": 17324,
+      "sha256": "ebfee13df114716e151fadc23d6426f5672d19911bb06f1574be7f48ad022e78"
+    },
+    {
+      "path": "public/audio/glossary/word-1552e3bd840afb42.mp3",
+      "bytes": 21164,
+      "sha256": "de96369af048daa1e95402d5c1376e5b56744304a4b6248422fb6a62b9e2b329"
+    },
+    {
+      "path": "public/audio/glossary/word-169fb731e10d2101.mp3",
+      "bytes": 19244,
+      "sha256": "fb658d3865680fe104541818c1430908a562300f87f155533f32d53eacca28d5"
+    },
+    {
+      "path": "public/audio/glossary/word-16e54180292bfa0a.mp3",
+      "bytes": 17132,
+      "sha256": "fecf7b16f4a5d9b8387945be21e68d7172cf30a93186353761a1780ffbc97d17"
+    },
+    {
+      "path": "public/audio/glossary/word-17a1abe12d63cc56.mp3",
+      "bytes": 17132,
+      "sha256": "aa4c138a6ec1c798736744c079c1e42fcf1c0a2887221da03a1bbd382ed0ff6e"
+    },
+    {
+      "path": "public/audio/glossary/word-187c544af4de05af.mp3",
+      "bytes": 17132,
+      "sha256": "c7bd05ae00cb1d5f79f2fb66f1edd2368f34b6ea40861aea62b90a1657946a94"
+    },
+    {
+      "path": "public/audio/glossary/word-191fe5989ea4faef.mp3",
+      "bytes": 17132,
+      "sha256": "49b84577560f495a803f6ccef93ebd6fc1a3b020e4194304c0be40ccefaedce1"
+    },
+    {
+      "path": "public/audio/glossary/word-1929932da4c8f6ca.mp3",
+      "bytes": 19052,
+      "sha256": "95ce3287b88a2806ed4df2a1f3b54f650309b763559d646fbf5813359d6ec817"
+    },
+    {
+      "path": "public/audio/glossary/word-197c5a53cf75cb45.mp3",
+      "bytes": 19052,
+      "sha256": "d03b5b2ad52ae71c2c20c31f6392b954fcf161f92ed56d0deec482ad30317d89"
+    },
+    {
+      "path": "public/audio/glossary/word-1981b170dfcddecd.mp3",
+      "bytes": 17132,
+      "sha256": "01746cf02403eaa5d6bb8533b59d2c0c4b575294193899b88ead79ee40687ffc"
+    },
+    {
+      "path": "public/audio/glossary/word-19c2feed7679f955.mp3",
+      "bytes": 17132,
+      "sha256": "8838b2638637d70622960c389300ad068ef50a1ac52466456cb6bf6094aaf427"
+    },
+    {
+      "path": "public/audio/glossary/word-1a88fe362c2fb083.mp3",
+      "bytes": 17132,
+      "sha256": "96395f71f9129e553743ba7f56c4e1959a97f272fae677b61aef919dde334558"
+    },
+    {
+      "path": "public/audio/glossary/word-1ab73986ad2f2ecd.mp3",
+      "bytes": 17132,
+      "sha256": "988225abf17d93b3ab41031989805887f4168e7d80b96326ce47e1a5ff6b8d9f"
+    },
+    {
+      "path": "public/audio/glossary/word-1b05f971e75d91c8.mp3",
+      "bytes": 17708,
+      "sha256": "f2daf663286161d83846b0dd625433af7d986a8386189cfce2cd2bca6b6227dd"
+    },
+    {
+      "path": "public/audio/glossary/word-1b182a23041213e3.mp3",
+      "bytes": 17132,
+      "sha256": "ebd6e1b5ddee11bcd88eadafc15970f2068a69a18e7760b1cd3226f04c4e2d1e"
+    },
+    {
+      "path": "public/audio/glossary/word-1b918dc49b4c6fd2.mp3",
+      "bytes": 17132,
+      "sha256": "afffdf7be4d858fa7f3eba7d7713a5ffd001fc3931bb463c7cc5c9a764a5d45c"
+    },
+    {
+      "path": "public/audio/glossary/word-1c1dc2a67dbfaf56.mp3",
+      "bytes": 17708,
+      "sha256": "59a685ad1c64d6de68bdee2e0725c35815504647f46e886c2c0ef6fc2f9e66d2"
+    },
+    {
+      "path": "public/audio/glossary/word-1c7e26664ab35c60.mp3",
+      "bytes": 17132,
+      "sha256": "b2e005a390dba061c31085b88330b5194af440f3d65fd3643dd27bd1fb336cfc"
+    },
+    {
+      "path": "public/audio/glossary/word-1e10228ae6b0c07a.mp3",
+      "bytes": 17132,
+      "sha256": "a94dea6ed01b4deb6bd90dcb7ddf2ce3dccff2e76d05f059536e9400cf96c827"
+    },
+    {
+      "path": "public/audio/glossary/word-1e5c46abc8cf8f1b.mp3",
+      "bytes": 17132,
+      "sha256": "79dc79b9eac5f32ac02fa71e9cafe145bec0340da5017851e7a03a9b77be2657"
+    },
+    {
+      "path": "public/audio/glossary/word-1ea79e9f32b7522c.mp3",
+      "bytes": 17132,
+      "sha256": "c24129c05a75ea12529f69bf6978b5b71847cf801b6e1c5d79329a199b32d57f"
+    },
+    {
+      "path": "public/audio/glossary/word-1ec29a0144fd9f57.mp3",
+      "bytes": 17900,
+      "sha256": "3c590afd63e9ef06cbcf07425f8944eb385cb3458b17ecd0b6f51b7c508d6819"
+    },
+    {
+      "path": "public/audio/glossary/word-1ed4e242702eb416.mp3",
+      "bytes": 19244,
+      "sha256": "b56e75d4cd4938df7f2da941e045e927f759d85116279e7cdb6ad36e5d98f7af"
+    },
+    {
+      "path": "public/audio/glossary/word-1ee45f2739615e8c.mp3",
+      "bytes": 17132,
+      "sha256": "7a93415d80550c8bac4b15be916b0793d119c5c1f85d15cf346e70a04a29a87d"
+    },
+    {
+      "path": "public/audio/glossary/word-1f20b88eec3df6e4.mp3",
+      "bytes": 17132,
+      "sha256": "27c9757635ac88c9e2bef4b95bda111e070bee752cdbca0ff9e0785e2a6ed9f7"
+    },
+    {
+      "path": "public/audio/glossary/word-1f2dcb27745a59f4.mp3",
+      "bytes": 17132,
+      "sha256": "f1119a0c1663e3240d713f2202bbf12278b1359deabc4444b462f3c2f529fb8b"
+    },
+    {
+      "path": "public/audio/glossary/word-1f446e709fd9747b.mp3",
+      "bytes": 17132,
+      "sha256": "85405ed3729ecd74c49c23c0ff897563b7088874de843a91e9adce39701cd0a8"
+    },
+    {
+      "path": "public/audio/glossary/word-1f4a7eb2612e52da.mp3",
+      "bytes": 17132,
+      "sha256": "91c1206524a2e477711a3ea4d2c9e233ab2246cf6711f0783d3a6bf404dace8c"
+    },
+    {
+      "path": "public/audio/glossary/word-1f8709239d71feff.mp3",
+      "bytes": 18092,
+      "sha256": "1cd34dfe5c0ee50163a88d1527cfaef5f52da110d39fec54825c6cc8b5877892"
+    },
+    {
+      "path": "public/audio/glossary/word-1f950a638e62d2e9.mp3",
+      "bytes": 17900,
+      "sha256": "85314c74146755098d84ce5e292323cbefccfc53635a5698fc224bff9ab5b55b"
+    },
+    {
+      "path": "public/audio/glossary/word-20b2a6356f9e69bb.mp3",
+      "bytes": 17132,
+      "sha256": "6ed19309b9a851a8380bc4bd06443145059bbf1a723a80ee03a2b478f7131646"
+    },
+    {
+      "path": "public/audio/glossary/word-20b303b2d894244b.mp3",
+      "bytes": 17132,
+      "sha256": "ecc808b2621321b0c2380086c486d56f65c53ea21ed7526e53f2d442f4436b94"
+    },
+    {
+      "path": "public/audio/glossary/word-20b3d5a7e919c10a.mp3",
+      "bytes": 17132,
+      "sha256": "b56fa69c7fe25900e9950068f5bcfca61ea78cb3fe3befb9235907ee757194ad"
+    },
+    {
+      "path": "public/audio/glossary/word-216efea72024803b.mp3",
+      "bytes": 17132,
+      "sha256": "f2bd7026ed3a5a1b9ad3c5b9eb688483dfeb4498bea85357091eb1248bcb0661"
+    },
+    {
+      "path": "public/audio/glossary/word-2195189027d649f3.mp3",
+      "bytes": 17132,
+      "sha256": "4e1f9dbc3b5e07b03f9781cffb6a2806760e724d919ee0a07098bea98a0343e0"
+    },
+    {
+      "path": "public/audio/glossary/word-21bed3ff24174b7d.mp3",
+      "bytes": 17132,
+      "sha256": "e6ddf19475cca31fe9c1240f1ff8bf78164ff226782abd9c6c33d541d07755fc"
+    },
+    {
+      "path": "public/audio/glossary/word-22060321297e75db.mp3",
+      "bytes": 17516,
+      "sha256": "9fdc53ee3d8fc4ad82a005e3e5171df630cc1449a0e492e196eb28b1aae7a616"
+    },
+    {
+      "path": "public/audio/glossary/word-231653edb32c796d.mp3",
+      "bytes": 17132,
+      "sha256": "ca76def25ef1a869684a1de8a6b212f517e9d9b8fd722b789977afc389adfc2c"
+    },
+    {
+      "path": "public/audio/glossary/word-2400a6ae63351bf6.mp3",
+      "bytes": 17132,
+      "sha256": "0df2086a5c84c886c1f82ed072a679ce74d933b0c83e8b44610095240c5dfd2b"
+    },
+    {
+      "path": "public/audio/glossary/word-242542dbc33d6b31.mp3",
+      "bytes": 17132,
+      "sha256": "5b37aeb1d36c3cd4ba2ec32cf552663346275651759124ff5de725998448c83a"
+    },
+    {
+      "path": "public/audio/glossary/word-24bb7111c60bd03b.mp3",
+      "bytes": 17900,
+      "sha256": "bf89b2714a9dc4c07bb88ef0e830459812bfff0fe4f727c9598bf90c80b873f6"
+    },
+    {
+      "path": "public/audio/glossary/word-253b95a504ec09a5.mp3",
+      "bytes": 17132,
+      "sha256": "656fa0ac1c0c87a754a17ab9f547fe1eaef09c9bfd1b147b3f1f3b2fc8647c72"
+    },
+    {
+      "path": "public/audio/glossary/word-256e99372f7d0cc7.mp3",
+      "bytes": 17132,
+      "sha256": "32b27fda13d010e49cd735b1baec8065013908623d2135bab061a1fef8a70860"
+    },
+    {
+      "path": "public/audio/glossary/word-25b033f010383423.mp3",
+      "bytes": 17132,
+      "sha256": "fe21526810200a3fa1f532d6841485cac1e0c84b2efb24dff661728810bf9c07"
+    },
+    {
+      "path": "public/audio/glossary/word-25d84060e13b9bf5.mp3",
+      "bytes": 17132,
+      "sha256": "710f4629ed3196d963a5ead5882da2c4a10219c7acf3babc94002a50c2fbbf1b"
+    },
+    {
+      "path": "public/audio/glossary/word-265ebcc43b3bebce.mp3",
+      "bytes": 17132,
+      "sha256": "f1e808455cbc71234c98907a3e55ce6454c447f172a639735a22bf8b39af27b7"
+    },
+    {
+      "path": "public/audio/glossary/word-2751c35f0b768b7b.mp3",
+      "bytes": 17132,
+      "sha256": "2c61f5c321214ef39fe74dae78cfbbe3d8e0027099a9aa7c8c32d00493ceb8d2"
+    },
+    {
+      "path": "public/audio/glossary/word-278cec0f11caf741.mp3",
+      "bytes": 17132,
+      "sha256": "132087c78e8082e7895e34db763b9586837a8a9396c099d9584d822541664a05"
+    },
+    {
+      "path": "public/audio/glossary/word-28ad1c4429eabe15.mp3",
+      "bytes": 17132,
+      "sha256": "bd4cc4f29b5d13532684139598d1521c7699c28486b4d6dd51b79b663967085a"
+    },
+    {
+      "path": "public/audio/glossary/word-28d5a4069a12309a.mp3",
+      "bytes": 17132,
+      "sha256": "6df0627239dd6b4d34a05d06262b44f58a41bc71e4658f8bc26b32f215575891"
+    },
+    {
+      "path": "public/audio/glossary/word-28e9c2b9841ef68a.mp3",
+      "bytes": 17132,
+      "sha256": "457f3d79a9faf7a4e0b6067d239c33691c320ea67cc0ee8f9f284d38c448475b"
+    },
+    {
+      "path": "public/audio/glossary/word-29930f02d99d488f.mp3",
+      "bytes": 17132,
+      "sha256": "3bf76a60e7badef9284b51193c2e07e02de02d491d623b0a88d18fa26cdd9336"
+    },
+    {
+      "path": "public/audio/glossary/word-29e772a3f6005b28.mp3",
+      "bytes": 17132,
+      "sha256": "d032459cd36ea75d44b4c542a1ce1af59899165c21503df31019775b6b8311f8"
+    },
+    {
+      "path": "public/audio/glossary/word-2aa0bc0061298033.mp3",
+      "bytes": 17132,
+      "sha256": "150356d3b7856fa06a54576e9245937bb9a29b2c6fa69ef49739f903dcd4926e"
+    },
+    {
+      "path": "public/audio/glossary/word-2bb34a6d9b8fbfd3.mp3",
+      "bytes": 17132,
+      "sha256": "f5a44f32cec72c86ed119479857fcc24d267e3e22d204c92b7b63edf89eacbb9"
+    },
+    {
+      "path": "public/audio/glossary/word-2bbb5beb6c99079e.mp3",
+      "bytes": 17132,
+      "sha256": "56c29b3adfb7827936f44a3da840b865015c9f692e85f7d81fe333f300b63c97"
+    },
+    {
+      "path": "public/audio/glossary/word-2c063859a2229069.mp3",
+      "bytes": 17132,
+      "sha256": "27083a1f1982c2261dfcd09400fa50e9dbd3e37b14f2fc2cdc745fa9a41157d0"
+    },
+    {
+      "path": "public/audio/glossary/word-2c12b33e2a14c161.mp3",
+      "bytes": 17132,
+      "sha256": "4c6bd5f8ea47f281cc1fe14302e380b60257167eb9fae428098513f9e49aec77"
+    },
+    {
+      "path": "public/audio/glossary/word-2c6994574e465d31.mp3",
+      "bytes": 20204,
+      "sha256": "273e2c90351b6bbdeebbb39d4bf527e2162cc22b2314dcc121aedcf89c69a0e9"
+    },
+    {
+      "path": "public/audio/glossary/word-2c6e5ddbb18017da.mp3",
+      "bytes": 17708,
+      "sha256": "acdbe56d6a52648cc6271cc7b8258e0ce759d7aa694a5e97871c701e90b643ba"
+    },
+    {
+      "path": "public/audio/glossary/word-2d34d1a9252234c1.mp3",
+      "bytes": 17324,
+      "sha256": "c0e8eacc5820968e61e133030cede859839e793dd965a6b4f7a2a7c421a8bba6"
+    },
+    {
+      "path": "public/audio/glossary/word-2dbf2e97f7330612.mp3",
+      "bytes": 17132,
+      "sha256": "0a21ba9bd3f161fdd7d943903888708b044784d0fee75b5b2e16d6d73a267eb6"
+    },
+    {
+      "path": "public/audio/glossary/word-2ddeef1a7dc6fee4.mp3",
+      "bytes": 19820,
+      "sha256": "9773d2ef12cf5c3dccd3d20bdf3e0c938b0e27cb1af2011f49886f43dc622c4f"
+    },
+    {
+      "path": "public/audio/glossary/word-2ed81fe60e7e6ddb.mp3",
+      "bytes": 17132,
+      "sha256": "ca64e20a219401467cf8714950ba6856c7697fdbee5aa5692e75ff0f6be3ccf1"
+    },
+    {
+      "path": "public/audio/glossary/word-2f4f8bbc744b32f8.mp3",
+      "bytes": 17132,
+      "sha256": "1a6602b4ef26caecfd519ba76b09ea0d68c2f9135cfe1eccb9e7a4b9f3c3ec9c"
+    },
+    {
+      "path": "public/audio/glossary/word-2f72a99e08c52be5.mp3",
+      "bytes": 17900,
+      "sha256": "11f4f0984e82cc83861b0c3c499b184d838908cd97d1fed5bc44dc7d5ff9c6df"
+    },
+    {
+      "path": "public/audio/glossary/word-2f8d7ffccbf02280.mp3",
+      "bytes": 20588,
+      "sha256": "a005ee98c61286e35b02533441960ed0807a476f56736e7242c55066a9525108"
+    },
+    {
+      "path": "public/audio/glossary/word-3027f2de9dc46746.mp3",
+      "bytes": 17132,
+      "sha256": "9d4dc7416b4d39aeacc55e04292056e6725fdeba26dc67bafe6f60f5f3669b33"
+    },
+    {
+      "path": "public/audio/glossary/word-30a452fb133388a7.mp3",
+      "bytes": 17132,
+      "sha256": "88efd4377cff4c0be915d13918a290f06b495c4ecd18984e4fb029904747dbed"
+    },
+    {
+      "path": "public/audio/glossary/word-313e759f3d2d3215.mp3",
+      "bytes": 17132,
+      "sha256": "86cb80a557ad57e7f8fbf0e8c08c02a20e275caeb2642189ce9195d49c68ed98"
+    },
+    {
+      "path": "public/audio/glossary/word-31ae29948b679985.mp3",
+      "bytes": 17132,
+      "sha256": "3e7f9410e66399e4b09f7aeb6cf9f737715e34453088e53746b2c21297842d93"
+    },
+    {
+      "path": "public/audio/glossary/word-328976cb90f22b66.mp3",
+      "bytes": 17132,
+      "sha256": "34817bd8d91b3fa9c1ce2132697b993de7ea6277be29fcc42707b71f1d4a87c3"
+    },
+    {
+      "path": "public/audio/glossary/word-3365fa5d13a6e1ec.mp3",
+      "bytes": 17132,
+      "sha256": "e55b9e1e1fe8052676b3c2c9c494831651837e907514d7aef341ae8d3fb02670"
+    },
+    {
+      "path": "public/audio/glossary/word-338279c399bd825e.mp3",
+      "bytes": 17132,
+      "sha256": "c34f629391ee9b30849f1898c4ceee428a554d879e929158e3aa16097deaee53"
+    },
+    {
+      "path": "public/audio/glossary/word-338ab51af7b10c10.mp3",
+      "bytes": 27692,
+      "sha256": "40307b2b3a08382b001a07b136e89b295b98cd5943e704b6c377196630c4b3a7"
+    },
+    {
+      "path": "public/audio/glossary/word-33b014724731a8ab.mp3",
+      "bytes": 17132,
+      "sha256": "0c98feaa79a0cf40f86ddbaeecfeb73d33a1639290182f5196b2f3ddd4eebf8d"
+    },
+    {
+      "path": "public/audio/glossary/word-34338d05ac7c5598.mp3",
+      "bytes": 17516,
+      "sha256": "ed0e7ed7a39b5044d6902fdc7c394c3e952b949f2c5f9a2b92526a244c512107"
+    },
+    {
+      "path": "public/audio/glossary/word-349b6385f690f81d.mp3",
+      "bytes": 17132,
+      "sha256": "4ac825cf3a4aa11d5f63f48da558aaafc7832eb2b634c311728236ac8bc4a01f"
+    },
+    {
+      "path": "public/audio/glossary/word-34f8ea31e92b0806.mp3",
+      "bytes": 17516,
+      "sha256": "29f6433bb11b37d0901becaa3439a0e3e994cf8efc836821e43b9a47e82d5789"
+    },
+    {
+      "path": "public/audio/glossary/word-34fdb46113d0f2cc.mp3",
+      "bytes": 17132,
+      "sha256": "96af04f22c8b628219c47b284b5aa710be703dcdf1fbb0b2aa5fd0ba55970525"
+    },
+    {
+      "path": "public/audio/glossary/word-35a1850a3f99416e.mp3",
+      "bytes": 17132,
+      "sha256": "a579c22411c7bbe313867e19c34af5d2a0c73e8c37a119329a2818f9762d89e0"
+    },
+    {
+      "path": "public/audio/glossary/word-35ea37e855705334.mp3",
+      "bytes": 17132,
+      "sha256": "7f1a0236cad64c5f89aefb2a06afd9548f38edc2b20402217caa4d29fe2e2aff"
+    },
+    {
+      "path": "public/audio/glossary/word-363543c669f85778.mp3",
+      "bytes": 17132,
+      "sha256": "70a25f4dfc6a131615580d7d2d8cda41c5626929870ca721cf57cc46d847b02e"
+    },
+    {
+      "path": "public/audio/glossary/word-36b0aaf82b65c4c3.mp3",
+      "bytes": 18284,
+      "sha256": "9222990949268749db97717f119ac4a2e61dfafa6bb36a36bb3d1a996e9c7f2b"
+    },
+    {
+      "path": "public/audio/glossary/word-376a75663f735857.mp3",
+      "bytes": 18092,
+      "sha256": "58f96d8df5aefef552a1e22b520bdce5a09313e1ae4a8ea54e264bf4c0b8d3bf"
+    },
+    {
+      "path": "public/audio/glossary/word-37b9519e7298bd42.mp3",
+      "bytes": 17132,
+      "sha256": "8d01d4eaadc64aed5c9f0bce6d69f8767d08472cec2bedc168611f50e67dd83c"
+    },
+    {
+      "path": "public/audio/glossary/word-37eaebdab21ee2b8.mp3",
+      "bytes": 17516,
+      "sha256": "76a6feac12419d9708ad34be2ae53187e02d92465d0c0d1138d78145dd6e8057"
+    },
+    {
+      "path": "public/audio/glossary/word-3835455fb836d2f7.mp3",
+      "bytes": 17132,
+      "sha256": "74df5587fc49dcbf7933bef968ea7a68f52ef39306c09ae48c36dfd2c89f039b"
+    },
+    {
+      "path": "public/audio/glossary/word-38689f405198c3e0.mp3",
+      "bytes": 17324,
+      "sha256": "fccd7231f087f597661a16d862c06dde21cacf8ea3b0dbaeadf400aa7d37499f"
+    },
+    {
+      "path": "public/audio/glossary/word-3879300dbc7485f7.mp3",
+      "bytes": 17132,
+      "sha256": "44b835f2f998c196e60812e94282ebae46f9aa696dc14f9584a21634ee05969f"
+    },
+    {
+      "path": "public/audio/glossary/word-389c3ff470474669.mp3",
+      "bytes": 17132,
+      "sha256": "0b06e6c8ce70c94d48de0c88ed50dfd8e20d4034b5c3a650ebc99f6095f0c77b"
+    },
+    {
+      "path": "public/audio/glossary/word-3a3cd7ec4d926e88.mp3",
+      "bytes": 17132,
+      "sha256": "686d7888b07b91975bf56d8a81b914ca8385e6268492bf8788e63fb6a764dfa4"
+    },
+    {
+      "path": "public/audio/glossary/word-3aa54ea49e28e25a.mp3",
+      "bytes": 18476,
+      "sha256": "e10215db3b6476f315c173700924f627a4c2d2ea7a25d4e63b5a92aee5fbaf1b"
+    },
+    {
+      "path": "public/audio/glossary/word-3abecaa4e8cf6b36.mp3",
+      "bytes": 17132,
+      "sha256": "39238d6db7a74c0ebe600172821f88389a3aca210673a789536b298a10caf84a"
+    },
+    {
+      "path": "public/audio/glossary/word-3ad50b4dc14478be.mp3",
+      "bytes": 17132,
+      "sha256": "33ea99d539a5802d754ec5565139ce4af25c2969752460cf0b8d14ef57d79890"
+    },
+    {
+      "path": "public/audio/glossary/word-3afdee0fda194d29.mp3",
+      "bytes": 17132,
+      "sha256": "90a2b81740d2c31495dbd8bb913d2c3dcdb7971571407ba966e899362379374f"
+    },
+    {
+      "path": "public/audio/glossary/word-3b1f8f870c0f7da6.mp3",
+      "bytes": 17516,
+      "sha256": "0946004b0f66e7da7fcd726336b787db54470875204bab4290929e0b934d4409"
+    },
+    {
+      "path": "public/audio/glossary/word-3b480432c64238a1.mp3",
+      "bytes": 17132,
+      "sha256": "4cb2be24a6ae484ae1ac10ec4159f185b2bb0c30484d4db55d75874e844d3b0f"
+    },
+    {
+      "path": "public/audio/glossary/word-3b6defd133063c58.mp3",
+      "bytes": 17132,
+      "sha256": "aa1a73fc5d18e1eb3ccf391993aed51fb851bbb915dcb36b0f9a7283f5297be0"
+    },
+    {
+      "path": "public/audio/glossary/word-3bbbff54549977b7.mp3",
+      "bytes": 17132,
+      "sha256": "fa34ebd76232898719c27f69f39531ed85e00a772fbbaf52deef9a0d1054d731"
+    },
+    {
+      "path": "public/audio/glossary/word-3d8a02fdfc5cd546.mp3",
+      "bytes": 17132,
+      "sha256": "e6f8160cb4586362d36f33c0164debcb2c1675f077bb800a6538b4eaafa1bcf3"
+    },
+    {
+      "path": "public/audio/glossary/word-3e605e98aa557aa8.mp3",
+      "bytes": 17132,
+      "sha256": "3ff060056460fedf8e7554b03b82cdd83d34b22166c4bef0ff69a067c975a438"
+    },
+    {
+      "path": "public/audio/glossary/word-3e8cbd6fec3b2a63.mp3",
+      "bytes": 17132,
+      "sha256": "b3c7d43caa0432b4a7132052f158075c8a032fe4def86e1b42e1daef2fd83bf1"
+    },
+    {
+      "path": "public/audio/glossary/word-3efa0a0c6bbe29ae.mp3",
+      "bytes": 17132,
+      "sha256": "6cdb99310b18531254a0dda5c2c9674550103a6949e3a0553813f1b3e7f46c5a"
+    },
+    {
+      "path": "public/audio/glossary/word-3f01947895742fa9.mp3",
+      "bytes": 18668,
+      "sha256": "d3135517aa753401759afe7d4be2512186056def1d679800e86fafb180b16909"
+    },
+    {
+      "path": "public/audio/glossary/word-4050fc31b14d529a.mp3",
+      "bytes": 22124,
+      "sha256": "129bc19265806869947d7688d7dc6fac6420482b400e9bc7c8aa8b38992a619d"
+    },
+    {
+      "path": "public/audio/glossary/word-408ad0fb16c24961.mp3",
+      "bytes": 17132,
+      "sha256": "61e6d5109bdb32b6d3f6289b98787b631f852e4dca8b46c4a3604e734584f4d1"
+    },
+    {
+      "path": "public/audio/glossary/word-40fd6c54e1af9c22.mp3",
+      "bytes": 17132,
+      "sha256": "3018cd5211ba64310dda65b2bf88a96885b15c0c19c38258e0d60db26c37fdbb"
+    },
+    {
+      "path": "public/audio/glossary/word-411ed39f80cc8893.mp3",
+      "bytes": 18860,
+      "sha256": "0de2f527f4af8d2e39ed70f944a1d0b79e7888ee178131b4d7920ab95f109770"
+    },
+    {
+      "path": "public/audio/glossary/word-412655fb6fb2724c.mp3",
+      "bytes": 17132,
+      "sha256": "295084f919899a813930ce7e53177673be895bbeb3a12890e3369d05690961ae"
+    },
+    {
+      "path": "public/audio/glossary/word-412d516600254aae.mp3",
+      "bytes": 17132,
+      "sha256": "ef5c098547f915356af6d6729f20df5aca4a04a0e049338dde9274a2bf04981f"
+    },
+    {
+      "path": "public/audio/glossary/word-4170de40462f5355.mp3",
+      "bytes": 17132,
+      "sha256": "57e4bec25677d9b54ef6fea791b7a00605e05c8d520cd0d6f878fa5e5e8c8882"
+    },
+    {
+      "path": "public/audio/glossary/word-420f2d39b13c046f.mp3",
+      "bytes": 17132,
+      "sha256": "a82ab518b4bd383f45e064234adc95e2fb6f82d835bc7a181f33c0f042aa3612"
+    },
+    {
+      "path": "public/audio/glossary/word-422be6eba2f4c6da.mp3",
+      "bytes": 17132,
+      "sha256": "1360431c113f6c1d5ac3aa3ae25c3e7fad898bf11df60f3b5ca76cc52e427f71"
+    },
+    {
+      "path": "public/audio/glossary/word-424bc6f75b750bb4.mp3",
+      "bytes": 17324,
+      "sha256": "6201ea94b4eea7e23eb43e7d2f53b00e06f4e8444e68112dddf62dd3d8f23941"
+    },
+    {
+      "path": "public/audio/glossary/word-4274c27beb271a15.mp3",
+      "bytes": 17132,
+      "sha256": "2e1cdd92994dd3bc9329b343cee67e2d97577246be8149e0ec4a6a78169bc21c"
+    },
+    {
+      "path": "public/audio/glossary/word-4293aed79a63f3c6.mp3",
+      "bytes": 17132,
+      "sha256": "8d873305f87754bb091657d0e6912748978aacb86f19db2a78e699c47ca7d48f"
+    },
+    {
+      "path": "public/audio/glossary/word-42e4d5722ed4b70d.mp3",
+      "bytes": 17132,
+      "sha256": "164a86924428a9918a329f5e9b5b20f6864644a85d53103e4f38c16c82ac3986"
+    },
+    {
+      "path": "public/audio/glossary/word-43ad8151ba2ae61f.mp3",
+      "bytes": 17132,
+      "sha256": "9509a4e2d3c3e834ee57f35bb562dfb4106f141beadedccd7b4d1697a6bcc2e6"
+    },
+    {
+      "path": "public/audio/glossary/word-43cfc47250259359.mp3",
+      "bytes": 17132,
+      "sha256": "3274a1f82e10da1ac07b6211fb47c5d768dc82c7b141e0b88b3540251e100bd9"
+    },
+    {
+      "path": "public/audio/glossary/word-43dd906058abd9a9.mp3",
+      "bytes": 17132,
+      "sha256": "59a51a10402777b680bb026bcb14232569d638a2a9a60cebf3d3a37263627026"
+    },
+    {
+      "path": "public/audio/glossary/word-44207dfb0c143936.mp3",
+      "bytes": 17132,
+      "sha256": "d2e52fdb8f3cbaa858e18a69a5be100dde95710fdf9c9a1ad398ea1e0130c917"
+    },
+    {
+      "path": "public/audio/glossary/word-4464acbfb1210b34.mp3",
+      "bytes": 17132,
+      "sha256": "d0f5f0e21c547c965c188a0f9cd4f070632fb8e6d0fecf72e94f293e655da126"
+    },
+    {
+      "path": "public/audio/glossary/word-44e72f3a37a21bd0.mp3",
+      "bytes": 17132,
+      "sha256": "3283a3e302056df75c97097822851f8b3849603f2c03a1de8c4769c9c4875d15"
+    },
+    {
+      "path": "public/audio/glossary/word-4568e1a0d53f7de0.mp3",
+      "bytes": 17132,
+      "sha256": "0a68a3bdc1781a1d81157b2e3332a3b96b7d62dceaffed1b2fef5282aad0576e"
+    },
+    {
+      "path": "public/audio/glossary/word-458c29e904ae4e61.mp3",
+      "bytes": 17132,
+      "sha256": "0cfdd88f0ed1916d56210c5e06698c53548e37cd76fb8e5c1cefdae876cbec62"
+    },
+    {
+      "path": "public/audio/glossary/word-45b42b9a8a84762c.mp3",
+      "bytes": 17132,
+      "sha256": "936c0b0e626a54e23fbc9301fc7964249dc85817c9dcbeeaf429802e198ea14b"
+    },
+    {
+      "path": "public/audio/glossary/word-4628d99c9fcbc678.mp3",
+      "bytes": 17132,
+      "sha256": "25c7b435b5b7dc0dd60dad1ba702750f689ce682276e3e477fa764bf615c1f3a"
+    },
+    {
+      "path": "public/audio/glossary/word-462a9608dd04ecdd.mp3",
+      "bytes": 17132,
+      "sha256": "f922346022488fd7c00c90b26bedd629b7f0cf78cd83577c45cbd0225a197f58"
+    },
+    {
+      "path": "public/audio/glossary/word-46d1cb1bab749450.mp3",
+      "bytes": 17132,
+      "sha256": "7b061a705b6b341a4aa14f8b854cc1ff774b0a244479f09f65915633ad55281b"
+    },
+    {
+      "path": "public/audio/glossary/word-4775c15227331325.mp3",
+      "bytes": 18860,
+      "sha256": "adef20a02d941cbb69684f2ed241526f3f8ee635595523f733ce74f4d22be1e5"
+    },
+    {
+      "path": "public/audio/glossary/word-4795aaf468fa70f6.mp3",
+      "bytes": 17132,
+      "sha256": "06c4338b574df3fc5c520f83aba585f4f77b839e0e9b3b15bcf41c7a3d301ac3"
+    },
+    {
+      "path": "public/audio/glossary/word-47de11fafa28169c.mp3",
+      "bytes": 17132,
+      "sha256": "c59d8aec7304b55b7fa25122bf8de3929ecc8b2b0a6f13a1570191706cb9f431"
+    },
+    {
+      "path": "public/audio/glossary/word-48331b604c932d9a.mp3",
+      "bytes": 17132,
+      "sha256": "01b7ac676061021597e626e9b972ce1aad6e4c3416de2aff69c29fb9191f6c0b"
+    },
+    {
+      "path": "public/audio/glossary/word-4891998e06582db9.mp3",
+      "bytes": 17132,
+      "sha256": "e9e3e7f76a9de9e5beec1fcf659d92ddad6309911827e1899392529d4bb33740"
+    },
+    {
+      "path": "public/audio/glossary/word-490fbb181f3e22de.mp3",
+      "bytes": 18668,
+      "sha256": "0c80dd011b6e6d87400e4a8180df096de322952a5159d9c348967a419bd1c480"
+    },
+    {
+      "path": "public/audio/glossary/word-49132609a96f5092.mp3",
+      "bytes": 19052,
+      "sha256": "4ef91bd868c7a1137b7bc3023e102793d094a94971b86f8436731caec3d854a7"
+    },
+    {
+      "path": "public/audio/glossary/word-49321b3bbc0a7587.mp3",
+      "bytes": 17132,
+      "sha256": "ea841c7296c80d32c85a1b1d5f92759575686ae466c617b6481f5343f0e14cef"
+    },
+    {
+      "path": "public/audio/glossary/word-4a1f261a2acc1aba.mp3",
+      "bytes": 18284,
+      "sha256": "51e822b952c288d7350dcb6523387de3cb6ff5e50c78e5ee62823fbd98bd2fef"
+    },
+    {
+      "path": "public/audio/glossary/word-4a63e2e16366988b.mp3",
+      "bytes": 19052,
+      "sha256": "0bb2ab0b99ef04ef94d9c48706b0d292a3b54277fece6c984f0d0a17eb4a513d"
+    },
+    {
+      "path": "public/audio/glossary/word-4a705a3391dbf75a.mp3",
+      "bytes": 17132,
+      "sha256": "137bd48a46aca93b626cd6ec9e4656d5b0035b277a19ff48920aac7934ec2dc4"
+    },
+    {
+      "path": "public/audio/glossary/word-4ad6adfdc8c2e70b.mp3",
+      "bytes": 17132,
+      "sha256": "0324794cbf72dc5db93d840a9f4073bd49bd718ff4d50f8df40f6a6ca602511d"
+    },
+    {
+      "path": "public/audio/glossary/word-4aec0693d26107b3.mp3",
+      "bytes": 17132,
+      "sha256": "4d39b4705693293850256956a9687f75a35c95538074a750e506c048d0ef525d"
+    },
+    {
+      "path": "public/audio/glossary/word-4b456d870e4e038a.mp3",
+      "bytes": 17900,
+      "sha256": "2b97eb44af284d130dbdbbced7da9fb5b101cfb8a6e8b4e2a2b24d32bf541fae"
+    },
+    {
+      "path": "public/audio/glossary/word-4b638d6ce70e80bf.mp3",
+      "bytes": 17132,
+      "sha256": "b6a54b70f5b85cee4a7f249146f839603b3ee101bb0d336b6ca0db6f098d2037"
+    },
+    {
+      "path": "public/audio/glossary/word-4bf00ca763d59da3.mp3",
+      "bytes": 17132,
+      "sha256": "151d23d3ece6770d627f5be4ff997e6d212909d3dbd95e9e0fd8a8d460601d1f"
+    },
+    {
+      "path": "public/audio/glossary/word-4c08acce787803cb.mp3",
+      "bytes": 17132,
+      "sha256": "1acf2d9e7a7de0f5e18049e8ab8657c7cc2ecd58e34978ca139fc473e28c46bc"
+    },
+    {
+      "path": "public/audio/glossary/word-4c9c51c767fbfe2e.mp3",
+      "bytes": 17132,
+      "sha256": "3d92becab2da9de1350c63310f02d03b4bb3b012aee6f800d655f41ad639ff16"
+    },
+    {
+      "path": "public/audio/glossary/word-4cae03850955cf98.mp3",
+      "bytes": 17132,
+      "sha256": "6c91917fb5cb3bcc81825b4d3b65e8e888dceb28b9a63756f41a761ec1c96c99"
+    },
+    {
+      "path": "public/audio/glossary/word-4ce28a40917730af.mp3",
+      "bytes": 17132,
+      "sha256": "cc277ab529c2d472e170138a6925d48a15a1ab39ab75a80a57cf67ea466ab417"
+    },
+    {
+      "path": "public/audio/glossary/word-4d2272395053231f.mp3",
+      "bytes": 17324,
+      "sha256": "b3dcbd2d72cb487224f7236033a56368966e8dc7e397031058cd6f7c213c0e62"
+    },
+    {
+      "path": "public/audio/glossary/word-4e70c8bea75af8d4.mp3",
+      "bytes": 17132,
+      "sha256": "64af45ee9e214fb2656edb0008594dd159af7ea5512237371565730f02526dd5"
+    },
+    {
+      "path": "public/audio/glossary/word-4f62f04ff00d91ba.mp3",
+      "bytes": 17132,
+      "sha256": "4d01f247cc9cc12fce8099be7e242e8c6e013b4f2cbad32a9f10ee08805ca7ed"
+    },
+    {
+      "path": "public/audio/glossary/word-4fb28592e35782e7.mp3",
+      "bytes": 21932,
+      "sha256": "e5f052cc01cbbd853b1e210b92d3f52078ae17cd0cb6892d52abd61264100e77"
+    },
+    {
+      "path": "public/audio/glossary/word-507f00b7f882bce6.mp3",
+      "bytes": 17132,
+      "sha256": "0a556489e0744c43d8afca71a938959bdab73aa960fe8d315690c11f8a64c066"
+    },
+    {
+      "path": "public/audio/glossary/word-50e9d27339c4a611.mp3",
+      "bytes": 18668,
+      "sha256": "f46ed29eaf016e34ecefe07d618e28bbb231057bbede2c4880e0163fdcf6b93c"
+    },
+    {
+      "path": "public/audio/glossary/word-50ee94a4c7f78c4f.mp3",
+      "bytes": 22700,
+      "sha256": "e0220938c19f56b609fbb09796bedca4d2b24b6dafbe9026e4d67da802093d41"
+    },
+    {
+      "path": "public/audio/glossary/word-5115af3934df7bf1.mp3",
+      "bytes": 19436,
+      "sha256": "b7901365924415228041635d962b083cda2cab7538b71fa053569f477b98b059"
+    },
+    {
+      "path": "public/audio/glossary/word-513fd475b3023ae7.mp3",
+      "bytes": 17132,
+      "sha256": "2f86f556ac4bae94d6fadfe28e35a9962f33e4161a7c2b8fd934d7198c3cbf53"
+    },
+    {
+      "path": "public/audio/glossary/word-51b8b080645a2608.mp3",
+      "bytes": 19436,
+      "sha256": "d6506838c51d34ccbf6de89ae7ee5afefd984f4461e9168ce04bb022130c61b5"
+    },
+    {
+      "path": "public/audio/glossary/word-51e06f57f2c7155e.mp3",
+      "bytes": 17900,
+      "sha256": "731e0d4ec42e9848179b76732c8569bdfe0207592b6bc0f70123a8192a0e3fda"
+    },
+    {
+      "path": "public/audio/glossary/word-524f962c439c0332.mp3",
+      "bytes": 17132,
+      "sha256": "17050ba904baf6411d53103d2c9b452d0e6620496227f3beb9394fb24db16166"
+    },
+    {
+      "path": "public/audio/glossary/word-527a1bd2a251556d.mp3",
+      "bytes": 17132,
+      "sha256": "e0d4911a39f09a3142ae84067976050d27c6757c87c4d9c3e9f46de5f6c4d6c6"
+    },
+    {
+      "path": "public/audio/glossary/word-530178fbf4d0f08b.mp3",
+      "bytes": 17132,
+      "sha256": "b5206d5fb2df1de35375f54d90e528221effadcc6705ed912c745fd3ebc86b47"
+    },
+    {
+      "path": "public/audio/glossary/word-539c4ce354d5f473.mp3",
+      "bytes": 17132,
+      "sha256": "7faa55e922559dc39e55143cef85edf4f5738838ece7f52583799d1695adf075"
+    },
+    {
+      "path": "public/audio/glossary/word-545eccf583a94436.mp3",
+      "bytes": 17132,
+      "sha256": "422e713754140b495141e60f7309327408c9f2a9ee034b75f1e1f4c354cd7dc9"
+    },
+    {
+      "path": "public/audio/glossary/word-5462e2909fce10c3.mp3",
+      "bytes": 17132,
+      "sha256": "e86a2385c0cf169cec6045e2103c39c1728c7e6c943c5c7c8218fa139e1b3cb5"
+    },
+    {
+      "path": "public/audio/glossary/word-5533de2cb2100005.mp3",
+      "bytes": 17132,
+      "sha256": "ab0b1ca50b4bf03db0315c6e1e57836884bf9e2b69c7686a51a6dd35acc5dea8"
+    },
+    {
+      "path": "public/audio/glossary/word-562ecece3ab28b70.mp3",
+      "bytes": 17708,
+      "sha256": "588968f8193cffb04e2efa7f48c28c34f80f009d69c685b952b29cfcae014d8b"
+    },
+    {
+      "path": "public/audio/glossary/word-5665175c00cd65f6.mp3",
+      "bytes": 17132,
+      "sha256": "5b2996cb13408136579e8fa1a1adc7633bb1a4b9e7e5d9c8a23255ec4f7e3c1f"
+    },
+    {
+      "path": "public/audio/glossary/word-577eb8bb74edb9f1.mp3",
+      "bytes": 17132,
+      "sha256": "30f928a1e6a1de115448e1b7fac3e63961bf0cdc8bf9a09e6d7fe83d06cc6ba1"
+    },
+    {
+      "path": "public/audio/glossary/word-578dc4ec5249c947.mp3",
+      "bytes": 17132,
+      "sha256": "c11e864b336ce5fc20a68928e8083e7b3db0f5216f04be13ad357c9b34122182"
+    },
+    {
+      "path": "public/audio/glossary/word-57d335c0c09b3a95.mp3",
+      "bytes": 17324,
+      "sha256": "c527ad2b10d444187b194847855d79d5cd2b629fd91f6efb495f940ef904d8d3"
+    },
+    {
+      "path": "public/audio/glossary/word-580accc7f9efc734.mp3",
+      "bytes": 19436,
+      "sha256": "34d9185f399dd3cc84bfbdb2082f4e3227be2ea13098d0f914fd4cce20d81987"
+    },
+    {
+      "path": "public/audio/glossary/word-58431e5971e47237.mp3",
+      "bytes": 17132,
+      "sha256": "35fe8cbca97cc1eb223eb61079fd9cafad8300e28aca8cc97b0356b3d1baba50"
+    },
+    {
+      "path": "public/audio/glossary/word-596e418f5a93efae.mp3",
+      "bytes": 20588,
+      "sha256": "6954f567b7f8dbbe3e92025d7b468e3e6e8dac8571e1f41f727ba18f32ff161f"
+    },
+    {
+      "path": "public/audio/glossary/word-59a2c4184073075f.mp3",
+      "bytes": 17132,
+      "sha256": "20828a3113106bf9b7bb4805be09b28995838f72d7676366cb5cd39e251ac6c4"
+    },
+    {
+      "path": "public/audio/glossary/word-59d333deda192940.mp3",
+      "bytes": 17132,
+      "sha256": "aae93e44590bad333af24d6444bc32acae649bf3323a7797ab58edf075ee1228"
+    },
+    {
+      "path": "public/audio/glossary/word-5a9c45c06030f79c.mp3",
+      "bytes": 17324,
+      "sha256": "6921ffd83634d87975e25f0ab8203af82ce1f00036e0bbbef7fcbaede6c70014"
+    },
+    {
+      "path": "public/audio/glossary/word-5ab0fe015c34c267.mp3",
+      "bytes": 17132,
+      "sha256": "ff4e8f33a794a2db992aa2802500a5ea6425a94ba0172911f6fe0a774a3cc969"
+    },
+    {
+      "path": "public/audio/glossary/word-5b2734be5db86d39.mp3",
+      "bytes": 20204,
+      "sha256": "53a3cd3790ed9e8b2c9177ca4cf14a31090318b72fd2e59985ef62820b0c1603"
+    },
+    {
+      "path": "public/audio/glossary/word-5b59235bbd17ced9.mp3",
+      "bytes": 17132,
+      "sha256": "18184c352d844bec31fa3ef84a7ea0e389aeac35ab65c4561af9d60acf3df48a"
+    },
+    {
+      "path": "public/audio/glossary/word-5c37d84ba1255b62.mp3",
+      "bytes": 17132,
+      "sha256": "d0fd71cb4a0d09de29f9410f22c5adf4b41e12760f2597391e8b5ddb57ad3d63"
+    },
+    {
+      "path": "public/audio/glossary/word-5cd70b21e658c527.mp3",
+      "bytes": 17132,
+      "sha256": "4c615deb3aed00bedca0c177a50a52ce71e342b823ade22791c55cb846746136"
+    },
+    {
+      "path": "public/audio/glossary/word-5d575e450fa6cf92.mp3",
+      "bytes": 18284,
+      "sha256": "bf4e448e6511541a6dcb99c789a94c3032d1512131b875109aed01d32c4ec7ad"
+    },
+    {
+      "path": "public/audio/glossary/word-5db22f92db735f43.mp3",
+      "bytes": 17132,
+      "sha256": "d8a240899d09962d38d99df6db62c12c2e1669b2727f092215dd420c7b4a13e2"
+    },
+    {
+      "path": "public/audio/glossary/word-5e37abd412407709.mp3",
+      "bytes": 17132,
+      "sha256": "68c2df97c2c359434ca9089fabeab3fd431de8a87b1a4f20380c760dc9b39bee"
+    },
+    {
+      "path": "public/audio/glossary/word-5f8598285be41197.mp3",
+      "bytes": 17132,
+      "sha256": "360adaae9f062b8f4cb51bcbdbd8df7c3d1137243a6da83ec6faae999729a6cc"
+    },
+    {
+      "path": "public/audio/glossary/word-604a065e605b7ba8.mp3",
+      "bytes": 17132,
+      "sha256": "61e48de9c9e231ae1b6bdea028362b3dff65cbfa3cf51e9d6cb2768b172ab8c7"
+    },
+    {
+      "path": "public/audio/glossary/word-608678379788b215.mp3",
+      "bytes": 18284,
+      "sha256": "c7b81b08fdee3686a8708107686ffb8a2646fce4cc41d98351bb13600b2a6c5a"
+    },
+    {
+      "path": "public/audio/glossary/word-613dee6b0642d499.mp3",
+      "bytes": 17132,
+      "sha256": "d2259f40347faa5f5a965c5f28abf514c9a718cbfe08d44af4f7d02f02c33b34"
+    },
+    {
+      "path": "public/audio/glossary/word-613e32e05672d1bf.mp3",
+      "bytes": 17132,
+      "sha256": "7793d45686be31057e74c00e572fdfc08987987512e3a5d3967c97d17f1c50cb"
+    },
+    {
+      "path": "public/audio/glossary/word-61cf81a87ee54eac.mp3",
+      "bytes": 17132,
+      "sha256": "7ce5abd5fb90bdf87f6114771c35de02c2a1d4d0369ffc64f84a1d02808d6143"
+    },
+    {
+      "path": "public/audio/glossary/word-628a89173487694c.mp3",
+      "bytes": 17132,
+      "sha256": "3fd376aa6e35c33710b9fcaf13cf02310d665d7cfdeedfc98136389082dcfda2"
+    },
+    {
+      "path": "public/audio/glossary/word-630ca6b72b9c8714.mp3",
+      "bytes": 19436,
+      "sha256": "85d7bcddf157c210e161c8e853f1cdf069531035a476f89a1544b55fa5e2230d"
+    },
+    {
+      "path": "public/audio/glossary/word-64878e4c46961bef.mp3",
+      "bytes": 18476,
+      "sha256": "35b0c6f8175ba93377d49752e378745617f7314a8dd8d214954ebcd1b1dbbaa5"
+    },
+    {
+      "path": "public/audio/glossary/word-648e553e1a5198f8.mp3",
+      "bytes": 17324,
+      "sha256": "a0f2ef619b98a1c540ca12356e75178f58b26fab344a66bbf9635b3f4ccb1098"
+    },
+    {
+      "path": "public/audio/glossary/word-651d30f88820240c.mp3",
+      "bytes": 17132,
+      "sha256": "8d2144fa13225603bafb2d876ec3ea2a1f420e6dca1ec485054b428425243dba"
+    },
+    {
+      "path": "public/audio/glossary/word-65880f530d703e27.mp3",
+      "bytes": 17132,
+      "sha256": "d3795b8d874af67a022f3e3cdd685dc4c5f5105a1ac685ae53824a4260dafbbd"
+    },
+    {
+      "path": "public/audio/glossary/word-659c9a0ef3ff4269.mp3",
+      "bytes": 17132,
+      "sha256": "faa0976fa71e02d34c52ea2a1cd9fc268b03bb6ed287782ca10a84328cddbc1f"
+    },
+    {
+      "path": "public/audio/glossary/word-65ba698155c69f12.mp3",
+      "bytes": 19244,
+      "sha256": "b7a0bc9848a34a241c066385555e92481acb6bd6ae178449ebff3ba464923d77"
+    },
+    {
+      "path": "public/audio/glossary/word-65e9283d8be43fda.mp3",
+      "bytes": 17132,
+      "sha256": "756c90db862463429bb0428fabc3474a6623e9f530af919ae38fc4c7a8299aef"
+    },
+    {
+      "path": "public/audio/glossary/word-6601321c612745f8.mp3",
+      "bytes": 17132,
+      "sha256": "5d876941c2ef29e017828a91401511a2bbe6c558381b1a7fbd52b2a791fe7dd2"
+    },
+    {
+      "path": "public/audio/glossary/word-6627235f30d112d8.mp3",
+      "bytes": 18860,
+      "sha256": "a54969dc412e268b510b85600761a77a088e22ce585d7404cc740457826ac165"
+    },
+    {
+      "path": "public/audio/glossary/word-6680f503051bdc9b.mp3",
+      "bytes": 17132,
+      "sha256": "8724448afee0c7a5da233873b990ba43cb80cf043d79a33447b65ddde8a33108"
+    },
+    {
+      "path": "public/audio/glossary/word-668f9b8cb8ccfb88.mp3",
+      "bytes": 25004,
+      "sha256": "7f4a4d8a44d81ff8fda5c13597503ec58629b919e97436ca7d277e4801a9376f"
+    },
+    {
+      "path": "public/audio/glossary/word-66a1f92afbd96227.mp3",
+      "bytes": 17132,
+      "sha256": "91948e144d23d314e60a4edab8f5a6b1f1aad350209ca4b218e32b5d629453b5"
+    },
+    {
+      "path": "public/audio/glossary/word-66e975c25b0a753a.mp3",
+      "bytes": 17132,
+      "sha256": "dafaa89e20bb23018d02447f25d87e86c03e060a912bad8cc76f52d843d64476"
+    },
+    {
+      "path": "public/audio/glossary/word-66f29556c171c646.mp3",
+      "bytes": 17132,
+      "sha256": "2b702a453e8f7d2e1acbda66822ea745d460f54135d107a21e2549aaf324b423"
+    },
+    {
+      "path": "public/audio/glossary/word-670d7dbbbef6481d.mp3",
+      "bytes": 17132,
+      "sha256": "41f58e8d79e6244b0e812a69afa6446802dbfe6a4c3d71372403dd4b94b698df"
+    },
+    {
+      "path": "public/audio/glossary/word-672657d143dba55d.mp3",
+      "bytes": 17132,
+      "sha256": "cc87c07657227e7ef90a870b53807ac5dfdb6afbc8f4671a3d86ef8386fdc9d6"
+    },
+    {
+      "path": "public/audio/glossary/word-6729a8a94ed4712b.mp3",
+      "bytes": 17132,
+      "sha256": "22ac2e72efa001e94880b6e3d6f5ae5039b5bba4c83ea7721f8d6b9a238dad6b"
+    },
+    {
+      "path": "public/audio/glossary/word-6763e62c1e10e78e.mp3",
+      "bytes": 17132,
+      "sha256": "7a2b44774fa2987311eede5981e40ddc99e240001ddf0d9cd6caa21fdabf0087"
+    },
+    {
+      "path": "public/audio/glossary/word-676ed712d0a3a348.mp3",
+      "bytes": 17132,
+      "sha256": "ce9f4054c6aacf6736e8a652652011dd9d89999c871257a1e4cae3db3859af3e"
+    },
+    {
+      "path": "public/audio/glossary/word-6799b362b32548ad.mp3",
+      "bytes": 17132,
+      "sha256": "48ba6e55ea5caf56c3de88ac715687fe9e2f8ca43483039ad559fbd9d70c0245"
+    },
+    {
+      "path": "public/audio/glossary/word-67a4c42031eff234.mp3",
+      "bytes": 22316,
+      "sha256": "e2d054d60c3db497292385d25b17d15f8de989ef4268871bf422ef70a9ea32b5"
+    },
+    {
+      "path": "public/audio/glossary/word-67c78443a1fd76f1.mp3",
+      "bytes": 17132,
+      "sha256": "56542f20a21edec7fe3580ac63226b49328fed02a70c50619a42e4de615b70c4"
+    },
+    {
+      "path": "public/audio/glossary/word-691d0fa36df83bdf.mp3",
+      "bytes": 17132,
+      "sha256": "7b5bbf12c0b12a1a7140eab5c25463ffde7eb83756db12b35dca87c6e9c447d5"
+    },
+    {
+      "path": "public/audio/glossary/word-69ae07b96fc7dde1.mp3",
+      "bytes": 17516,
+      "sha256": "71e2039ee11374d222966a6862995819386c2be542650772c6bf0586c2332e82"
+    },
+    {
+      "path": "public/audio/glossary/word-69b53e50db1dc289.mp3",
+      "bytes": 17516,
+      "sha256": "e979cf3d82d17f3597f596cc0573fc478fa919626e2a83bde5d210ba79ee899b"
+    },
+    {
+      "path": "public/audio/glossary/word-69d3510c1c4ec27b.mp3",
+      "bytes": 17132,
+      "sha256": "1b4ba60110171be412d97be1783bc205e57ad9a17008faf7c78082a0b6bd2587"
+    },
+    {
+      "path": "public/audio/glossary/word-6a7f2019d6efb233.mp3",
+      "bytes": 17132,
+      "sha256": "e4d03e76caab483bb42a63508a61e67ba09d64cb3792fd2eb6f777f30d4170fd"
+    },
+    {
+      "path": "public/audio/glossary/word-6accbc3d18ab3107.mp3",
+      "bytes": 18668,
+      "sha256": "0953d58cb032fbbab508139bc5d8f8abd9c71401347ff1cfca4c8186c79f28f1"
+    },
+    {
+      "path": "public/audio/glossary/word-6adfaf43e21320bf.mp3",
+      "bytes": 17132,
+      "sha256": "3fcbc002fbf605fcdd40b9463aac177742c75f74738d8e97aa175ed2abe16bfd"
+    },
+    {
+      "path": "public/audio/glossary/word-6b154f19e5887204.mp3",
+      "bytes": 17324,
+      "sha256": "f18b1a46d0bd42ecfc005a1eec9cd1740a1d0c89c089115fef864d4fae2038c1"
+    },
+    {
+      "path": "public/audio/glossary/word-6ba6ae02d8d3249b.mp3",
+      "bytes": 17132,
+      "sha256": "813eb94ad658ba711dbd1fd556c428f3c3186917ee347fc3b3474c0163ebfe45"
+    },
+    {
+      "path": "public/audio/glossary/word-6bb0a703160f4a26.mp3",
+      "bytes": 22508,
+      "sha256": "aec3def403dc867b3e0d659f6816b396eb3b1037ba74c70724e2de22165d8458"
+    },
+    {
+      "path": "public/audio/glossary/word-6c7d4994a6d65397.mp3",
+      "bytes": 17132,
+      "sha256": "2e2881cc808b4c17480dc41c0c79943356efad691750698b99557fd4da096f40"
+    },
+    {
+      "path": "public/audio/glossary/word-6cc38b4ee1be787e.mp3",
+      "bytes": 17132,
+      "sha256": "98b2deed3908024dc14d2a368145f9e836354ff97db90df125857763e9fedb1b"
+    },
+    {
+      "path": "public/audio/glossary/word-6cd716028b0d5073.mp3",
+      "bytes": 17132,
+      "sha256": "f155378fa8b8111938837d8a46de0a12db408c26c37565e674d0336d3d26901c"
+    },
+    {
+      "path": "public/audio/glossary/word-6d1b8207eeedf241.mp3",
+      "bytes": 17132,
+      "sha256": "006673c1307f88c3b3cb5176270e8cb476c19631c6aa6d1336e6416b5468ea61"
+    },
+    {
+      "path": "public/audio/glossary/word-6d48d025f8f99dd1.mp3",
+      "bytes": 17132,
+      "sha256": "ef0b2a92a96118bf7acefa55a945421174d5cf47439a51964f38544da5e687ce"
+    },
+    {
+      "path": "public/audio/glossary/word-6d874a1d1799fcaa.mp3",
+      "bytes": 17132,
+      "sha256": "198827a70c09f69a93440d7a7170bef43fd7e6def7e0e86559fac6d1e9e7422d"
+    },
+    {
+      "path": "public/audio/glossary/word-6dedd25203919947.mp3",
+      "bytes": 17132,
+      "sha256": "9dbbf3dc52e78d78b84ca0d1398566567792171d3ae64240bfef88b1302e70a8"
+    },
+    {
+      "path": "public/audio/glossary/word-6e97453fbfb13679.mp3",
+      "bytes": 18092,
+      "sha256": "84acd70b25587699d815841a686d1075b0c8b5ef964f83baac79f8fcd6ea5dfe"
+    },
+    {
+      "path": "public/audio/glossary/word-700bc658887cfdab.mp3",
+      "bytes": 17132,
+      "sha256": "16b586278d56100673088d169a097cc7128d81197381d8b7e014657f84bc3427"
+    },
+    {
+      "path": "public/audio/glossary/word-7062f70e893d1152.mp3",
+      "bytes": 19244,
+      "sha256": "a7ca68ee4be2e8d74690f423e111b99c09af30860be752c7d27da44bb3e62648"
+    },
+    {
+      "path": "public/audio/glossary/word-70d50d3c6c43a403.mp3",
+      "bytes": 17132,
+      "sha256": "880f547e03dc173cc461c211ff3a334ac73915d044f6ca7c4b150888c01438ab"
+    },
+    {
+      "path": "public/audio/glossary/word-70ff2871c8b6bef0.mp3",
+      "bytes": 17132,
+      "sha256": "725048a6a4dde19d532459c7dc6abe193e15580b689b301b81f429c4a2483173"
+    },
+    {
+      "path": "public/audio/glossary/word-7143b5add14f02f5.mp3",
+      "bytes": 17132,
+      "sha256": "2865cf803ed76b9f3d68ce7d34b04ed576ec6b380f5b7e3bc1d53c78125b1bc9"
+    },
+    {
+      "path": "public/audio/glossary/word-720a9981aefb3749.mp3",
+      "bytes": 18668,
+      "sha256": "a7b4db52cdf10fe457e5c8bee58c795b18bb23525bbb0cae02c78fb78eabd0af"
+    },
+    {
+      "path": "public/audio/glossary/word-7279cd391f1166cf.mp3",
+      "bytes": 17132,
+      "sha256": "840dda9c5f806f83ade9f5816f100254409771222938cfcca6613dc825a3b1fc"
+    },
+    {
+      "path": "public/audio/glossary/word-72c4f80a609092d9.mp3",
+      "bytes": 17132,
+      "sha256": "e5ee2a6315471b31eb623fee72759bd7cd04f454320d79c642eac45908b10d4b"
+    },
+    {
+      "path": "public/audio/glossary/word-72d595a8c8877088.mp3",
+      "bytes": 17132,
+      "sha256": "d5ac394a351ab221506add7db412d3fa247cff3504417667583ff562ecb2993a"
+    },
+    {
+      "path": "public/audio/glossary/word-732a4e867ce8376a.mp3",
+      "bytes": 18092,
+      "sha256": "52f390354ad15565875e41b98180e7cca534d74a58975e6075b3f1127fa50db1"
+    },
+    {
+      "path": "public/audio/glossary/word-732e78af81b6428f.mp3",
+      "bytes": 19244,
+      "sha256": "e99992455dd359e71d0665a30566bf84ffca7be6ef037767b54bad002b1de681"
+    },
+    {
+      "path": "public/audio/glossary/word-737bf4bcb2a20f96.mp3",
+      "bytes": 19628,
+      "sha256": "9076338bf3a69ef68ebe6ab452e586409c8f3dfc83ee6d37e33d89e81df10a40"
+    },
+    {
+      "path": "public/audio/glossary/word-738ca218d303dd51.mp3",
+      "bytes": 17132,
+      "sha256": "34b7b22520307ea3c22c0ea67ef22640e54f8b4c7e9b30f4d4c0a8813b243aea"
+    },
+    {
+      "path": "public/audio/glossary/word-73be9b6166bbcfe3.mp3",
+      "bytes": 17132,
+      "sha256": "8a4dc00b67da20f571fb99417f7fa1219c31ed8834cb40078aebc24cfa9a719a"
+    },
+    {
+      "path": "public/audio/glossary/word-742d85a804930589.mp3",
+      "bytes": 17132,
+      "sha256": "8fe71731fdf0d3bad606f306585ead11870bb63fc4ab908dec48318b2366eeef"
+    },
+    {
+      "path": "public/audio/glossary/word-74f3f2ad9b89c35c.mp3",
+      "bytes": 17132,
+      "sha256": "d26cb8b58bf8fdd1ea4272da23137838d143e4b2c1baa93b310369ee46f988a2"
+    },
+    {
+      "path": "public/audio/glossary/word-754cc521cd3fe3d7.mp3",
+      "bytes": 17132,
+      "sha256": "2f8eaea74e33fd5a845c213d625289d687a04a74dc8d1c777a4e292c488762e2"
+    },
+    {
+      "path": "public/audio/glossary/word-756617168ebc366f.mp3",
+      "bytes": 17132,
+      "sha256": "4e8907391ccc47f72046b86df2c7bbfacd4644036abbd5a4b99c43375a71edd9"
+    },
+    {
+      "path": "public/audio/glossary/word-756bb6790a3866d0.mp3",
+      "bytes": 18284,
+      "sha256": "d971de0958716fda8c31b174ee8c3bd8004038caf0bae8f8a27a8b8692f22c84"
+    },
+    {
+      "path": "public/audio/glossary/word-75abc7b642021fb6.mp3",
+      "bytes": 21164,
+      "sha256": "5be1ca5446430f7caaec4778225a21fda0a11ef176f32fc29a91474e416adc40"
+    },
+    {
+      "path": "public/audio/glossary/word-76548449d14a84cc.mp3",
+      "bytes": 21932,
+      "sha256": "1acb4b7d59eec5542503829659d87c84d040779661c1a59e0cb5d0b2d10aa020"
+    },
+    {
+      "path": "public/audio/glossary/word-7657e28ee4467d48.mp3",
+      "bytes": 19628,
+      "sha256": "1700abac17cddc95a690f151bf6a9db9308f240dda2e70961670163f6c3042c3"
+    },
+    {
+      "path": "public/audio/glossary/word-76fa5633d6d85dd3.mp3",
+      "bytes": 17324,
+      "sha256": "a636051d9db012a8174648e5bced89e4f4b796487bf1e506f8890edbcea4bbda"
+    },
+    {
+      "path": "public/audio/glossary/word-779ffe1e1a308185.mp3",
+      "bytes": 22316,
+      "sha256": "2c176daa972bc6b3c924367c146269c39b50f14533496c2ae633005c65cb7783"
+    },
+    {
+      "path": "public/audio/glossary/word-77b631016c8646fc.mp3",
+      "bytes": 17132,
+      "sha256": "7196c4baad9d090a0b7286bc42f9e9612103c00b2059834a8b1a922c3b8e53af"
+    },
+    {
+      "path": "public/audio/glossary/word-790bf78c5c0f5d65.mp3",
+      "bytes": 17132,
+      "sha256": "010f931c80cc3921b00b867862fdd0dbec93aa12978f70b278b2646afea65785"
+    },
+    {
+      "path": "public/audio/glossary/word-79128d0e70747514.mp3",
+      "bytes": 19244,
+      "sha256": "adb1e5878acde2f6f140384220efd3e4f27504aa111f69fa7ef23a78d4d5b791"
+    },
+    {
+      "path": "public/audio/glossary/word-7975557fd2ed73a9.mp3",
+      "bytes": 17132,
+      "sha256": "cfbd00e63eefef0a88d76cc2ce4f0bd45db449fcaff025e3a5c0250b5d4348f9"
+    },
+    {
+      "path": "public/audio/glossary/word-7a1f11989ae56dc8.mp3",
+      "bytes": 17132,
+      "sha256": "609814998b6433923791513f5295b69e6f0e86eae5c444bc02f7a171fee4aecb"
+    },
+    {
+      "path": "public/audio/glossary/word-7a5808fa1cbf48ab.mp3",
+      "bytes": 17132,
+      "sha256": "0e7f7687e528919955fa6445d6fafa3c78f63dca223be15b070fd0e0a1d0e2fe"
+    },
+    {
+      "path": "public/audio/glossary/word-7a9c0501b99ecca9.mp3",
+      "bytes": 17132,
+      "sha256": "da7a9833cd5cb8fa612289f19109fea414eeec362bcc56b7a7de99820850f906"
+    },
+    {
+      "path": "public/audio/glossary/word-7af8827b74a4a020.mp3",
+      "bytes": 17132,
+      "sha256": "e7bfb6827b1635d56ccde3f6b496691e3177c334a58a19b6adfd5d5f2ed47e28"
+    },
+    {
+      "path": "public/audio/glossary/word-7af95dcd220e0d28.mp3",
+      "bytes": 19052,
+      "sha256": "4ed0b430251cc892c4ffe1c55598b118a6ab384a41e255466f88ac9d9179e485"
+    },
+    {
+      "path": "public/audio/glossary/word-7b05f5dbbf502a60.mp3",
+      "bytes": 17132,
+      "sha256": "6a566ad32602fbfc18aa8ed7f72fd8df2f548cd942e3327ee2b1801d59e79b97"
+    },
+    {
+      "path": "public/audio/glossary/word-7b5d20d71a241b20.mp3",
+      "bytes": 19436,
+      "sha256": "b4eb5a3bde0b9ed631a05229d3d54291413bf4eaadafa34a198e926220fc2f6a"
+    },
+    {
+      "path": "public/audio/glossary/word-7b98063006b5ad8d.mp3",
+      "bytes": 17132,
+      "sha256": "67092da9a604d6c8d541e1adc255337751fa8e9783997010082f03d85c227d8f"
+    },
+    {
+      "path": "public/audio/glossary/word-7bc2b2e0e00fabe3.mp3",
+      "bytes": 17132,
+      "sha256": "d40f4c948de1fb1d65d726fa15b63daed1a79430175d9aa3af637167ffee7d24"
+    },
+    {
+      "path": "public/audio/glossary/word-7c651014c040aa26.mp3",
+      "bytes": 17132,
+      "sha256": "b2e8f73c0c65f04b745104bacfd42d8d89a281b8734a6827502599b12c10c357"
+    },
+    {
+      "path": "public/audio/glossary/word-7ca985be63b9b56d.mp3",
+      "bytes": 17132,
+      "sha256": "8de1f0a767ae58a09aec73170e99092cfe9dda463430348be6a67dd3cd802d45"
+    },
+    {
+      "path": "public/audio/glossary/word-7e329fb9a05cd9a3.mp3",
+      "bytes": 19436,
+      "sha256": "78db8bb0d9b82205edfb457c17bb5b63d2c91d105c356bdc294f6babaea8f027"
+    },
+    {
+      "path": "public/audio/glossary/word-7e6bf1a9a9a38cb0.mp3",
+      "bytes": 17132,
+      "sha256": "2a8a8512f1683323d296136950386248689a62158cb8a9f7432800486a3ae5f6"
+    },
+    {
+      "path": "public/audio/glossary/word-7ea6498eaa4ba695.mp3",
+      "bytes": 17132,
+      "sha256": "55d2ffb4a75277736d4e12f47f6933c83ea75b64e2f81f0677bfbfeaf743829b"
+    },
+    {
+      "path": "public/audio/glossary/word-7f55e7dd8d4bd807.mp3",
+      "bytes": 17324,
+      "sha256": "b964c66e9f0e5262a361f33300a9ba9ae82654b0577adc118cc24a01861322b9"
+    },
+    {
+      "path": "public/audio/glossary/word-7ffa28b3298c91fe.mp3",
+      "bytes": 17132,
+      "sha256": "8150de7aadcc14bf891f9ee67cfe46601af08975be2615cb80090f4cd8c48429"
+    },
+    {
+      "path": "public/audio/glossary/word-80c504f4e6825199.mp3",
+      "bytes": 17132,
+      "sha256": "89c3b108e1375e7a2a3a64ecc82d1644d8452027059ae81abdb78c55599a1ce0"
+    },
+    {
+      "path": "public/audio/glossary/word-81d6b98f7d21d288.mp3",
+      "bytes": 19628,
+      "sha256": "c0bebdd5f780dc8bf06c227ad96e5fa9a02a8b50899cfb029707c5544f3c2a6e"
+    },
+    {
+      "path": "public/audio/glossary/word-8242b064be85e46a.mp3",
+      "bytes": 17132,
+      "sha256": "0f2329f490582a1810a815eba49d08ff649f404ebaed75b1247ec306392bc3c5"
+    },
+    {
+      "path": "public/audio/glossary/word-82b30fdc4fa720c7.mp3",
+      "bytes": 17132,
+      "sha256": "1560e82f8038908010bab26e90c4bee3c7afd987d084cd7edc10974ca258ee58"
+    },
+    {
+      "path": "public/audio/glossary/word-82d41f95a37fcf85.mp3",
+      "bytes": 22316,
+      "sha256": "57774adb10a24ab74dffe941f897a5f4b93400fdfd255947c6e62120b7911a40"
+    },
+    {
+      "path": "public/audio/glossary/word-82e7dc55fb8c0cac.mp3",
+      "bytes": 17516,
+      "sha256": "397e6c39ea3ca043bb81297a8491d1bcc81057129f728e6926fe37a25b03e9f7"
+    },
+    {
+      "path": "public/audio/glossary/word-832de141d5c1495c.mp3",
+      "bytes": 19244,
+      "sha256": "eda34de531cd0c7a3968001366e13356013d91b51d6b885cc2b58106f0f87a28"
+    },
+    {
+      "path": "public/audio/glossary/word-838c19ac74380e65.mp3",
+      "bytes": 17132,
+      "sha256": "81172772b5b39ab9c9c7cf6e29e9f5427d0108109cd73851f27242a49fda4d90"
+    },
+    {
+      "path": "public/audio/glossary/word-8432d5380283cff1.mp3",
+      "bytes": 17132,
+      "sha256": "65ac78e58b6e97b37c6a5b817b5a2ab8ff76ce3fcb1fca779daa0098d2bbd267"
+    },
+    {
+      "path": "public/audio/glossary/word-848a72441b41f8b7.mp3",
+      "bytes": 18284,
+      "sha256": "a0ae0b633425494174a8807d42aa0b00b95be48c3c448eb846fc1cedaf368f08"
+    },
+    {
+      "path": "public/audio/glossary/word-8493c03281937c3a.mp3",
+      "bytes": 17132,
+      "sha256": "44a525e7830ba63965d314e28c2f3ce1ffcfc5bf566cdedfba7756cb6548a19a"
+    },
+    {
+      "path": "public/audio/glossary/word-862e825a020a338d.mp3",
+      "bytes": 17132,
+      "sha256": "d12d110a225b9fe9a22e52b9041954509c7fe30b65096c6da753daab2c1d4080"
+    },
+    {
+      "path": "public/audio/glossary/word-8724ff2486cd2e3c.mp3",
+      "bytes": 19244,
+      "sha256": "bc1a84ebe4fbf9be24e86693b49048562c2ca88c359f8c1dfbc1d8631eb28991"
+    },
+    {
+      "path": "public/audio/glossary/word-8728cbefedbb81df.mp3",
+      "bytes": 17132,
+      "sha256": "77795b4d94f2f9ba16d949265597de118801ce8a3cb3254940e365382efdd2d7"
+    },
+    {
+      "path": "public/audio/glossary/word-874e8180100c98cc.mp3",
+      "bytes": 19436,
+      "sha256": "a3d8d0fb5d79b8c09b857f2766ef8d80c99d36eac1f190726944cdb24040f8bc"
+    },
+    {
+      "path": "public/audio/glossary/word-87832dd0f5a5eaca.mp3",
+      "bytes": 18668,
+      "sha256": "a1e5c97ea0d193a033724a2ec675e0845f3ddfc12a7b632f8706c7069be65211"
+    },
+    {
+      "path": "public/audio/glossary/word-8792377ec9b55c1d.mp3",
+      "bytes": 17132,
+      "sha256": "507c74aa94a7e2095bb06eafe2cee78bb690935aaf1c748b0bec768909c43d1d"
+    },
+    {
+      "path": "public/audio/glossary/word-884c1dc7b67949f6.mp3",
+      "bytes": 17132,
+      "sha256": "7bdac5244f22f492074d99fd9232d323983efdf9c51bf0670b8c641c43eb17a6"
+    },
+    {
+      "path": "public/audio/glossary/word-88a0d7cace11ec26.mp3",
+      "bytes": 17132,
+      "sha256": "dc86ca3dfbbcabc0665647f48ed45907f4b4b282bdb61e34a2c803dd45626505"
+    },
+    {
+      "path": "public/audio/glossary/word-88a6ab4f6df621d3.mp3",
+      "bytes": 17708,
+      "sha256": "5684e78969f97136edf91e829cde3cdf218047802ee801d1ad77f605b254f789"
+    },
+    {
+      "path": "public/audio/glossary/word-89ccbbc19dec79ad.mp3",
+      "bytes": 17132,
+      "sha256": "a42d4c697ebd12440f905e43a3d64f731170466072ca4129d18da9c7a1181e27"
+    },
+    {
+      "path": "public/audio/glossary/word-8a14dfbde70b352d.mp3",
+      "bytes": 17132,
+      "sha256": "da2c823a0a2acfea635c2afbe37d958ad4538539655641d03983912b71c0385e"
+    },
+    {
+      "path": "public/audio/glossary/word-8a1ab50e25e90927.mp3",
+      "bytes": 17132,
+      "sha256": "71932ca60bcf1849d1920989c3fc392f0e96dafcf4bdbe1ed62cc7aebbd39482"
+    },
+    {
+      "path": "public/audio/glossary/word-8a6a7e85583ee862.mp3",
+      "bytes": 17132,
+      "sha256": "ae96b7c439371ce2d1a0930e369ba136354afa6764e0eecffe9d9daae313eb19"
+    },
+    {
+      "path": "public/audio/glossary/word-8aa9042355272647.mp3",
+      "bytes": 22316,
+      "sha256": "98653ecb2e63d1745582591b20912057f45cdffae6036ae6f18c07fda414c87d"
+    },
+    {
+      "path": "public/audio/glossary/word-8afbf746bedb02af.mp3",
+      "bytes": 17132,
+      "sha256": "59d7a044801bc27e7c6cb3c8b40ab0cadbc45ed21efd840458745d71e54b2638"
+    },
+    {
+      "path": "public/audio/glossary/word-8be844a5a029e21c.mp3",
+      "bytes": 17132,
+      "sha256": "4ae8ce7b4819b160fb5361a021c002346b0916bc5d8b89be10725b667e4a833e"
+    },
+    {
+      "path": "public/audio/glossary/word-8c025ca9052964f5.mp3",
+      "bytes": 17900,
+      "sha256": "8f12c02d99cb8126d8ea16ce1e663cb29d3133a8cecf2fdaf3ed40c36c5a0c16"
+    },
+    {
+      "path": "public/audio/glossary/word-8c7b3245cd1832bf.mp3",
+      "bytes": 17324,
+      "sha256": "5cb105dd8307a0d15b64da9505af034880f673a88c899765d49c171a5accc251"
+    },
+    {
+      "path": "public/audio/glossary/word-8d98cf17c5f03829.mp3",
+      "bytes": 17132,
+      "sha256": "1279222ec34c38449d29f78d1cbd452390ccc57fd408a2ecf3ced467311d5c5b"
+    },
+    {
+      "path": "public/audio/glossary/word-8dc2635c6eb7302e.mp3",
+      "bytes": 17132,
+      "sha256": "de71acff816aedc4ec3fb923454130d4134d3229d82af1142b642a4ce998e0ca"
+    },
+    {
+      "path": "public/audio/glossary/word-8dcedf9852f6a093.mp3",
+      "bytes": 17132,
+      "sha256": "9a4bb865880caa27b13953d0511c9dfdd01a93c791f09ecc43da6f0f62013fe2"
+    },
+    {
+      "path": "public/audio/glossary/word-8ddbf72c379f0e3b.mp3",
+      "bytes": 18860,
+      "sha256": "e6a842165347a166e378a14dd2212d508e725db3bcbe26806c017d87dcf7c5b4"
+    },
+    {
+      "path": "public/audio/glossary/word-8e6af89129a4f6c8.mp3",
+      "bytes": 17132,
+      "sha256": "756780f7ea35f75a5198bdb67129e0799ca297fbcb6076c307b0b3b3d45006ce"
+    },
+    {
+      "path": "public/audio/glossary/word-8ebcde66f458cbbf.mp3",
+      "bytes": 17132,
+      "sha256": "f2c6eba8b486be632d5e588862b8cb00096e05d39a27d56970fcc992efd06f80"
+    },
+    {
+      "path": "public/audio/glossary/word-9114ae96c739c162.mp3",
+      "bytes": 17132,
+      "sha256": "1f7071c7ad074de7ccac01a558ae4c679dfb23bdba2bb804f398e2ced0d558c5"
+    },
+    {
+      "path": "public/audio/glossary/word-917f85c0c92f16ce.mp3",
+      "bytes": 17132,
+      "sha256": "d94cc54b0d8ba18dcc7a2cc5d60856f80c85c7d6c55e4b26b4f2984ac619ceaa"
+    },
+    {
+      "path": "public/audio/glossary/word-92764033902e9700.mp3",
+      "bytes": 17132,
+      "sha256": "6f81e22af3a3066c9827406d1c9e1e1439875fc86339c078cb41fcf36c563580"
+    },
+    {
+      "path": "public/audio/glossary/word-92850b354278febd.mp3",
+      "bytes": 18284,
+      "sha256": "07a6b1b9ccd5cd56696115fb5f7c24df4b69589f843d2992e2398c5bd01ec6a8"
+    },
+    {
+      "path": "public/audio/glossary/word-92aefb5391b41d6b.mp3",
+      "bytes": 17132,
+      "sha256": "3efa8144fa654dc298250426b2d93b0abc23c4d3af46f3379fcca742e850740e"
+    },
+    {
+      "path": "public/audio/glossary/word-92df4a8c7a516c31.mp3",
+      "bytes": 17900,
+      "sha256": "94cd28ce494aa03a4ef5ee235decfb786c262ee4844967808ab076e59916381d"
+    },
+    {
+      "path": "public/audio/glossary/word-93b9c8f10dafebcb.mp3",
+      "bytes": 17132,
+      "sha256": "cb2ea039293ffe40ba637e0c5f10730bcf4dd573000c5f1317ee3e14841be789"
+    },
+    {
+      "path": "public/audio/glossary/word-947d8ea9b88c5ddb.mp3",
+      "bytes": 17132,
+      "sha256": "83b65056def5618d144765e60849cbb16b79898f5749d54a6da56d85a8547235"
+    },
+    {
+      "path": "public/audio/glossary/word-947ea07cccc36819.mp3",
+      "bytes": 17132,
+      "sha256": "62552e28aa7c41a58a5ad544bc27ea91b8d0f8f28ad5107b9a5b2829f96d6a7c"
+    },
+    {
+      "path": "public/audio/glossary/word-95ed3b1feb96a295.mp3",
+      "bytes": 17516,
+      "sha256": "1fd293937573d8e0a1fee070c5bd780f4020394cfda47eced685c7c08a52700e"
+    },
+    {
+      "path": "public/audio/glossary/word-9696757224301298.mp3",
+      "bytes": 17132,
+      "sha256": "b7ab863ffcd28acf045bb7a4ede4b29d32653c3fa2a13103042d1584fb110733"
+    },
+    {
+      "path": "public/audio/glossary/word-9698c7f01341d79d.mp3",
+      "bytes": 17132,
+      "sha256": "a70e4227e60a5bee53ef418c0a5e6c180e9795f3c59422047404fab8e97ade5f"
+    },
+    {
+      "path": "public/audio/glossary/word-96abcde1c4dd006d.mp3",
+      "bytes": 17132,
+      "sha256": "c84545a9b7d4a8b63d117bfd94a5d24a0660a661b306171e2aa4d3ff33eb65bd"
+    },
+    {
+      "path": "public/audio/glossary/word-970f9a005c5481bc.mp3",
+      "bytes": 18284,
+      "sha256": "ba283bf76363423019e068c27861c6a36058eda892af6a0461c2cc3728e8f442"
+    },
+    {
+      "path": "public/audio/glossary/word-972923e792562c32.mp3",
+      "bytes": 17132,
+      "sha256": "bec42d418484293e4c1749c635bddca2533dc7e245815201c897f24c9772b795"
+    },
+    {
+      "path": "public/audio/glossary/word-97b38b4929b63877.mp3",
+      "bytes": 17132,
+      "sha256": "850203c6b2772d87726ee16ffd51141966387fad21928c361a5c4d5190b3342b"
+    },
+    {
+      "path": "public/audio/glossary/word-983b97c042f93e45.mp3",
+      "bytes": 17132,
+      "sha256": "2288b4681e5c6713b56951a8ae97a761df30f36bb42647e8b20e2bcb9d03fa35"
+    },
+    {
+      "path": "public/audio/glossary/word-983f205651f08bfd.mp3",
+      "bytes": 18284,
+      "sha256": "e80f046f6eaab89e58046d0d928b6dbb28b6fd908857c55c9eddf2fe42957b31"
+    },
+    {
+      "path": "public/audio/glossary/word-984438bd977997a5.mp3",
+      "bytes": 17900,
+      "sha256": "856c0bfded08be6b43af1c1c2f859bb366ee8392840d5d2d64b751d047aa1dfe"
+    },
+    {
+      "path": "public/audio/glossary/word-984b91006528d834.mp3",
+      "bytes": 17132,
+      "sha256": "c1febf7ddaa0e5e006a2cb11a72313202102c4eda3a257da241ded2bf7a574b1"
+    },
+    {
+      "path": "public/audio/glossary/word-986ac87000199175.mp3",
+      "bytes": 17132,
+      "sha256": "412bc7e21930731887ab01a0d723d36827b62ce04bf39a52e6e07d4993b6a85d"
+    },
+    {
+      "path": "public/audio/glossary/word-98e14db6e5f90ca8.mp3",
+      "bytes": 17324,
+      "sha256": "e19e4e29379e21015c546b03e028ba424df381995f8e272162bca9a68091e5fc"
+    },
+    {
+      "path": "public/audio/glossary/word-98e7361794fd56a7.mp3",
+      "bytes": 17132,
+      "sha256": "6eb4d6bc979f4efc8ecfc3fc4c681d67042160b7a13550613426f4791cc2f359"
+    },
+    {
+      "path": "public/audio/glossary/word-99b73f45e029d220.mp3",
+      "bytes": 17132,
+      "sha256": "1aa5df961b7d75e75870ff1b4cef9e54390a3d1d9d7c5f97c60a0e990775806a"
+    },
+    {
+      "path": "public/audio/glossary/word-99ed95e11dc3e46a.mp3",
+      "bytes": 18092,
+      "sha256": "8c11df2b36928f429d466878a364320c267d1dc5e72cf179af7ba582a5533e8c"
+    },
+    {
+      "path": "public/audio/glossary/word-9a14e1a267faae2c.mp3",
+      "bytes": 17132,
+      "sha256": "78404a3d529d9269155e5f3ad5ee9a26fc4acaa9595a0c69fe527291c57ca7bf"
+    },
+    {
+      "path": "public/audio/glossary/word-9b7db7191c15a856.mp3",
+      "bytes": 17132,
+      "sha256": "1e052964db8fef033bda7b2eb99e76d89d9ed31c7d2d3844a7c9dba0660be66e"
+    },
+    {
+      "path": "public/audio/glossary/word-9b9e788c1dd49afa.mp3",
+      "bytes": 17900,
+      "sha256": "b14d4e00b000ae3715ce39e8bb7f13f4c2bfa50c720ab12618df62c3763791e3"
+    },
+    {
+      "path": "public/audio/glossary/word-9be97162bd03bfd6.mp3",
+      "bytes": 17132,
+      "sha256": "692d519277db478746c492b8015a3da5cb7224d3c77d09a05da1e163385ee06b"
+    },
+    {
+      "path": "public/audio/glossary/word-9e53fc42eef5d9dd.mp3",
+      "bytes": 17324,
+      "sha256": "b666b5d310e5ac3da8c0d549ea7476ff46ac5005aa6510a74476aa6680943ad4"
+    },
+    {
+      "path": "public/audio/glossary/word-9ff0204ac690b5c7.mp3",
+      "bytes": 17132,
+      "sha256": "d233f990965998faa3861a8e781fccf009879c421953f2212b7bddeb6639ec86"
+    },
+    {
+      "path": "public/audio/glossary/word-a00f9cd4dffd226c.mp3",
+      "bytes": 17132,
+      "sha256": "242e73b9f6f3323a21c22fe21ad308cd78ac07c060e823893d77f08e9f6fddba"
+    },
+    {
+      "path": "public/audio/glossary/word-a069115e74940a2f.mp3",
+      "bytes": 17132,
+      "sha256": "efcc20a2f40b086c11eaa141bbcf4cb78cd7983d1a26aecdd1baf4375a301ccf"
+    },
+    {
+      "path": "public/audio/glossary/word-a07798f688d45e85.mp3",
+      "bytes": 17132,
+      "sha256": "3e241e4a0d37419e67b7ffeb7fd3dab51d580e0d1e55b71620a70b2833d98580"
+    },
+    {
+      "path": "public/audio/glossary/word-a0e3adc7f1cd6c66.mp3",
+      "bytes": 17132,
+      "sha256": "e357309fa66061321053ce267bb56c7f6fb2f4d655b406dc3d92d6a3e6382498"
+    },
+    {
+      "path": "public/audio/glossary/word-a0ff933b24d69c30.mp3",
+      "bytes": 17324,
+      "sha256": "014fe6f49f775ee35fc8195092aadcdede100e5f4210e26395014575126d5355"
+    },
+    {
+      "path": "public/audio/glossary/word-a11e454a6f7dd717.mp3",
+      "bytes": 17132,
+      "sha256": "24e9199ddb480240932ff1ea76ec92c37581cd55c93ef4ff7a3c47791dd7ddc2"
+    },
+    {
+      "path": "public/audio/glossary/word-a228e6b2ef1740a9.mp3",
+      "bytes": 17132,
+      "sha256": "8eb7ccc7f106f3ebecaedb3aca2f6774f200831478a4391cd5c1fda7fc6e6c84"
+    },
+    {
+      "path": "public/audio/glossary/word-a256762491cd2a76.mp3",
+      "bytes": 17708,
+      "sha256": "58e105405a265fcea726a9e753527e26671efae1a676c66c0bbc5b9059cd4298"
+    },
+    {
+      "path": "public/audio/glossary/word-a27de1daf66bdd8f.mp3",
+      "bytes": 17132,
+      "sha256": "0b66a15d9ed6fe4b5a9980d9502566a0fdd540d769874bf4aa1a365cde434e56"
+    },
+    {
+      "path": "public/audio/glossary/word-a2c8941c8f441cb7.mp3",
+      "bytes": 17132,
+      "sha256": "2677360ec41b59ce5b8fc1aaec381fe41075a519240772120fe8b4688dcb5b73"
+    },
+    {
+      "path": "public/audio/glossary/word-a2f562b3a095d98f.mp3",
+      "bytes": 17132,
+      "sha256": "12a9c6951f543d6db438b9e58a45848821e63f6aead9b7961efd58924accaba7"
+    },
+    {
+      "path": "public/audio/glossary/word-a30fc29da4dd0602.mp3",
+      "bytes": 17132,
+      "sha256": "97b5526d22db21ca5a35f2ab91c7089407db06c5fe7fde1df9f629d2e8ab0dee"
+    },
+    {
+      "path": "public/audio/glossary/word-a45245c5d36470e0.mp3",
+      "bytes": 18476,
+      "sha256": "64a6da3df8a727a37efd6168a9aa74be1b90937a5cf220bb7ccf01657c7f86f4"
+    },
+    {
+      "path": "public/audio/glossary/word-a47e123a67e603e1.mp3",
+      "bytes": 19820,
+      "sha256": "4f8a04d177c59d3a5648cb65f80f7d4ad201cecea37fa8fcd7714a6c87c2911b"
+    },
+    {
+      "path": "public/audio/glossary/word-a49d6d3a2dda3cb7.mp3",
+      "bytes": 17132,
+      "sha256": "a69bc3887006b49e160951a71608ebcbcff63d939c6785ea6ca255d2cca2a550"
+    },
+    {
+      "path": "public/audio/glossary/word-a4ebb8ae441c7d9b.mp3",
+      "bytes": 17132,
+      "sha256": "6d514bb953cec1592da05ebede77f4da69ae2045faec599f399c30ea355ecb62"
+    },
+    {
+      "path": "public/audio/glossary/word-a55c00da2b9d28e7.mp3",
+      "bytes": 17132,
+      "sha256": "160af15749063ca68e35c62c8748f5397063e6d5111a9bf9497c1d01db47b393"
+    },
+    {
+      "path": "public/audio/glossary/word-a57aebbb22addb97.mp3",
+      "bytes": 19436,
+      "sha256": "b215981e3291ba49252c8e9a2ff5ac90d38c25b0cf758f4a81a8e6b4939e3d69"
+    },
+    {
+      "path": "public/audio/glossary/word-a5990bfed7d41e83.mp3",
+      "bytes": 20204,
+      "sha256": "e141777ff0eb4996a74511e117667ea6519a30254457e35df899f616fc5cd8c8"
+    },
+    {
+      "path": "public/audio/glossary/word-a5c264038af47c19.mp3",
+      "bytes": 17132,
+      "sha256": "8413e63e5a14885f2bb876be8db1ac37830fe0868d0d05f6f1b4d0600457b5dd"
+    },
+    {
+      "path": "public/audio/glossary/word-a5c7160ccbf28266.mp3",
+      "bytes": 17132,
+      "sha256": "d4f488c0cf3d495941d2a9948d73dde865a74a70428dd320e77652c62c926b0d"
+    },
+    {
+      "path": "public/audio/glossary/word-a60a19083ceeb256.mp3",
+      "bytes": 17132,
+      "sha256": "adda74290f0112179623a158fbcb86288ef3827132ef0d44c63acc8c8627526f"
+    },
+    {
+      "path": "public/audio/glossary/word-a6c141b00825b3c3.mp3",
+      "bytes": 17132,
+      "sha256": "c2c3a2ee45f532bacd4e107040b0b25c83897082e349ef167681dc9304ae3e27"
+    },
+    {
+      "path": "public/audio/glossary/word-a6c1a6c35679802d.mp3",
+      "bytes": 18476,
+      "sha256": "0a60475af33891c13328456827353995d4d3177ab7e1e31fc92e29a3ebcf7f72"
+    },
+    {
+      "path": "public/audio/glossary/word-a749f5291b759944.mp3",
+      "bytes": 17132,
+      "sha256": "1456d37830c3f88ba1a26b6667b5b3b136c6165f2337c1893a6bb00da5dcbc00"
+    },
+    {
+      "path": "public/audio/glossary/word-a854c09e3161dac5.mp3",
+      "bytes": 17132,
+      "sha256": "94bd0322189c5b542e926a60d2ffcb7fad1234d3fe2adda404319d63d5af468c"
+    },
+    {
+      "path": "public/audio/glossary/word-a882075355f49b68.mp3",
+      "bytes": 17708,
+      "sha256": "49f72522414334eef3298d77cd2354f05099ce038ab1cff4b495459d50ea4e3f"
+    },
+    {
+      "path": "public/audio/glossary/word-a8d28b6f3d178aa9.mp3",
+      "bytes": 17132,
+      "sha256": "8ec0270012f1cd7e9ec3e13596c9b97a9f515ed0780fcc1e1972b300dd780da1"
+    },
+    {
+      "path": "public/audio/glossary/word-a9077843b1e35b83.mp3",
+      "bytes": 17132,
+      "sha256": "7825f8e92649eb512320214c655484b653b0950763bdafcfebf6fd29ea254273"
+    },
+    {
+      "path": "public/audio/glossary/word-a951063daf0fb452.mp3",
+      "bytes": 17516,
+      "sha256": "8866fa80f9c9d999dda4d12d9a7fc1ae140b4f7393a2cb2880a268b641a4bb10"
+    },
+    {
+      "path": "public/audio/glossary/word-a95a708ad0f191d8.mp3",
+      "bytes": 17132,
+      "sha256": "ad764ebd018210c64044896444b1a4d6ad790f88962de41e2b195d269359e580"
+    },
+    {
+      "path": "public/audio/glossary/word-a97f51347195406b.mp3",
+      "bytes": 18668,
+      "sha256": "bd39ab5756f532514e70b47f0698304ea85456d51edb59578e3c8e5bfa8f7611"
+    },
+    {
+      "path": "public/audio/glossary/word-aa3050f1d53ba562.mp3",
+      "bytes": 18092,
+      "sha256": "6b3cffd345c28b0aa6d781e9febf1b988ffb748c4a4f8afafce0677a0cd906a9"
+    },
+    {
+      "path": "public/audio/glossary/word-aad708f23731f2d9.mp3",
+      "bytes": 18860,
+      "sha256": "156a346664a06e7416e83fe48fca242e6ca621b43b3c33b9443747bf99d7e27d"
+    },
+    {
+      "path": "public/audio/glossary/word-aadfbb8a1947a351.mp3",
+      "bytes": 17132,
+      "sha256": "23a03347b13924c7c98babd7717f32d69dae772012c7e92a4429626faaebb26a"
+    },
+    {
+      "path": "public/audio/glossary/word-ab9b0d41b39a3a02.mp3",
+      "bytes": 17132,
+      "sha256": "74e5f5b6c22e82c7caea2594861e1a79d72bfad92f53cfbd3f44060ab1a519f3"
+    },
+    {
+      "path": "public/audio/glossary/word-aba663c399db8e80.mp3",
+      "bytes": 19436,
+      "sha256": "7b6784cd33ec34e8e418adb1f458844e74e5573ffd67c665e44c6ac4592505ab"
+    },
+    {
+      "path": "public/audio/glossary/word-ac083259699e0235.mp3",
+      "bytes": 17324,
+      "sha256": "8c6bb3ba69d0926f8b6ce6baa0406594754e7391b24f9f6989260cffefdaa1be"
+    },
+    {
+      "path": "public/audio/glossary/word-ac249dcaaa38d765.mp3",
+      "bytes": 19244,
+      "sha256": "81a671136850b12c823b9f97a0dcffa42d67b2f1dd98692caf0a654957ed4889"
+    },
+    {
+      "path": "public/audio/glossary/word-ac26f8a2a462581e.mp3",
+      "bytes": 19052,
+      "sha256": "c16fa73320bf5f9ba6aaee295a465a88007df6113e03b68bbcd1de82bb2ea165"
+    },
+    {
+      "path": "public/audio/glossary/word-ac944b8bf6dc49d2.mp3",
+      "bytes": 17708,
+      "sha256": "2e2e8c7e02fc6562736d46332d7922e85fc3626adbb02f9cb0a8c2ea4e84850d"
+    },
+    {
+      "path": "public/audio/glossary/word-accbcece32742012.mp3",
+      "bytes": 17132,
+      "sha256": "956de19b9beb45541391c4c98b92e494d080143e7ad0ae0598dc4eacb9114005"
+    },
+    {
+      "path": "public/audio/glossary/word-ad0653d4eb1e65d0.mp3",
+      "bytes": 17132,
+      "sha256": "469132f00d5c43871ac7b59d90e374e8f703202dd9813eb51c855af0b4aa9ea2"
+    },
+    {
+      "path": "public/audio/glossary/word-adbad35289041f02.mp3",
+      "bytes": 17132,
+      "sha256": "e4247724c6b686d87ef1b824511763a0688a054bdb858d4a72f9b623ac2770c6"
+    },
+    {
+      "path": "public/audio/glossary/word-ae9bcbbc91f029a9.mp3",
+      "bytes": 17132,
+      "sha256": "619373ebca27a38946be4494d108c39d0551a3180e07df82f67b7480254d7ab9"
+    },
+    {
+      "path": "public/audio/glossary/word-aecc4c8e09ca924b.mp3",
+      "bytes": 17132,
+      "sha256": "1c6a0fc105d8ece19699197aaffc15870359be18ccf6ad04caeb0d72cbcb1c5f"
+    },
+    {
+      "path": "public/audio/glossary/word-af56d4d99934b2de.mp3",
+      "bytes": 17132,
+      "sha256": "34ba3619a39ed91f82ddab9e679c40796cc0cea0bd77c1a9cf2fe2b172bb0c98"
+    },
+    {
+      "path": "public/audio/glossary/word-b11628100c1ccf85.mp3",
+      "bytes": 17132,
+      "sha256": "057d0deadab9787669c232f57fa597336010debe7808c8bd208d03408992fd66"
+    },
+    {
+      "path": "public/audio/glossary/word-b23fa2fe95608aad.mp3",
+      "bytes": 17132,
+      "sha256": "9ffd469cbc31b284e50777a8d5d32bec6fb4c37e1efa468467d1a92d74c23eba"
+    },
+    {
+      "path": "public/audio/glossary/word-b33602f9443cae4d.mp3",
+      "bytes": 17132,
+      "sha256": "c481dd65be816957c7a03aead2130a6a1dd8bbcef2f23346295c5081b2108da1"
+    },
+    {
+      "path": "public/audio/glossary/word-b4104b31a41cddb9.mp3",
+      "bytes": 17132,
+      "sha256": "957391b3ac2d11866ddd553302369fd239a2ab2534925575d358762a478aab99"
+    },
+    {
+      "path": "public/audio/glossary/word-b55bab6ee3aa14c8.mp3",
+      "bytes": 17132,
+      "sha256": "d883b39672cc92cd81a428b310e5b36c89aaa773673ce4088dded9c2dba1564e"
+    },
+    {
+      "path": "public/audio/glossary/word-b56c092d45621538.mp3",
+      "bytes": 17132,
+      "sha256": "c884f8749438b8c8220407a1e81a4652448250e1686ffc1a8f6bf12bbcdba8f1"
+    },
+    {
+      "path": "public/audio/glossary/word-b59337ad64d0be39.mp3",
+      "bytes": 17132,
+      "sha256": "665319885e18b0dc0838587fdce4af85d5714d6e6af7f2c06099f31cfb6386e2"
+    },
+    {
+      "path": "public/audio/glossary/word-b71884b0d0c8a72f.mp3",
+      "bytes": 17132,
+      "sha256": "77a260a4a065f28649ba16dd365bcbe8f39c70f2c94e4800f01b1633eca4abac"
+    },
+    {
+      "path": "public/audio/glossary/word-b785e7c4b0d7cd68.mp3",
+      "bytes": 17132,
+      "sha256": "e3ee511a3a51595c44e89b6f535d8ddb5a7f77bc467c6c8d3400e477fc2fa2da"
+    },
+    {
+      "path": "public/audio/glossary/word-b8da657393967ce4.mp3",
+      "bytes": 17132,
+      "sha256": "17b02b34e70dc27e7eee1d191e8c5874715428c29f85ac30902a0f73130769ea"
+    },
+    {
+      "path": "public/audio/glossary/word-b92e79d16726128b.mp3",
+      "bytes": 17132,
+      "sha256": "340df30709c7927e74bb8ccd369c4177388aa308d1fc9fa0f334dae4d3e22af1"
+    },
+    {
+      "path": "public/audio/glossary/word-ba2f11469392ae61.mp3",
+      "bytes": 18476,
+      "sha256": "81418ea4600041a8ecfcaef0f631c5732b29f7ff8ab11efce35c2ea5e65218a2"
+    },
+    {
+      "path": "public/audio/glossary/word-ba4d4c3c644f712f.mp3",
+      "bytes": 17132,
+      "sha256": "e02ab20c25a9bf1ba5e3bfd9ef142ec93453577b854cd06bc2f4a741033da6d6"
+    },
+    {
+      "path": "public/audio/glossary/word-bbb685eab2782c1d.mp3",
+      "bytes": 17132,
+      "sha256": "73b876e1410546c6071ea2e89287487bfb86ad01aac1e60b902ab6620a2b35ff"
+    },
+    {
+      "path": "public/audio/glossary/word-bbb89349be5ebb56.mp3",
+      "bytes": 17132,
+      "sha256": "e9205d5bb7959f3ff7229482410c2babd4071d02d34ab075a7d877ef6b0eef14"
+    },
+    {
+      "path": "public/audio/glossary/word-bbc399bfe62541af.mp3",
+      "bytes": 17132,
+      "sha256": "0d5da91663628fdd9a69e071c1b442748e3f6db1797fc920df8da73d327a5f9b"
+    },
+    {
+      "path": "public/audio/glossary/word-bbef886bb38bb6f8.mp3",
+      "bytes": 19436,
+      "sha256": "90a35853e52577526c0d751c4074332e156dd0a60c642fdbbea0b92e35252575"
+    },
+    {
+      "path": "public/audio/glossary/word-bbf31f8738f1d4ac.mp3",
+      "bytes": 17132,
+      "sha256": "df31d35478ddb1c89ccd1d687720c3f3327439737cfe8394db24597e661cbeb5"
+    },
+    {
+      "path": "public/audio/glossary/word-bbfad586df826174.mp3",
+      "bytes": 17132,
+      "sha256": "96cab23e6009deb9e87bcf10b08c60233c34964bcdfa1d95b8ced117cf930534"
+    },
+    {
+      "path": "public/audio/glossary/word-bc4108d72ccf87ab.mp3",
+      "bytes": 17708,
+      "sha256": "baf35d72e3177d28b5219700583fb19626642a990b1bc72b0dfddf42d6306807"
+    },
+    {
+      "path": "public/audio/glossary/word-bc503c9e3b0e96ee.mp3",
+      "bytes": 17324,
+      "sha256": "573e3cf561ef17722de9ebed4c9057d3cf1f190ab7170e26dcc7a47472929c96"
+    },
+    {
+      "path": "public/audio/glossary/word-bc805cf41f9f15a7.mp3",
+      "bytes": 17132,
+      "sha256": "373261e9e3f781bf8b7d0ad4a3fc6b02efd0c024a27c510be404d189a35cc828"
+    },
+    {
+      "path": "public/audio/glossary/word-bc8a2cfe9062f10e.mp3",
+      "bytes": 17708,
+      "sha256": "55b289cda132136432b511011de1088f30f738d854b2cf4329146d9c0a286c9b"
+    },
+    {
+      "path": "public/audio/glossary/word-bd64da71b7997a20.mp3",
+      "bytes": 17132,
+      "sha256": "c8c117137057b3611312c8dd51c60dad68b95d8e0aaaaaae0312bd0bdae9e244"
+    },
+    {
+      "path": "public/audio/glossary/word-bdb26456db1b0d34.mp3",
+      "bytes": 17132,
+      "sha256": "878795c88b42bee0dba171ba8cafd3f41a444105fd51f08c0517483a1e110574"
+    },
+    {
+      "path": "public/audio/glossary/word-bdd10285f0f537bd.mp3",
+      "bytes": 17132,
+      "sha256": "99eecafa06f183d282ee6d54c8f51db071f8f5154249690764888a899985def7"
+    },
+    {
+      "path": "public/audio/glossary/word-bdfddb5f837ad4ca.mp3",
+      "bytes": 17132,
+      "sha256": "d247112839321ad50569766472ad802ad325f14a95bded8f34db5a731da77b32"
+    },
+    {
+      "path": "public/audio/glossary/word-be37bd236977d969.mp3",
+      "bytes": 17708,
+      "sha256": "fe94f006b8645f885f8a0770025ba1fc5521a812a9797afc00485f9cde60131f"
+    },
+    {
+      "path": "public/audio/glossary/word-bf2480fc773534ea.mp3",
+      "bytes": 17132,
+      "sha256": "11e1600a74c33bf2677354f6023c294237626dbeed6d939dd4925365dc0dcc91"
+    },
+    {
+      "path": "public/audio/glossary/word-bf4e5e9143ccebec.mp3",
+      "bytes": 18668,
+      "sha256": "4f11b0c4271a1435e719eced91c4a153cfdb6256f94d85c78e79035326312669"
+    },
+    {
+      "path": "public/audio/glossary/word-bf9405385cbc525f.mp3",
+      "bytes": 17708,
+      "sha256": "f2b313364da6534b2961b81e623db9eb13b546287a67215f6829bca155999348"
+    },
+    {
+      "path": "public/audio/glossary/word-bfd3d5393d973b78.mp3",
+      "bytes": 17132,
+      "sha256": "f8d616443436f8effd6fc84a63bde15d4cf2e87d0738135afb7d44ee31b1c312"
+    },
+    {
+      "path": "public/audio/glossary/word-c070e1b3c7d2a7b7.mp3",
+      "bytes": 17132,
+      "sha256": "a16824088f3e3d316ab301d04b26df40d98ff9dba5286fb53f8e3b013907ee98"
+    },
+    {
+      "path": "public/audio/glossary/word-c07261275e223cd1.mp3",
+      "bytes": 17132,
+      "sha256": "d7ed9a65efdc9faa5a4ebafae4b8ab6808adfb9725a8e0b7c220a5e8875a4ab5"
+    },
+    {
+      "path": "public/audio/glossary/word-c0c33f2dd029ce0c.mp3",
+      "bytes": 17132,
+      "sha256": "d8c035ea46926fa4b25feb84c0dfa367cd196719f0e1dc490c21a84d62fcfb29"
+    },
+    {
+      "path": "public/audio/glossary/word-c131eadce80b1963.mp3",
+      "bytes": 19436,
+      "sha256": "92bfca431f60ac7b8868e37fcfa2058695361a0db561b7d56d47f4323fc6e7b4"
+    },
+    {
+      "path": "public/audio/glossary/word-c1b777367516b493.mp3",
+      "bytes": 18092,
+      "sha256": "f8299ea3ea1d2d033c72eeedf982e200b4048351f8b45e55b5d1a09aae9a64c5"
+    },
+    {
+      "path": "public/audio/glossary/word-c255c81558846564.mp3",
+      "bytes": 17132,
+      "sha256": "523b3ffc5ac5ea23cd8c37e3252db4d15804367df5b581f7144513230c945a28"
+    },
+    {
+      "path": "public/audio/glossary/word-c37db72e76e1b1c2.mp3",
+      "bytes": 17132,
+      "sha256": "671c2605bf16f2496fe4f6f5f1801374e5bff3586ce9310e4a96ffaaa624a303"
+    },
+    {
+      "path": "public/audio/glossary/word-c406f85467776f83.mp3",
+      "bytes": 17132,
+      "sha256": "6cd177896ddd96cda28b7bec1a0ec0dae93e9f3fa1e40ed2cbdc96b55b6bfd8b"
+    },
+    {
+      "path": "public/audio/glossary/word-c41d295f5d9bbd77.mp3",
+      "bytes": 17132,
+      "sha256": "47a8c197f266084ff845997090d7db3f9a63cfaffb6283ee912ce4f89cc0ac4b"
+    },
+    {
+      "path": "public/audio/glossary/word-c4520135c22f0212.mp3",
+      "bytes": 18476,
+      "sha256": "77bb1c01a22fba5b18f341bd7ff9589f359e0592c3132d2a918393b2fe7414be"
+    },
+    {
+      "path": "public/audio/glossary/word-c46af9b88c282bd3.mp3",
+      "bytes": 17132,
+      "sha256": "d88bc25124c4b03e7c33a05edeab0d819e32afbc91f663204fbf6a951a10786a"
+    },
+    {
+      "path": "public/audio/glossary/word-c4c363a35ab7dc88.mp3",
+      "bytes": 17132,
+      "sha256": "55dfd4ae495208d455e716a00c38fc12a72f9a5911b0b104fe3f28d33203a22a"
+    },
+    {
+      "path": "public/audio/glossary/word-c4ef0c3184c91e2c.mp3",
+      "bytes": 22124,
+      "sha256": "2e56671c1d8b7ba72985af4afdda3928b20c053b8691644f0a16039138e3e997"
+    },
+    {
+      "path": "public/audio/glossary/word-c50356d92b8cd0e3.mp3",
+      "bytes": 20012,
+      "sha256": "13a36b83fa6926686bac7617a117f77139cac59425b74f351afeb112ad4a8c35"
+    },
+    {
+      "path": "public/audio/glossary/word-c54ecdde469052cb.mp3",
+      "bytes": 17132,
+      "sha256": "69a70b39a7f42021ca2ff379eea17243e648508100a35fb5f41d4599e3ad6e9c"
+    },
+    {
+      "path": "public/audio/glossary/word-c556e50fe80fe35b.mp3",
+      "bytes": 17132,
+      "sha256": "9866cd54d8e010ac754224ef64fe47feb19da7e809cead49b38bf3f08a8c2d3d"
+    },
+    {
+      "path": "public/audio/glossary/word-c55db9466cb85aaa.mp3",
+      "bytes": 21932,
+      "sha256": "0010228cd5153fc4c80f22e87542e757ce4523203e812982d76d4db780af0f96"
+    },
+    {
+      "path": "public/audio/glossary/word-c5a501d128602334.mp3",
+      "bytes": 17132,
+      "sha256": "050e0a15cbf222befcdb24912268749639fe14d6f542bab48827343506574aef"
+    },
+    {
+      "path": "public/audio/glossary/word-c5c27e68e0a80174.mp3",
+      "bytes": 17708,
+      "sha256": "47e63396afe3a86d58ddf6a24fe15daf44cbb3db5c5647c328b4164194cab83f"
+    },
+    {
+      "path": "public/audio/glossary/word-c60b65d22b105edb.mp3",
+      "bytes": 17132,
+      "sha256": "e654e55a909880932534c1ffd9643da52cf5a29bfd64494130d29f13d5b6ae9e"
+    },
+    {
+      "path": "public/audio/glossary/word-c63fd33613c34f00.mp3",
+      "bytes": 17132,
+      "sha256": "321a0794a685df3e97f8003e1d2c4497609931c1728fdf38f40fcdda05502798"
+    },
+    {
+      "path": "public/audio/glossary/word-c6689061f107c638.mp3",
+      "bytes": 19052,
+      "sha256": "fbf890838e4798e9e0e707abf0bd1be2d3d47d060a8674a5e6a5ccf3c80ecdcf"
+    },
+    {
+      "path": "public/audio/glossary/word-c6bd02af905b888f.mp3",
+      "bytes": 19436,
+      "sha256": "477cab888583de8593af0a11ea7c9a1124974ea83bb954a3a6cb95003195be91"
+    },
+    {
+      "path": "public/audio/glossary/word-c6d17e7b1747d723.mp3",
+      "bytes": 17132,
+      "sha256": "8ea36113fae5644c4de781811d8f6ecf92282b171553b2ddea8bc6e0b3a0579e"
+    },
+    {
+      "path": "public/audio/glossary/word-c82a42a24fad84c9.mp3",
+      "bytes": 17132,
+      "sha256": "880e3a101851f4f3ce39c6bc8774bfc08fe85f42b82d9c2498c1303cdcfb4432"
+    },
+    {
+      "path": "public/audio/glossary/word-c83278d64a27912d.mp3",
+      "bytes": 17132,
+      "sha256": "1cff4f0c0bbfb0473ec33872429d857f011bd12db96d3da8a5f81d74431d9abe"
+    },
+    {
+      "path": "public/audio/glossary/word-c896005ead783a43.mp3",
+      "bytes": 19052,
+      "sha256": "7089d00f23689a067aff752577f05914985dcc49a8808c0fef16284a266f1aac"
+    },
+    {
+      "path": "public/audio/glossary/word-c8d1cb0f233223d6.mp3",
+      "bytes": 17132,
+      "sha256": "267bb7f1a1c1455342e1122c61ecfefe2b939719ad2853568731d004eae200df"
+    },
+    {
+      "path": "public/audio/glossary/word-c8f01bba65e20fd0.mp3",
+      "bytes": 17132,
+      "sha256": "6f56bfa059e1eb24b1d36188b841a8e69762c2363ca6dd895eb080b00fe9b8ca"
+    },
+    {
+      "path": "public/audio/glossary/word-c8ff0cb33b644767.mp3",
+      "bytes": 25772,
+      "sha256": "9de8a54acb3228a8042bfed6cf487d4ce00c467564a8248b13f10f26151cdc2e"
+    },
+    {
+      "path": "public/audio/glossary/word-c92b8a77b45dd4ef.mp3",
+      "bytes": 17132,
+      "sha256": "1c20e1c9f5ec0c802a8648a2ff83fc6ec6ef1f07fd21ea162490c18cd1909e4f"
+    },
+    {
+      "path": "public/audio/glossary/word-c965ebc6a8caa8fd.mp3",
+      "bytes": 17132,
+      "sha256": "11d122cd217a9860adef1e160b60f1e23066091c0cc1c4b214f1bfa5f66c9478"
+    },
+    {
+      "path": "public/audio/glossary/word-c99f38071d1755b4.mp3",
+      "bytes": 17132,
+      "sha256": "6ebeee4a81c489d0f987982f7cf64da688c4c848750984eff305efeeb7d56134"
+    },
+    {
+      "path": "public/audio/glossary/word-c9b85578b9288fac.mp3",
+      "bytes": 17132,
+      "sha256": "e5b4ae1cda920ade13ad8e7fa4c0dbb75140f3e0925ad3b62b982a25d9469c5c"
+    },
+    {
+      "path": "public/audio/glossary/word-ca33541d6344685d.mp3",
+      "bytes": 17516,
+      "sha256": "df0f9fb4d299dd3bf15eafe97469356c2ba5c050fb997ee848b2be3e75c4063d"
+    },
+    {
+      "path": "public/audio/glossary/word-cc23463d424e2365.mp3",
+      "bytes": 19052,
+      "sha256": "0f1cd7d8c105f95d6e446ec85a959050d9c54ee9f4e24488255f15c2d52443a3"
+    },
+    {
+      "path": "public/audio/glossary/word-cc46a19bd7d765b1.mp3",
+      "bytes": 17132,
+      "sha256": "d5cb342b46147402e3aa29353c265c4e11a44faec985d354bf03b188bf76e976"
+    },
+    {
+      "path": "public/audio/glossary/word-cc5c065ae3040be0.mp3",
+      "bytes": 17324,
+      "sha256": "4eeba716a7c6f8c739d3f0c21a483a6d2503a15724a1e8a1db620d7f40f7310a"
+    },
+    {
+      "path": "public/audio/glossary/word-cd5d3722298b02a8.mp3",
+      "bytes": 17132,
+      "sha256": "9ab6c9afbb22f8a64e3ab0fb26d1c4a7ad1d8011adc8352d688d093d700833f3"
+    },
+    {
+      "path": "public/audio/glossary/word-ce427b8e7cebbee4.mp3",
+      "bytes": 17132,
+      "sha256": "5a52c46ab73021470741a066bc6f657098620661cd06847669d2372dc75235a0"
+    },
+    {
+      "path": "public/audio/glossary/word-ce96d6fbba708186.mp3",
+      "bytes": 19436,
+      "sha256": "249e6bebb8a451dc13f054e543743221d2a9380d9c46fc3776c53e498268d5b6"
+    },
+    {
+      "path": "public/audio/glossary/word-cec4213cb0f6927e.mp3",
+      "bytes": 20396,
+      "sha256": "99344a0b8d45524f1706ff39a2a4badccb9dd33161ae186748d38975235765e3"
+    },
+    {
+      "path": "public/audio/glossary/word-cef12d470a5cda24.mp3",
+      "bytes": 17132,
+      "sha256": "90dd40a064f7b71ae4eb6e7101acb9332fa1dcce6bd639a5712f9d4db1f91837"
+    },
+    {
+      "path": "public/audio/glossary/word-cef4a3e39b5abb0e.mp3",
+      "bytes": 17132,
+      "sha256": "f766106427e18102e7608af0ff4748fc517717d00dbc9a4b6afa83ba72decf3a"
+    },
+    {
+      "path": "public/audio/glossary/word-cf08d06853d57c37.mp3",
+      "bytes": 21356,
+      "sha256": "91ff2c8caf46ed075ef00dcd9e5789da20493c024976b12d73a2854e73a55d27"
+    },
+    {
+      "path": "public/audio/glossary/word-cf15c63c4a7ee41d.mp3",
+      "bytes": 17132,
+      "sha256": "6b265c9ba3b1684c7b4a1e4926df047275f4ae1b1b30b44a0d647adc09ab8e1b"
+    },
+    {
+      "path": "public/audio/glossary/word-cf70ee470f1a21de.mp3",
+      "bytes": 17132,
+      "sha256": "0f57a92aca43fa8f31064af08b696e86a283b3bcd8aec64db56e9889fec9fe96"
+    },
+    {
+      "path": "public/audio/glossary/word-d0ffcc42553e29fc.mp3",
+      "bytes": 17132,
+      "sha256": "6a59b04fac98d02cb5df14b920334c292cf0ad1bc8b314d7ddabeb840ba6865e"
+    },
+    {
+      "path": "public/audio/glossary/word-d444902437ddc5bf.mp3",
+      "bytes": 17132,
+      "sha256": "9a08dc5fe72ea412af2f26994f895c776b69528913f5e212a433a5692704e9ee"
+    },
+    {
+      "path": "public/audio/glossary/word-d4771eecbfac2dce.mp3",
+      "bytes": 19052,
+      "sha256": "7011869b1ab9bf5edf874afadc9e79899832cf37bd09f524cdcc5a2c09a041d7"
+    },
+    {
+      "path": "public/audio/glossary/word-d59588def9be115f.mp3",
+      "bytes": 17132,
+      "sha256": "0248fe7e5c1752f3d995f6ce2b1dd7801b03eccdf9e67af887cedd10c72a1929"
+    },
+    {
+      "path": "public/audio/glossary/word-d614b245c0795312.mp3",
+      "bytes": 17708,
+      "sha256": "136a8836553a4ac98e8a81e19ac21b21aad577d88e6f8d74465107c4b2e1d801"
+    },
+    {
+      "path": "public/audio/glossary/word-d6438db61b50359a.mp3",
+      "bytes": 17132,
+      "sha256": "0eeaddab7980e3fe85af844146831788dafb2473a4e5580bd0495b4b420772e3"
+    },
+    {
+      "path": "public/audio/glossary/word-d66dbe44a24240d3.mp3",
+      "bytes": 17132,
+      "sha256": "0eac26d2159451c33ba383a6016e22392da11fb6e29b25b134512b2572cda778"
+    },
+    {
+      "path": "public/audio/glossary/word-d6ec824d96de102a.mp3",
+      "bytes": 17132,
+      "sha256": "3bfb38f7b585f650972b1a72a37a61c11757b895359797779e2521c477daa4d9"
+    },
+    {
+      "path": "public/audio/glossary/word-d75b12595f284c26.mp3",
+      "bytes": 17132,
+      "sha256": "3e274dbfb4c37c2cd37a8b0edf089f250395d720f55512508771819b09720f6b"
+    },
+    {
+      "path": "public/audio/glossary/word-d7af22695cdcc4f9.mp3",
+      "bytes": 17132,
+      "sha256": "d03976e170ed20fd4ce5780d50800eb45d503f000826d7a6ec6924715e75fbbe"
+    },
+    {
+      "path": "public/audio/glossary/word-d7fe8d0bdb806960.mp3",
+      "bytes": 17132,
+      "sha256": "224412a5e23c7be3cbf4d335d895227edd5acbdb90b804a12b6aaf1819272e95"
+    },
+    {
+      "path": "public/audio/glossary/word-d828588108141b59.mp3",
+      "bytes": 17132,
+      "sha256": "4eaf86b2e0c750c83dd73cfef91a598f11c4b19368db2a74b2deb4d1c5c7aebd"
+    },
+    {
+      "path": "public/audio/glossary/word-d83e7ac85d6fa9b0.mp3",
+      "bytes": 17132,
+      "sha256": "5e8af3113eb24dfb6e77c64acd15b410a139b9c3b643ef652bbd6997dac4b064"
+    },
+    {
+      "path": "public/audio/glossary/word-d867f1c3f2351d07.mp3",
+      "bytes": 17132,
+      "sha256": "bab7bf9dc8c82c2addcbbc9f0df51a2c0279bd93b3c10afa973e368fe753430e"
+    },
+    {
+      "path": "public/audio/glossary/word-d8889287ef813f51.mp3",
+      "bytes": 17708,
+      "sha256": "6f4b16b7ec4ccc78fbe3d62c51ffbf19e877165b9974afa5ab1f73fa12ee8c1c"
+    },
+    {
+      "path": "public/audio/glossary/word-d959feb8c43edab7.mp3",
+      "bytes": 17132,
+      "sha256": "465c632e90f85bb64aafd7a8badb29566972d3fc89af7c79d628cbf2098b03a5"
+    },
+    {
+      "path": "public/audio/glossary/word-d97e8b2857206d49.mp3",
+      "bytes": 17132,
+      "sha256": "9a3f1d2ab87bd95cb99219c7f1a6c167619fba8bda27ef7aa14126501e25e982"
+    },
+    {
+      "path": "public/audio/glossary/word-d98460085eb30e9b.mp3",
+      "bytes": 17132,
+      "sha256": "31ebec007acb55fd3520dc01952fe7595358222d2db99a6183d9673c66c82f3b"
+    },
+    {
+      "path": "public/audio/glossary/word-d9ed4b74cd67df06.mp3",
+      "bytes": 17132,
+      "sha256": "5a30be5097633419809bdbdc75f381e79e477d9c4e085b80e14dc06f0d621401"
+    },
+    {
+      "path": "public/audio/glossary/word-da99fdad9bf59c9a.mp3",
+      "bytes": 17132,
+      "sha256": "a6c1ff64741222dcd513d684a7f1752d5f7fdafbf830d526a036f8b19f521874"
+    },
+    {
+      "path": "public/audio/glossary/word-daf0e76beb719d43.mp3",
+      "bytes": 17132,
+      "sha256": "e30e024dc88c036693650239f2dbdeb808eb9b74cbad937de521f649e93d29a1"
+    },
+    {
+      "path": "public/audio/glossary/word-db80788db0180fe2.mp3",
+      "bytes": 17132,
+      "sha256": "56306b975664bc3aeb835a33f8ee1dd47866d583800b0529c1a8eb58660448b9"
+    },
+    {
+      "path": "public/audio/glossary/word-db88575fecd0c627.mp3",
+      "bytes": 17132,
+      "sha256": "f8534eef9bbc976361cfde7dbe8cea280e764d02dff711a3922e5969cdd19dda"
+    },
+    {
+      "path": "public/audio/glossary/word-dc25af160022fde3.mp3",
+      "bytes": 17132,
+      "sha256": "e7c3b70b910ee6062e705fb194e2df91dd3e275d3a86e6c754cec8cf0247baf8"
+    },
+    {
+      "path": "public/audio/glossary/word-dc42051c0c0622bc.mp3",
+      "bytes": 17324,
+      "sha256": "4c0d23b49617854c7b785d38586713c581c6516e45790eb144010823a3fa346e"
+    },
+    {
+      "path": "public/audio/glossary/word-dcb939c58f9e17ed.mp3",
+      "bytes": 20396,
+      "sha256": "940cb6d61862646a8e9409940d4d6b8d2a3927bd627298a481a50a387c25fb64"
+    },
+    {
+      "path": "public/audio/glossary/word-de27b24a8c452f3c.mp3",
+      "bytes": 17132,
+      "sha256": "4ea8d6d99c738d6cfb00713ca0574d71ee706bd05736c71cdd80d01f8fb17aa7"
+    },
+    {
+      "path": "public/audio/glossary/word-de59d3991ce55568.mp3",
+      "bytes": 17132,
+      "sha256": "ac470e9cfc87b3b6c8ddcd4930f30f4d870298da007f5d3cd89315b0129a469d"
+    },
+    {
+      "path": "public/audio/glossary/word-debcddea563d51c3.mp3",
+      "bytes": 17132,
+      "sha256": "91b70017632b9d97a020d0f541610671f39d68cb9bf770a9c7658b55504bdfc9"
+    },
+    {
+      "path": "public/audio/glossary/word-decbb044b8bc2c75.mp3",
+      "bytes": 17132,
+      "sha256": "e3709c85786fd29e1c72977a00218b92846f3e301e40dea99861ed3de7cf2828"
+    },
+    {
+      "path": "public/audio/glossary/word-dff50196f8db7e28.mp3",
+      "bytes": 19052,
+      "sha256": "551f3336cebd797c140fd841544585db9e8c2c305a216030b7bcfd7328da4ced"
+    },
+    {
+      "path": "public/audio/glossary/word-e054a334d838157d.mp3",
+      "bytes": 17132,
+      "sha256": "a4cfd31ed0c0cea1f2185af92c2cbb7408f2e73fd9ce9d3dfb9ecaf46df940e8"
+    },
+    {
+      "path": "public/audio/glossary/word-e147f92e47652c4b.mp3",
+      "bytes": 17132,
+      "sha256": "d310df0dfc6a56ee5e157d0bc869e6dc4bec4893b1a59efcd82a72524f18bb72"
+    },
+    {
+      "path": "public/audio/glossary/word-e18f06cce0bf07b7.mp3",
+      "bytes": 17132,
+      "sha256": "d1c9fdc7c212f32f8341af3540f5127d2c3d48196b585c00212cf0fe6a974402"
+    },
+    {
+      "path": "public/audio/glossary/word-e1dbf64c63157bfe.mp3",
+      "bytes": 17132,
+      "sha256": "8cc7113dd785d10d6d076dc1ed74444365a30aa1c80e3aaa80bc70478df7e611"
+    },
+    {
+      "path": "public/audio/glossary/word-e232f737ce828533.mp3",
+      "bytes": 17132,
+      "sha256": "ed442282e02e93f0a1de11a5df7296fb92aba3b6f3c9a5cce18bb7ccdd415ae2"
+    },
+    {
+      "path": "public/audio/glossary/word-e2a4d4637e793f55.mp3",
+      "bytes": 17324,
+      "sha256": "c6b2497525b42b242fafae234b08a7b670f69946adb2e918d3ed53e1e3879198"
+    },
+    {
+      "path": "public/audio/glossary/word-e2ef72d1fa27b410.mp3",
+      "bytes": 17132,
+      "sha256": "ffe5e30f41df3c3e310ae3197329021db9f21b33ee4881f88a6d0245cd4e7cea"
+    },
+    {
+      "path": "public/audio/glossary/word-e344b5f7d263e689.mp3",
+      "bytes": 21164,
+      "sha256": "3702562b38b4ef7e32c4ff0fa1f0fd418e1c4d475598a7bc6f62875be87feccd"
+    },
+    {
+      "path": "public/audio/glossary/word-e389bf76035116ad.mp3",
+      "bytes": 17132,
+      "sha256": "1839d8f3ad843c228bc0e2e37420c0c760bab704a233bdba1ad727cbffd578ef"
+    },
+    {
+      "path": "public/audio/glossary/word-e4080d0eb9003ac0.mp3",
+      "bytes": 17132,
+      "sha256": "6c8b621d36c8ef58bc983d07bf0a4761f02c1e6f4bd041f8b28cff4364af763c"
+    },
+    {
+      "path": "public/audio/glossary/word-e4109a61a939145f.mp3",
+      "bytes": 22892,
+      "sha256": "ae0f406773652c8e027b48bd841da0e656f839f2be09dd8639587292a6ad9d84"
+    },
+    {
+      "path": "public/audio/glossary/word-e42bbe7f46bdc82f.mp3",
+      "bytes": 17132,
+      "sha256": "99bd5ba64ddb457269a4c69151075188ace9ace55f766a35aa9b89f2d0a5c4c8"
+    },
+    {
+      "path": "public/audio/glossary/word-e49d979f354a32e0.mp3",
+      "bytes": 17132,
+      "sha256": "92b76346a50ed16ed7b638c38d7fc21ab9abe9ebfdcd1dd14fd084a37dd191fd"
+    },
+    {
+      "path": "public/audio/glossary/word-e50d03250e61aab8.mp3",
+      "bytes": 17132,
+      "sha256": "fd596d15b756cf5b2e255519d51394b178c4b2a3f77fd0dc6fb8bb5d52591de2"
+    },
+    {
+      "path": "public/audio/glossary/word-e54c57a29b19b5eb.mp3",
+      "bytes": 18284,
+      "sha256": "a587a3f74a1e45fcc3f535bad9c63f929fef5ba2434d1c9d13c33c99b1bca310"
+    },
+    {
+      "path": "public/audio/glossary/word-e648f44742b5dd21.mp3",
+      "bytes": 17132,
+      "sha256": "e53d8774a90bafb263e1b5fdc53a63dc8d32722185408d08090f89a3c368f1e5"
+    },
+    {
+      "path": "public/audio/glossary/word-e6680abc87b4ed8c.mp3",
+      "bytes": 17132,
+      "sha256": "c801b360ca383bf1bdb9ac522248611e6acd4cd429c34b09a2b14a0a7161ee9d"
+    },
+    {
+      "path": "public/audio/glossary/word-e78dcbd8495be418.mp3",
+      "bytes": 17132,
+      "sha256": "bc82d3b58e6dce365aaacca7e7ce3eb2919509d1c9c439c5f79436df3ae2e7b4"
+    },
+    {
+      "path": "public/audio/glossary/word-e7a5c8dc53420ca7.mp3",
+      "bytes": 17132,
+      "sha256": "6d1f745bc6978ec219752bf6f81696bfa599c6cab303640d16bdd44f98aeaa7d"
+    },
+    {
+      "path": "public/audio/glossary/word-e7f70dea3e0ca4f2.mp3",
+      "bytes": 17132,
+      "sha256": "96cc23b05a4b9129e84bac19f8d36e45aeb7e30580c7195a1545c391240b1ab7"
+    },
+    {
+      "path": "public/audio/glossary/word-e7fbf030d1c977bb.mp3",
+      "bytes": 17324,
+      "sha256": "4019281ee1b316576476dc78554721b56b5a6d0d72168b3fdac6a553d1e59df1"
+    },
+    {
+      "path": "public/audio/glossary/word-e880c0c09c702d3a.mp3",
+      "bytes": 17132,
+      "sha256": "4b5ffa8ded257f7ea9b2962a905c29934b43ab4a647f36f9816aac9f8971df64"
+    },
+    {
+      "path": "public/audio/glossary/word-e8c258903c963f49.mp3",
+      "bytes": 17132,
+      "sha256": "342e70271117d346f24d79425a193d742c837c1ce018c1ed52e4c4466174f087"
+    },
+    {
+      "path": "public/audio/glossary/word-e9535cf0f5b952c3.mp3",
+      "bytes": 17132,
+      "sha256": "545bdf5728d231c21e4357c41656691c8e1d5196b59e206d6dae0678ddc70967"
+    },
+    {
+      "path": "public/audio/glossary/word-e98d7ba69c444725.mp3",
+      "bytes": 17132,
+      "sha256": "215749c31380fc37ddda982b8183e9bcea51f006114569c9d0089ea5331a0855"
+    },
+    {
+      "path": "public/audio/glossary/word-e9ab214b9efe2cc4.mp3",
+      "bytes": 17132,
+      "sha256": "7f4d303c858818c9eab3f69b137516b254497576f8ca99996b913ebbeefc9ea7"
+    },
+    {
+      "path": "public/audio/glossary/word-ea19af8bf35b327c.mp3",
+      "bytes": 17132,
+      "sha256": "77faee43527d5fc136f71b8b743885910adc5b3e540774dc509b6d491b78d90c"
+    },
+    {
+      "path": "public/audio/glossary/word-ea56cf041557c8d4.mp3",
+      "bytes": 17324,
+      "sha256": "c763d7c508a55b7d8588d0083dab78752b22e643518c2cacfc63feb9681e2d48"
+    },
+    {
+      "path": "public/audio/glossary/word-eae3ad79c83b3107.mp3",
+      "bytes": 17132,
+      "sha256": "25a4a51a82a825705db61f7e41f3a06deaff1afdd6a7a7ab32f03df66b3b9c0c"
+    },
+    {
+      "path": "public/audio/glossary/word-eb5f70a261d833f1.mp3",
+      "bytes": 20588,
+      "sha256": "ad108e2e38b9b69bea4cc5fc1d79fd08370d180786e2794d9ec6ffb7758c1b2c"
+    },
+    {
+      "path": "public/audio/glossary/word-ec643fc8cb5538c9.mp3",
+      "bytes": 17132,
+      "sha256": "20ced6f36bfd7b7da026db463f65e9d9ad54f8142523f7b4ef003344d1e0150a"
+    },
+    {
+      "path": "public/audio/glossary/word-ecd00deb1c9bdc22.mp3",
+      "bytes": 18476,
+      "sha256": "4fe073081585179de12207a1ab1445c1eefbbe11096e1df310721a9f5655f398"
+    },
+    {
+      "path": "public/audio/glossary/word-ed7a6c41a22585b5.mp3",
+      "bytes": 18476,
+      "sha256": "ab6c884b0428f97141577eb6497aaa4552cadd4ade0001dc54360f322c81f5d6"
+    },
+    {
+      "path": "public/audio/glossary/word-ee7b83cc5359be21.mp3",
+      "bytes": 17132,
+      "sha256": "a42fbb1e72f9ad559669e514794cb92b806fe16d1bac21e212b232feb7217303"
+    },
+    {
+      "path": "public/audio/glossary/word-f08eca94153daf77.mp3",
+      "bytes": 17132,
+      "sha256": "0510bc612341690cd1ff2a04cff013875c733d9b4d19dbb9d855910c1f98e3e1"
+    },
+    {
+      "path": "public/audio/glossary/word-f0b206bd720dae1c.mp3",
+      "bytes": 17132,
+      "sha256": "9114fd964a7e425e6a20557e29bc62104297c09a7acf33fd5b9342a360c47585"
+    },
+    {
+      "path": "public/audio/glossary/word-f0cc2e0c5e8ec0d3.mp3",
+      "bytes": 20012,
+      "sha256": "4def7bd57e37a44240adf37af2b91c6ee86c53b9d5b3b0518fbf3a5890246bb1"
+    },
+    {
+      "path": "public/audio/glossary/word-f1d74ce35d4fcd08.mp3",
+      "bytes": 17132,
+      "sha256": "2a6b55b72bc14acb5e06cb3bb4162806da35f04fc17efbfe9e8251bb9b0a8336"
+    },
+    {
+      "path": "public/audio/glossary/word-f2178e7ba74b4336.mp3",
+      "bytes": 17132,
+      "sha256": "2a748870ca7a30d9fe733a7c835ebe4ff2344b7ab40acfbdede9ae7655d8fdda"
+    },
+    {
+      "path": "public/audio/glossary/word-f30a1e7ae201304b.mp3",
+      "bytes": 17132,
+      "sha256": "7ff1604053f90ce1b5e27d565cd8012afb6be829fc473fc4005ea5af2ad99f65"
+    },
+    {
+      "path": "public/audio/glossary/word-f47bb6b2610ac3e3.mp3",
+      "bytes": 17132,
+      "sha256": "58eb1276c3568cf82cdc236b10dd104f6eab491683585371b5252da91bd0ac35"
+    },
+    {
+      "path": "public/audio/glossary/word-f5abc12af6618ae1.mp3",
+      "bytes": 17132,
+      "sha256": "5714c4a4131e11e16c7abc753f5fa51832b69865ae9e1b242036d6baafd40f39"
+    },
+    {
+      "path": "public/audio/glossary/word-f6168b6819d57301.mp3",
+      "bytes": 19628,
+      "sha256": "c760a7dae4a18ad152a974b2a1f266b7091105ce357b175ae5fae70c576661da"
+    },
+    {
+      "path": "public/audio/glossary/word-f61af41573861751.mp3",
+      "bytes": 17132,
+      "sha256": "31f750a20d7f1bc72b483abce013fdb2a0ffcc8d3f724b420853a461a27af1f4"
+    },
+    {
+      "path": "public/audio/glossary/word-f63c0d41cf561ad5.mp3",
+      "bytes": 17132,
+      "sha256": "503a40c7ced1376b9cea657808be3bd274c7da2b5625bca96b47b110cbdc58cb"
+    },
+    {
+      "path": "public/audio/glossary/word-f665790c583036d3.mp3",
+      "bytes": 17132,
+      "sha256": "723351249530e1c2863eace167a28828e8cca550cfbff9720de22c33adffb621"
+    },
+    {
+      "path": "public/audio/glossary/word-f74139133b2c00b9.mp3",
+      "bytes": 17132,
+      "sha256": "7ee35a206b980064ec071ff275c43d753421686063e09c90e0a031658b4ce152"
+    },
+    {
+      "path": "public/audio/glossary/word-f75c3922173bcd0e.mp3",
+      "bytes": 17132,
+      "sha256": "242eb5c788a63ecb39015bed620e31b984e89c9be43c970557b8da8d9cc0d211"
+    },
+    {
+      "path": "public/audio/glossary/word-f78ae9b8a396c5e7.mp3",
+      "bytes": 17132,
+      "sha256": "fc971e987780d46c766de9ed42113f18c9a63cff05984243f04960eb0befa3b6"
+    },
+    {
+      "path": "public/audio/glossary/word-f78fde7a6bb8174c.mp3",
+      "bytes": 19436,
+      "sha256": "56e1c2678aeb8b63b23b462dfada4489a8650682c2c463e946e54a53fbd25bbd"
+    },
+    {
+      "path": "public/audio/glossary/word-f7c07f8199c43f10.mp3",
+      "bytes": 17132,
+      "sha256": "7182fdb7a056a9062bcc94f61c7e53a28309ef2403d6956f6d30218cad09c563"
+    },
+    {
+      "path": "public/audio/glossary/word-f7cfabebbbd7aaae.mp3",
+      "bytes": 18668,
+      "sha256": "ab8fe2f342e0b3870d32ad21a8019e6c949344727f689e672d9a6ffe45c611fc"
+    },
+    {
+      "path": "public/audio/glossary/word-f7e8b4c0cb1620f9.mp3",
+      "bytes": 17132,
+      "sha256": "2ecd05a9ebbaaa075ebc2512c520dfb807047fe4cd299722c51506664969d39c"
+    },
+    {
+      "path": "public/audio/glossary/word-f897b138ca00ef36.mp3",
+      "bytes": 17132,
+      "sha256": "dbfd32165eb6668c900a7d52980fb25b110f277f3164cb623fc0022745f7dda3"
+    },
+    {
+      "path": "public/audio/glossary/word-f919d3d527466d2d.mp3",
+      "bytes": 17516,
+      "sha256": "c5cfcdfb66788062e43ffe78400b5ece6a0f45ea1e8b885c534b2ea3e928e0fa"
+    },
+    {
+      "path": "public/audio/glossary/word-f924ab5ad7190567.mp3",
+      "bytes": 17132,
+      "sha256": "71c5e65304bc78417b2d268dd1460190b0c851c8840f822a7b6efdbb2942c905"
+    },
+    {
+      "path": "public/audio/glossary/word-f990c2e8a6a2176a.mp3",
+      "bytes": 17132,
+      "sha256": "3d7c8a413df6fc386379c3d695a7968916c3a76d5a085f42dab021c7a5244b50"
+    },
+    {
+      "path": "public/audio/glossary/word-f9c31b4a38f84f1f.mp3",
+      "bytes": 18860,
+      "sha256": "797be73be19092a0bca453bac770240a08a9c64aec268f16be6f5d687a9235f9"
+    },
+    {
+      "path": "public/audio/glossary/word-f9d17be11a24c47d.mp3",
+      "bytes": 18476,
+      "sha256": "a36ae67edcc61dcaf121fc8a055e443377df92fc4a31d9a90fde49e636927ddc"
+    },
+    {
+      "path": "public/audio/glossary/word-fa903182fbf171ce.mp3",
+      "bytes": 19244,
+      "sha256": "041618c7865d23c4788a359866f630565147a576a4cb1a20f7c175ec388ae3ba"
+    },
+    {
+      "path": "public/audio/glossary/word-fa93414e1b723ec2.mp3",
+      "bytes": 17132,
+      "sha256": "de337665ddf31b4b2a6a921ba90864991d03cc96f2abaefa2d7bce27fa8d5cc0"
+    },
+    {
+      "path": "public/audio/glossary/word-fab0cfb201d33107.mp3",
+      "bytes": 17900,
+      "sha256": "1c904a5bffd89ce918d0a623741083a1c2646869246e67430122ad3dbade1eaa"
+    },
+    {
+      "path": "public/audio/glossary/word-fafb1d081dc6e6bf.mp3",
+      "bytes": 17132,
+      "sha256": "2252f23540cb40c026107741ff1604281032797c426d36e0e77292c3b6dbeccf"
+    },
+    {
+      "path": "public/audio/glossary/word-fb3368fa27f100bf.mp3",
+      "bytes": 17132,
+      "sha256": "333c681c97b5145c0b6e9ebad2225b6e86d663a2156e973cd7766ad488520ad5"
+    },
+    {
+      "path": "public/audio/glossary/word-fb88bb6be585296e.mp3",
+      "bytes": 17132,
+      "sha256": "b683114eb2fe1c618817a63dda429261162751c4b26394e069163ac133bc6ade"
+    },
+    {
+      "path": "public/audio/glossary/word-fb9a8de8b50a0039.mp3",
+      "bytes": 17132,
+      "sha256": "75782e1ad3d466cd3f5d7aad73a278953a506a0eaf576f8661c0075903cec89f"
+    },
+    {
+      "path": "public/audio/glossary/word-fb9ca45d9fdb48b7.mp3",
+      "bytes": 17132,
+      "sha256": "1836acf815a049bd99c27f2e24d423395bfb7d471bd32c237a4b55b6673973e7"
+    },
+    {
+      "path": "public/audio/glossary/word-fbc08941557dd9e3.mp3",
+      "bytes": 17132,
+      "sha256": "a73464c7260ee90eb21880f0e570d228d7088426e7465e7058e2ba40715d217d"
+    },
+    {
+      "path": "public/audio/glossary/word-fcb32e14f4d8d945.mp3",
+      "bytes": 17132,
+      "sha256": "5d07bb42d4136c44b1f8d03f770075663f21a97baa4068ac1a1a577df4dcad3b"
+    },
+    {
+      "path": "public/audio/glossary/word-fcfe1728f858570e.mp3",
+      "bytes": 17132,
+      "sha256": "748a9b32ba059ba1b2f113fdb75dcb5c10ad5cc1e9a063b506384d0d3ddc7941"
+    },
+    {
+      "path": "public/audio/glossary/word-fd1d9a104658aa3b.mp3",
+      "bytes": 17132,
+      "sha256": "fea57c9a2bde8cf8df920727bc04f836ce7e5cde59eb3c21c1c116bb7420717b"
+    },
+    {
+      "path": "public/audio/glossary/word-fd6534c29c0fb79c.mp3",
+      "bytes": 17132,
+      "sha256": "e2466931480e4e9d7543103dc9cd5043315a4a2906ae8237b95f1dcc4be18350"
+    },
+    {
+      "path": "public/audio/glossary/word-fd6eaa0e8b9a91fc.mp3",
+      "bytes": 17132,
+      "sha256": "8a861e7529d0c899f91a57d6d7aea20c0c0ddb400f49d3f22aee113136e1ea19"
+    },
+    {
+      "path": "public/audio/glossary/word-ff2222647d2722e9.mp3",
+      "bytes": 17132,
+      "sha256": "2a982c5996becc80c75347afddc6e5644ef02b4ab69c775d5a12277340e33793"
+    },
+    {
+      "path": "public/audio/glossary/word-ff55a6d1ee1cb26a.mp3",
+      "bytes": 17132,
+      "sha256": "7962f49c9eef7bfb211d8596daa991af0cab3f33363e1f4bec0d0b5e23e07a31"
+    },
+    {
+      "path": "public/audio/glossary/word-ff9dba1271dd119d.mp3",
+      "bytes": 17132,
+      "sha256": "7e5530efd6166557519ea742ee416f9d92f9bb8acd6b97f639ceb00c8b5f716d"
+    },
+    {
+      "path": "public/audio/glossary/word-ffb0dbbec1a21157.mp3",
+      "bytes": 17132,
+      "sha256": "0d7c3dcf72ef06fd0e82ce3c6515ec6aa0256700ae43812177a4765d12b00077"
+    },
+    {
+      "path": "public/audio/manifest.json",
+      "bytes": 15895,
+      "sha256": "8e3349ec15137146b61f3095b770a94a4e546c7faf58c0023bb08cacf547460e"
+    },
+    {
+      "path": "public/authors/aigul-kosanova-classic.png",
+      "bytes": 1962084,
+      "sha256": "a462a081b177273dbfc235b2825a5636ae9529944bca8bc0bee69be150f29fa8"
+    },
+    {
+      "path": "public/authors/aigul-kosanova.webp",
+      "bytes": 90008,
+      "sha256": "ade4b7f43066bc262bd3089e7fc9bec69a90e9d8ee33ddbba016ce1cfac848a6"
+    },
+    {
+      "path": "public/authors/zhazira-kekilbayeva-clear.png",
+      "bytes": 1910404,
+      "sha256": "9d61e21ea56f28a0e794467a3e51bd9efddf9c26e426fe5f014a053b48a46c30"
+    },
+    {
+      "path": "public/authors/zhazira-kekilbayeva-cool.png",
+      "bytes": 1858174,
+      "sha256": "dec5ac0a2c737ccf4b647e71fcc5929ae4896f57ef9d82688b2e4e9d77ea71ec"
+    },
+    {
+      "path": "public/authors/zhazira-kekilbayeva.png",
+      "bytes": 1908753,
+      "sha256": "cd70804fdd5b709707e041e4edf89b87bd4cb6535c511d80d0afc0021656ad78"
+    },
+    {
+      "path": "public/favicon.svg",
+      "bytes": 179,
+      "sha256": "c0407c23405fbeffb8e184a91a9b1b09fcf104ab34f656e7601957d89624a147"
+    },
+    {
+      "path": "public/illustrations/ATTRIBUTION.md",
+      "bytes": 402,
+      "sha256": "7da52b0a7d6f69c9d6919718be1f1349c423f8f743ff0241f3eab6ea80e3720a"
+    },
+    {
+      "path": "public/illustrations/anime-reader.png",
+      "bytes": 82505,
+      "sha256": "7b2b3786aec0d500c79c3944a3b8340526c71128f0d146ba025293e0b691ace4"
+    },
+    {
+      "path": "public/illustrations/campus-club-adventures.png",
+      "bytes": 2249133,
+      "sha256": "27d0d1e1a601b5788e15c199e64a76813478f1615f345a010decf6856a74edc7"
+    },
+    {
+      "path": "public/illustrations/english-room-studio.webp",
+      "bytes": 521310,
+      "sha256": "73c29e20d0802de25d608820e7846503f2d01162cccb28e5041b7e78387b9061"
+    },
+    {
+      "path": "public/illustrations/lesson-01-large.webp",
+      "bytes": 504280,
+      "sha256": "3ab1e3dc6309592e3acfd8fe43c9ecd6a1b8b13665de7577b1c39d34f36a1df1"
+    },
+    {
+      "path": "public/illustrations/lesson-02-large.webp",
+      "bytes": 458228,
+      "sha256": "993b1aceae1775a662f568959cc1ba667ef52bd3a6abecd37f7e9a3b340111e6"
+    },
+    {
+      "path": "public/illustrations/lesson-03-large.webp",
+      "bytes": 448898,
+      "sha256": "6093f5eedee4a7d36ee6f2a10a78d39a181b40ec11697c9f8daf8a3da21979b9"
+    },
+    {
+      "path": "public/illustrations/lesson-04-large.webp",
+      "bytes": 384544,
+      "sha256": "e38338bf3fd10c76289fe5cde7281d0a892e913429b256810293916fe09a96f6"
+    },
+    {
+      "path": "public/illustrations/lesson-05-large.webp",
+      "bytes": 493478,
+      "sha256": "0503e29d3473be2d525fded12215923a17363f6ca1c32bd1cd7cf088709c5efa"
+    },
+    {
+      "path": "public/illustrations/lesson-06-large.webp",
+      "bytes": 542654,
+      "sha256": "ed30d24d0d572ee6ef4304e98849d589c42968268480e6bd66366e2c82348b24"
+    },
+    {
+      "path": "public/illustrations/lesson-07-large.webp",
+      "bytes": 488890,
+      "sha256": "0f3827802ff05194992b69cc0cfc75b5dad280a45fb016cbb807ecb3231945a2"
+    },
+    {
+      "path": "public/illustrations/lesson-08-large.webp",
+      "bytes": 437862,
+      "sha256": "15d3ca045b7459ba359818fea4d090a40fa8259b93a63809c0b9afdfae898019"
+    },
+    {
+      "path": "public/illustrations/lesson-09-large.webp",
+      "bytes": 546906,
+      "sha256": "e4a3457f3fd53b65b7e6b20047696e2fba2f7a089c450f64fbd6ba6a578edd1e"
+    },
+    {
+      "path": "public/illustrations/lesson-10-large.webp",
+      "bytes": 449778,
+      "sha256": "271705ae694abf74779c9682e6eabe242234fcdcc8edae603cd2024b9b513c29"
+    },
+    {
+      "path": "public/illustrations/lesson-11-large.webp",
+      "bytes": 597772,
+      "sha256": "e06670d67f81213ccf86b9fa4b8dd8cc446b185b41e224fdeb77c9d755c1e2d7"
+    },
+    {
+      "path": "public/illustrations/lesson-12-large.webp",
+      "bytes": 494592,
+      "sha256": "3224c2e2ee3d35ea734e5e4617fb28a977f061533f8d2e14c94caa58a6bbad82"
+    },
+    {
+      "path": "public/illustrations/lesson-13-large.webp",
+      "bytes": 423564,
+      "sha256": "76b9fbb7c8833479f6618c5eb94a230b96d351f33b436fe7f0e5cf8b4152b5cb"
+    },
+    {
+      "path": "public/illustrations/lesson-14-large.webp",
+      "bytes": 448200,
+      "sha256": "b9fc4d973237fad1dbb8017c7e1fa6cee9dbd4ce82048b2a869e4c4693b91f09"
+    },
+    {
+      "path": "public/illustrations/lesson-15-large.webp",
+      "bytes": 442200,
+      "sha256": "2bb85cdd00053cf574cc5194dd64d8d85abd731c32a6d0f7ead1e4871bf9dc8d"
+    },
+    {
+      "path": "public/illustrations/lesson-anime-1.webp",
+      "bytes": 357522,
+      "sha256": "1a82c671725ce2614d08901c81b15300b9760863aefd621bbbe194ebee4a7f95"
+    },
+    {
+      "path": "public/illustrations/lesson-anime-2.webp",
+      "bytes": 397406,
+      "sha256": "579fcb611389a94dc0d3af627ad178be10a1de74f64c0fc8d18ad5ab1fc82017"
+    },
+    {
+      "path": "public/illustrations/lesson-anime-3.webp",
+      "bytes": 376110,
+      "sha256": "d80b2db4e3fd681cd35f528be1b9bd257a502a2d69e4f2fc9fccbdbb397300f3"
+    }
+  ]
+}

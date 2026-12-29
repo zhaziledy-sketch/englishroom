@@ -1,0 +1,536 @@
+[
+  {
+    "id": "progressive-01-v1",
+    "kind": "match",
+    "stage": "practice",
+    "title": "Member cards",
+    "instruction": "Read the two cards. Match each question to the correct answer.",
+    "source": "Lina is from Kazakhstan. Her class is on Tuesday. Tom is from Britain. His class is on Friday.",
+    "hint": "Read the situation again. Find the detail that supports your answer. Check the grammar pattern before submitting.",
+    "choices": [
+      {
+        "id": "a1",
+        "text": "Friday"
+      },
+      {
+        "id": "a0",
+        "text": "Kazakhstan"
+      }
+    ],
+    "prompts": [
+      {
+        "text": "Where is Lina from?",
+        "accepted": [
+          "a0"
+        ],
+        "reason": "Lina’s card gives Kazakhstan as her country."
+      },
+      {
+        "text": "When is Tom’s class?",
+        "accepted": [
+          "a1"
+        ],
+        "reason": "Tom’s class day is Friday."
+      }
+    ]
+  },
+  {
+    "id": "progressive-02-v1",
+    "kind": "match",
+    "stage": "practice",
+    "title": "Pack the right things",
+    "instruction": "Read each instruction. Match it to the object you need.",
+    "source": "Your bag is blue. Take a notebook for writing and a charger for your phone. Leave the red dictionary on the desk.",
+    "hint": "Read the situation again. Find the detail that supports your answer. Check the grammar pattern before submitting.",
+    "choices": [
+      {
+        "id": "a1",
+        "text": "charger"
+      },
+      {
+        "id": "a0",
+        "text": "notebook"
+      }
+    ],
+    "prompts": [
+      {
+        "text": "You need to write a word. Take the…",
+        "accepted": [
+          "a0"
+        ],
+        "reason": "The notebook is for writing."
+      },
+      {
+        "text": "Your phone needs power. Take the…",
+        "accepted": [
+          "a1"
+        ],
+        "reason": "A charger supplies power to a phone."
+      }
+    ]
+  },
+  {
+    "id": "progressive-03-v1",
+    "kind": "sequence",
+    "stage": "practice",
+    "title": "A polite arrival",
+    "instruction": "Put the visitor’s actions in order.",
+    "source": "Nora arrives at a hotel. She gives her name at reception, gets her room key, then orders a drink in the café.",
+    "hint": "Read the situation again. Find the detail that supports your answer. Check the grammar pattern before submitting.",
+    "choices": [
+      {
+        "id": "a1",
+        "text": "Collect your room key."
+      },
+      {
+        "id": "a2",
+        "text": "Order a drink in the café."
+      },
+      {
+        "id": "a0",
+        "text": "Give your name at reception."
+      }
+    ],
+    "prompts": [
+      {
+        "text": "First",
+        "accepted": [
+          "a0"
+        ],
+        "reason": "The name is needed to check the booking."
+      },
+      {
+        "text": "Next",
+        "accepted": [
+          "a1"
+        ],
+        "reason": "The key comes after checking in."
+      },
+      {
+        "text": "Last",
+        "accepted": [
+          "a2"
+        ],
+        "reason": "Nora visits the café after reception."
+      }
+    ]
+  },
+  {
+    "id": "progressive-04-v1",
+    "kind": "repair",
+    "stage": "practice",
+    "title": "A volunteer’s working day",
+    "instruction": "Correct only the verb in each sentence.",
+    "source": "Mia is a receptionist. She works at a sports centre. Her shift starts at nine. She does not work on Sundays.",
+    "hint": "Read the situation again. Find the detail that supports your answer. Check the grammar pattern before submitting.",
+    "choices": [],
+    "prompts": [
+      {
+        "text": "Mia work at a sports centre. Replace work.",
+        "accepted": [
+          "works"
+        ],
+        "reason": "Use -s with she or Mia in a positive present-simple sentence."
+      },
+      {
+        "text": "Does she works on Sundays? Replace works.",
+        "accepted": [
+          "work"
+        ],
+        "reason": "After does, use the base form work."
+      }
+    ]
+  },
+  {
+    "id": "progressive-05-v1",
+    "kind": "short",
+    "stage": "practice",
+    "title": "Find a meeting time",
+    "instruction": "Read both routines. Type the missing word or time.",
+    "source": "Rosa has breakfast at seven and leaves home at eight. Sam starts work at eight. Both finish work at five. They can meet at six in the evening.",
+    "hint": "Read the situation again. Find the detail that supports your answer. Check the grammar pattern before submitting.",
+    "choices": [],
+    "prompts": [
+      {
+        "text": "Rosa has breakfast at ___.",
+        "accepted": [
+          "seven",
+          "7"
+        ],
+        "reason": "Her breakfast time is seven."
+      },
+      {
+        "text": "They both ___ work at five.",
+        "accepted": [
+          "finish"
+        ],
+        "reason": "Both people finish at five."
+      },
+      {
+        "text": "Can they meet at six? Write yes or no.",
+        "accepted": [
+          "yes"
+        ],
+        "reason": "Six is after both people finish work."
+      }
+    ]
+  },
+  {
+    "id": "progressive-06-v1",
+    "kind": "repair",
+    "stage": "practice",
+    "title": "A change of plan",
+    "instruction": "Correct the highlighted verb form. Compare a habit with an action now.",
+    "source": "On Saturdays, Leo usually cycles in the park. Today it is raining, so he is drawing indoors. His friend Sara can paint, but she cannot ride a bike.",
+    "hint": "Read the situation again. Find the detail that supports your answer. Check the grammar pattern before submitting.",
+    "choices": [],
+    "prompts": [
+      {
+        "text": "Leo usually cycling in the park. Replace cycling.",
+        "accepted": [
+          "cycles"
+        ],
+        "reason": "Usually marks a habit: he cycles."
+      },
+      {
+        "text": "Today Leo is draw indoors. Replace draw.",
+        "accepted": [
+          "drawing"
+        ],
+        "reason": "Use is + -ing for the action happening now."
+      },
+      {
+        "text": "Sara can paints. Replace paints.",
+        "accepted": [
+          "paint"
+        ],
+        "reason": "After can, use the base verb paint."
+      }
+    ]
+  },
+  {
+    "id": "progressive-07-v1",
+    "kind": "short",
+    "stage": "practice",
+    "title": "Make the invitation clear",
+    "instruction": "Complete the invitation using the details. Type a word, number or short phrase.",
+    "source": "The campus concert is on 18 June at 6 p.m. It is in the music room. Nika plays the piano. Tickets are free.",
+    "hint": "Read the situation again. Find the detail that supports your answer. Check the grammar pattern before submitting.",
+    "choices": [],
+    "prompts": [
+      {
+        "text": "Complete: Would you ___ to come to the concert?",
+        "accepted": [
+          "like"
+        ],
+        "reason": "Would you like to…? is an invitation."
+      },
+      {
+        "text": "When does the concert begin?",
+        "accepted": [
+          "6 p.m.",
+          "6 pm",
+          "six pm",
+          "at six",
+          "at 6 p.m.",
+          "18:00"
+        ],
+        "reason": "The starting time is 6 p.m.; 18 is the day of the month."
+      },
+      {
+        "text": "Which instrument does Nika play?",
+        "accepted": [
+          "piano",
+          "the piano"
+        ],
+        "reason": "The event information says Nika plays the piano."
+      }
+    ]
+  },
+  {
+    "id": "progressive-08-v1",
+    "kind": "short",
+    "stage": "practice",
+    "title": "From the shop to the gallery",
+    "instruction": "Follow the route and solve the shopping problem. Give short answers.",
+    "source": "You are at the clothes shop. You need a medium jacket, but the assistant brings a small one. To reach the gallery, turn right outside the shop, pass the bank and turn left. The gallery is opposite the library.",
+    "hint": "Read the situation again. Find the detail that supports your answer. Check the grammar pattern before submitting.",
+    "choices": [],
+    "prompts": [
+      {
+        "text": "Which size should you ask for?",
+        "accepted": [
+          "medium",
+          "a medium",
+          "medium size"
+        ],
+        "reason": "You need medium, so the small jacket is unsuitable."
+      },
+      {
+        "text": "Which way do you turn immediately outside the shop?",
+        "accepted": [
+          "right",
+          "turn right"
+        ],
+        "reason": "The first turn is right; the left turn comes later."
+      },
+      {
+        "text": "What is opposite the gallery?",
+        "accepted": [
+          "the library",
+          "library"
+        ],
+        "reason": "The gallery and library are opposite each other."
+      }
+    ]
+  },
+  {
+    "id": "progressive-09-v1",
+    "kind": "short",
+    "stage": "practice",
+    "title": "A photo with a missing detail",
+    "instruction": "Use the diary to complete the report. Type the past form or short answer.",
+    "source": "Yesterday, Amir and Jo were at a food festival. Amir left his phone at a stall. Jo found it and gave it back. They arrived home at eight.",
+    "hint": "Read the situation again. Find the detail that supports your answer. Check the grammar pattern before submitting.",
+    "choices": [],
+    "prompts": [
+      {
+        "text": "They ___ at a food festival yesterday.",
+        "accepted": [
+          "were"
+        ],
+        "reason": "Use were with they in the past."
+      },
+      {
+        "text": "Amir ___ his phone at a stall. Use leave in the past.",
+        "accepted": [
+          "left"
+        ],
+        "reason": "The irregular past of leave is left."
+      },
+      {
+        "text": "Who solved the phone problem?",
+        "accepted": [
+          "Jo"
+        ],
+        "reason": "Jo found the phone and returned it."
+      }
+    ]
+  },
+  {
+    "id": "progressive-10-v1",
+    "kind": "repair",
+    "stage": "practice",
+    "title": "Compare the room reports",
+    "instruction": "Correct the report using the evidence. Type only the replacement word.",
+    "source": "Yesterday there were two chairs beside the window. Today there is one chair there. The other chair is now behind the door. Nobody moved the table.",
+    "hint": "Read the situation again. Find the detail that supports your answer. Check the grammar pattern before submitting.",
+    "choices": [],
+    "prompts": [
+      {
+        "text": "Yesterday there was two chairs. Replace was.",
+        "accepted": [
+          "were"
+        ],
+        "reason": "Two chairs is plural, so use there were."
+      },
+      {
+        "text": "Both chairs are still beside the window. Replace Both.",
+        "accepted": [
+          "One"
+        ],
+        "reason": "Only one chair remains by the window."
+      },
+      {
+        "text": "The other chair is in front of the door. Replace in front of.",
+        "accepted": [
+          "behind"
+        ],
+        "reason": "The report places the second chair behind the door."
+      }
+    ]
+  },
+  {
+    "id": "progressive-11-v1",
+    "kind": "short",
+    "stage": "practice",
+    "title": "Enough food for everyone",
+    "instruction": "Use the quantities and prices. Give short answers.",
+    "source": "Four friends need one sandwich each. They have two sandwiches and one litre of water. A sandwich costs £3. A two-litre bottle of water costs £2; a one-litre bottle costs £1.50.",
+    "hint": "Read the situation again. Find the detail that supports your answer. Check the grammar pattern before submitting.",
+    "choices": [],
+    "prompts": [
+      {
+        "text": "How many more sandwiches do they need?",
+        "accepted": [
+          "two",
+          "2"
+        ],
+        "reason": "Four are needed and two are ready, so they need two more."
+      },
+      {
+        "text": "Which bottle gives more water for each pound? Write one-litre or two-litre.",
+        "accepted": [
+          "two-litre",
+          "two litre",
+          "2 litre",
+          "2-litre"
+        ],
+        "reason": "Two litres for £2 is £1 per litre; one litre for £1.50 costs more per litre."
+      },
+      {
+        "text": "Complete the question: How ___ water do we have?",
+        "accepted": [
+          "much"
+        ],
+        "reason": "Water is uncountable, so use much."
+      }
+    ]
+  },
+  {
+    "id": "progressive-12-v1",
+    "kind": "short",
+    "stage": "practice",
+    "title": "Choose a plan and a backup",
+    "instruction": "Read the plans and the weather evidence. Answer with short phrases.",
+    "source": "The museum is indoors and closes at five. The gardens are outdoors and close at seven. Your group meets at two. Dark clouds are gathering and rain is forecast for three. The museum costs £4; the gardens are free.",
+    "hint": "Read the situation again. Find the detail that supports your answer. Check the grammar pattern before submitting.",
+    "choices": [],
+    "prompts": [
+      {
+        "text": "Which place keeps the group indoors if it rains?",
+        "accepted": [
+          "museum",
+          "the museum"
+        ],
+        "reason": "The museum is indoors; the gardens are outdoors."
+      },
+      {
+        "text": "Complete the prediction: It is ___ to rain.",
+        "accepted": [
+          "going"
+        ],
+        "reason": "Use going to for a prediction supported by visible evidence."
+      },
+      {
+        "text": "How much will three museum tickets cost?",
+        "accepted": [
+          "12",
+          "£12",
+          "12 pounds",
+          "twelve pounds",
+          "twelve"
+        ],
+        "reason": "Three tickets at £4 each cost £12. The free option does not meet the indoor requirement."
+      }
+    ]
+  },
+  {
+    "id": "progressive-13-v1",
+    "kind": "short",
+    "stage": "practice",
+    "title": "Choose a useful learning routine",
+    "instruction": "Use the learner’s aim and limits. Type a short answer.",
+    "source": "Yuna wants to speak more fluently. She has ten minutes a day. Her phone has no internet on the bus, but she can use saved recordings and record her own voice. At home she can ask her partner for feedback.",
+    "hint": "Read the situation again. Find the detail that supports your answer. Check the grammar pattern before submitting.",
+    "choices": [],
+    "prompts": [
+      {
+        "text": "Which can she use offline: a live video call or saved recordings?",
+        "accepted": [
+          "saved recordings",
+          "recordings"
+        ],
+        "reason": "Saved recordings work without an internet connection."
+      },
+      {
+        "text": "Complete: Yuna wants ___ speak more fluently.",
+        "accepted": [
+          "to"
+        ],
+        "reason": "Use want + to + base verb."
+      },
+      {
+        "text": "Who can give her feedback at home?",
+        "accepted": [
+          "her partner",
+          "partner"
+        ],
+        "reason": "Her partner can respond to her practice at home."
+      }
+    ]
+  },
+  {
+    "id": "progressive-14-v1",
+    "kind": "short",
+    "stage": "practice",
+    "title": "An experience and its date",
+    "instruction": "Use the interview notes. Complete the forms and identify the evidence.",
+    "source": "Iris has seen the film twice. She first saw it last March. Her brother Max has never seen it. Iris recommends it because the story is funny.",
+    "hint": "Read the situation again. Find the detail that supports your answer. Check the grammar pattern before submitting.",
+    "choices": [],
+    "prompts": [
+      {
+        "text": "Complete the experience question: ___ Iris seen the film?",
+        "accepted": [
+          "Has"
+        ],
+        "reason": "Use has with Iris in a present-perfect question."
+      },
+      {
+        "text": "Complete the dated follow-up: When ___ she first see it?",
+        "accepted": [
+          "did"
+        ],
+        "reason": "For the finished time last March, use a past-simple question with did."
+      },
+      {
+        "text": "Who still needs to see the film: Iris or Max?",
+        "accepted": [
+          "Max"
+        ],
+        "reason": "Max has never seen it; Iris has seen it twice."
+      }
+    ]
+  },
+  {
+    "id": "progressive-15-v1",
+    "kind": "short",
+    "stage": "practice",
+    "title": "A meal before the airport",
+    "instruction": "Combine the order, budget and timetable. Give short answers.",
+    "source": "You have £12. Soup costs £4 and a sandwich costs £5. You order both. The bill also lists a £3 coffee you did not order. It is 2:10 p.m. The airport coach leaves stop B at 2:25; the walk to stop B takes ten minutes. The local bus does not go to the airport.",
+    "hint": "Read the situation again. Find the detail that supports your answer. Check the grammar pattern before submitting.",
+    "choices": [],
+    "prompts": [
+      {
+        "text": "What is the correct food total, without the unwanted coffee?",
+        "accepted": [
+          "9",
+          "£9",
+          "9 pounds",
+          "nine pounds",
+          "nine"
+        ],
+        "reason": "The soup and sandwich cost £4 + £5 = £9."
+      },
+      {
+        "text": "Complete the polite correction: Excuse me, I ___ not order a coffee.",
+        "accepted": [
+          "did"
+        ],
+        "reason": "Use did not + base verb to correct the past order."
+      },
+      {
+        "text": "If you leave now, how many minutes will you wait at stop B?",
+        "accepted": [
+          "5",
+          "five",
+          "5 minutes",
+          "five minutes"
+        ],
+        "reason": "You arrive at 2:20 after a ten-minute walk, five minutes before the 2:25 coach."
+      }
+    ]
+  }
+]

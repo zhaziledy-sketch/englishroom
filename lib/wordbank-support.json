@@ -1,0 +1,380 @@
+{
+  "Monday": {
+    "term": "Monday",
+    "meaning": "the day after Sunday",
+    "kk": "дүйсенбі",
+    "example": "Our class is on Monday.",
+    "ru": "понедельник"
+  },
+  "Tuesday": {
+    "term": "Tuesday",
+    "meaning": "the day after Monday",
+    "kk": "сейсенбі",
+    "example": "My next class is on Tuesday.",
+    "ru": "вторник"
+  },
+  "credit card": {
+    "term": "credit card",
+    "meaning": "a bank card used to pay for things",
+    "kk": "кредиттік карта",
+    "example": "My credit card is in my wallet.",
+    "ru": "кредитная карта"
+  },
+  "diary": {
+    "term": "diary",
+    "meaning": "a book for plans or daily notes",
+    "kk": "күнделік",
+    "example": "My diary is in my bag.",
+    "ru": "ежедневник; дневник"
+  },
+  "dictionary": {
+    "term": "dictionary",
+    "meaning": "a book or app that explains words",
+    "kk": "сөздік",
+    "example": "Check the word in a dictionary.",
+    "ru": "словарь"
+  },
+  "chef": {
+    "term": "chef",
+    "meaning": "a professional cook",
+    "kk": "аспаз",
+    "example": "Omar is a chef at a hotel.",
+    "ru": "повар; шеф-повар"
+  },
+  "work": {
+    "term": "work",
+    "meaning": "do a job",
+    "kk": "жұмыс істеу",
+    "example": "I work in a shop.",
+    "ru": "работать"
+  },
+  "piano": {
+    "term": "piano",
+    "meaning": "a large musical instrument with black and white keys",
+    "kk": "фортепиано",
+    "example": "I play the piano.",
+    "ru": "пианино; фортепиано"
+  },
+  "drums": {
+    "term": "drums",
+    "meaning": "instruments you hit with your hands or sticks",
+    "kk": "барабандар",
+    "example": "She plays the drums in a band.",
+    "ru": "барабаны"
+  },
+  "violin": {
+    "term": "violin",
+    "meaning": "a small string instrument played with a bow",
+    "kk": "скрипка",
+    "example": "His favourite instrument is the violin.",
+    "ru": "скрипка"
+  },
+  "like": {
+    "term": "like",
+    "meaning": "enjoy something or think it is good",
+    "kk": "ұнату",
+    "example": "I like singing with friends.",
+    "ru": "нравиться; любить"
+  },
+  "love": {
+    "term": "love",
+    "meaning": "like something very much",
+    "kk": "өте жақсы көру",
+    "example": "We love music.",
+    "ru": "очень любить"
+  },
+  "last week": {
+    "term": "last week",
+    "meaning": "the week before this one",
+    "kk": "өткен аптада",
+    "example": "We visited the museum last week.",
+    "ru": "на прошлой неделе"
+  },
+  "yesterday morning": {
+    "term": "yesterday morning",
+    "meaning": "the morning of the day before today",
+    "kk": "кеше таңертең",
+    "example": "I arrived yesterday morning.",
+    "ru": "вчера утром"
+  },
+  "three days ago": {
+    "term": "three days ago",
+    "meaning": "three days before today",
+    "kk": "үш күн бұрын",
+    "example": "We took this photo three days ago.",
+    "ru": "три дня назад"
+  },
+  "arrived": {
+    "term": "arrived",
+    "meaning": "past simple of arrive: reached a place",
+    "kk": "келді; жетті",
+    "example": "We arrived at the wrong hotel.",
+    "ru": "прибыл; приехал"
+  },
+  "art gallery": {
+    "term": "art gallery",
+    "meaning": "a place where you can see paintings and other art",
+    "kk": "көркемсурет галереясы",
+    "example": "We are going to visit the art gallery.",
+    "ru": "художественная галерея"
+  },
+  "castle": {
+    "term": "castle",
+    "meaning": "a large old building with strong walls and towers",
+    "kk": "қамал",
+    "example": "The castle is the oldest building here.",
+    "ru": "замок"
+  },
+  "market": {
+    "term": "market",
+    "meaning": "a place where people buy and sell things",
+    "kk": "базар",
+    "example": "We are going to visit the market.",
+    "ru": "рынок"
+  },
+  "railway station": {
+    "term": "railway station",
+    "meaning": "a place where trains arrive and leave",
+    "kk": "теміржол вокзалы",
+    "example": "Meet me at the railway station.",
+    "ru": "железнодорожный вокзал"
+  },
+  "visit": {
+    "term": "visit",
+    "meaning": "go to a place or see a person",
+    "kk": "бару; қонаққа бару",
+    "example": "We are going to visit the museum.",
+    "ru": "посещать; навещать"
+  },
+  "rent": {
+    "term": "rent",
+    "meaning": "pay to use something for a short time",
+    "kk": "жалға алу",
+    "example": "We can rent bikes for the day.",
+    "ru": "брать напрокат; арендовать"
+  },
+  "fluently": {
+    "term": "fluently",
+    "meaning": "with natural flow and few pauses",
+    "kk": "еркін; жатық",
+    "example": "I want to speak English fluently.",
+    "ru": "бегло; свободно"
+  },
+  "politely": {
+    "term": "politely",
+    "meaning": "in a way that shows respect and good manners",
+    "kk": "сыпайы түрде",
+    "example": "Ask your question politely.",
+    "ru": "вежливо"
+  },
+  "well": {
+    "term": "well",
+    "meaning": "in a good or successful way",
+    "kk": "жақсы",
+    "example": "She speaks English well.",
+    "ru": "хорошо"
+  },
+  "learn": {
+    "term": "learn",
+    "meaning": "get knowledge or a new skill",
+    "kk": "үйрену",
+    "example": "I want to learn three useful phrases.",
+    "ru": "учить; изучать; учиться"
+  },
+  "need": {
+    "term": "need",
+    "meaning": "have to have or do something",
+    "kk": "қажет ету",
+    "example": "I need to practise every day.",
+    "ru": "нуждаться; быть необходимым"
+  },
+  "try": {
+    "term": "try",
+    "meaning": "make an effort to do something",
+    "kk": "тырысу",
+    "example": "Try to remember three phrases.",
+    "ru": "пытаться; стараться"
+  },
+  "download an app": {
+    "term": "download an app",
+    "meaning": "copy an application from the internet onto a device",
+    "kk": "қосымшаны жүктеп алу",
+    "example": "You can download an app to practise.",
+    "ru": "скачать приложение"
+  },
+  "been": {
+    "term": "been",
+    "meaning": "past participle of be; used with have or has",
+    "kk": "болған",
+    "example": "I have been to a film festival.",
+    "ru": "был; побывал (третья форма be)"
+  },
+  "done": {
+    "term": "done",
+    "meaning": "past participle of do; used with have or has",
+    "kk": "жасаған; орындаған",
+    "example": "Have you done the interview?",
+    "ru": "сделал; выполнил (третья форма do)"
+  },
+  "heard": {
+    "term": "heard",
+    "meaning": "past simple and past participle of hear",
+    "kk": "естіді; естіген",
+    "example": "I have heard a director speak.",
+    "ru": "слышал; услышал"
+  },
+  "spoken": {
+    "term": "spoken",
+    "meaning": "past participle of speak; used with have or has",
+    "kk": "сөйлеген",
+    "example": "She has spoken to an actor.",
+    "ru": "говорил; поговорил (третья форма speak)"
+  },
+  "sung": {
+    "term": "sung",
+    "meaning": "past participle of sing; used with have or has",
+    "kk": "ән айтқан",
+    "example": "He has sung in a concert.",
+    "ru": "пел; спел (третья форма sing)"
+  },
+  "soup": {
+    "term": "soup",
+    "meaning": "liquid food, often served hot",
+    "kk": "сорпа",
+    "example": "Could I have some soup, please?",
+    "ru": "суп"
+  },
+  "Still or sparkling?": {
+    "term": "Still or sparkling?",
+    "meaning": "a question asking which type of water you want",
+    "kk": "Газсыз су ма, газдалған су ма?",
+    "example": "Would you like water? Still or sparkling?",
+    "ru": "Вода без газа или газированная?"
+  },
+  "Could I have the bill, please?": {
+    "term": "Could I have the bill, please?",
+    "meaning": "a polite request to see how much you must pay",
+    "kk": "Есепшотты беріңізші.",
+    "example": "Excuse me. Could I have the bill, please?",
+    "ru": "Принесите счёт, пожалуйста."
+  },
+  "coach": {
+    "term": "coach",
+    "meaning": "a comfortable bus used for longer journeys",
+    "kk": "қалааралық автобус",
+    "example": "The airport coach leaves at two thirty.",
+    "ru": "междугородний автобус"
+  },
+  "Can I pay by credit card?": {
+    "term": "Can I pay by credit card?",
+    "meaning": "a polite question about paying with a bank card",
+    "kk": "Кредиттік картамен төлей аламын ба?",
+    "example": "Can I pay by credit card, please?",
+    "ru": "Можно оплатить кредитной картой?"
+  },
+  "festival": {
+    "term": "festival",
+    "meaning": "an event with films, music or other performances",
+    "kk": "фестиваль",
+    "example": "The film festival is in June.",
+    "ru": "фестиваль"
+  },
+  "course-14:bought": {
+    "term": "bought",
+    "meaning": "past simple and past participle of buy",
+    "kk": "сатып алды; сатып алған",
+    "example": "I have bought a poster of my favourite film.",
+    "ru": "купил; приобрёл (вторая и третья формы buy)"
+  },
+  "course-14:seen": {
+    "term": "seen",
+    "meaning": "past participle of see; used with have or has",
+    "kk": "көрген",
+    "example": "Have you seen this film before?",
+    "ru": "видел; посмотрел (третья форма see)"
+  },
+  "course-14:tried": {
+    "term": "tried",
+    "meaning": "past simple and past participle of try",
+    "kk": "байқап көрді; байқап көрген",
+    "example": "Have you ever tried acting?",
+    "ru": "пробовал; попробовал"
+  },
+  "course-14:eaten": {
+    "term": "eaten",
+    "meaning": "past participle of eat; used with have or has",
+    "kk": "жеген",
+    "example": "Have you eaten at the café beside the cinema?",
+    "ru": "ел; съел (третья форма eat)"
+  },
+  "Medium": {
+    "term": "Medium",
+    "meaning": "a clothing size between small and large",
+    "kk": "орташа өлшем",
+    "example": "Do you have this T-shirt in medium?",
+    "ru": "средний размер"
+  },
+  "Changing rooms": {
+    "term": "Changing rooms",
+    "meaning": "rooms where you can try on clothes in a shop",
+    "kk": "киім өлшейтін бөлмелер",
+    "example": "Where are the changing rooms?",
+    "ru": "примерочные"
+  },
+  "apples": {
+    "term": "apples",
+    "meaning": "round fruits, often red or green",
+    "kk": "алма; алмалар",
+    "example": "Please buy three apples.",
+    "ru": "яблоки"
+  },
+  "bananas": {
+    "term": "bananas",
+    "meaning": "long curved fruits with yellow skins when ripe",
+    "kk": "банан; банандар",
+    "example": "We need some bananas.",
+    "ru": "бананы"
+  },
+  "carrots": {
+    "term": "carrots",
+    "meaning": "long orange root vegetables",
+    "kk": "сәбіз; сәбіздер",
+    "example": "I'd like a kilo of carrots.",
+    "ru": "морковь"
+  },
+  "course-07:fun": {
+    "term": "fun",
+    "meaning": "enjoyable and entertaining",
+    "kk": "көңілді; қызықты",
+    "example": "The concert is fun.",
+    "ru": "весёлый; увлекательный"
+  },
+  "course-09:bridge": {
+    "term": "bridge",
+    "meaning": "a structure for crossing a river or road",
+    "kk": "көпір",
+    "example": "We walked across the bridge yesterday.",
+    "ru": "мост"
+  },
+  "shelf (shelves)": {
+    "term": "shelf (shelves)",
+    "meaning": "a flat board for holding things",
+    "ru": "полка (полки)",
+    "kk": "сөре (сөрелер)",
+    "example": "There are books on the shelf."
+  },
+  "To take away.": {
+    "term": "To take away.",
+    "meaning": "say you want to take your food or drink with you",
+    "ru": "С собой.",
+    "kk": "Өзіммен алып кетемін.",
+    "example": "A coffee to take away, please."
+  },
+  "straight on": {
+    "term": "straight on",
+    "meaning": "continue ahead without turning",
+    "ru": "прямо (без поворота)",
+    "kk": "тура; тіке",
+    "example": "Go straight on to the bank."
+  }
+}

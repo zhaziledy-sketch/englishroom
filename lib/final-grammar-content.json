@@ -1,0 +1,782 @@
+[
+  {
+    "id": "final-l01-q1",
+    "lessonId": "course-01",
+    "topicId": "grammar-1a-v1",
+    "prompt": "My classmates ___ ready for the first lesson.",
+    "options": [
+      "is",
+      "are",
+      "am"
+    ],
+    "answer": 1,
+    "why": "**Classmates** is plural, so use **are**. The full pattern is **subject + be + description**."
+  },
+  {
+    "id": "final-l01-q2",
+    "lessonId": "course-01",
+    "topicId": "grammar-1b-v1",
+    "prompt": "Complete the negative: I ___ a teacher; I'm a student.",
+    "options": [
+      "isn't",
+      "aren't",
+      "am not"
+    ],
+    "answer": 2,
+    "why": "Use **am not** with **I**. Its usual short form is **I'm not**."
+  },
+  {
+    "id": "final-l01-q3",
+    "lessonId": "course-01",
+    "topicId": "grammar-1c-v1",
+    "prompt": "We share this classroom. Use the possessive adjective for we: This is ___ classroom.",
+    "options": [
+      "us",
+      "our",
+      "we"
+    ],
+    "answer": 1,
+    "why": "Use **our before a noun** to show that something belongs to us. **We** is a subject pronoun and **us** is an object pronoun."
+  },
+  {
+    "id": "final-l01-q4",
+    "lessonId": "course-01",
+    "topicId": "grammar-1b-v1",
+    "prompt": "Is your surname Lee? Choose the complete short yes answer.",
+    "options": [
+      "Yes, it does.",
+      "Yes, it's.",
+      "Yes, it is."
+    ],
+    "answer": 2,
+    "why": "The question uses **is**, so answer with **is**. Keep the final verb full in a positive short answer: **Yes, it is**."
+  },
+  {
+    "id": "final-l02-q1",
+    "lessonId": "course-02",
+    "topicId": "grammar-2a-v1",
+    "prompt": "Choose the correct phrase with a/an and a plural noun.",
+    "options": [
+      "a engineer with two watchs",
+      "an engineer with two watches",
+      "an engineer with two watch"
+    ],
+    "answer": 1,
+    "why": "Use **an** before the vowel sound in **engineer**. The plural of **watch** is **watches**."
+  },
+  {
+    "id": "final-l02-q2",
+    "lessonId": "course-02",
+    "topicId": "grammar-2b-v1",
+    "prompt": "Choose the correct description of two bags.",
+    "options": [
+      "two smalls blues bags",
+      "two small blue bags",
+      "two bags blue small"
+    ],
+    "answer": 1,
+    "why": "Put adjectives **before the noun**. Adjectives do not take a plural **-s**."
+  },
+  {
+    "id": "final-l02-q3",
+    "lessonId": "course-02",
+    "topicId": "grammar-2c-v1",
+    "prompt": "You suggest working together. Choose the correct sentence.",
+    "options": [
+      "Let's practising together.",
+      "Let's practise together.",
+      "Let's to practise together."
+    ],
+    "answer": 1,
+    "why": "Use **let's + base verb** for an action that includes the speaker. Do not add **to** or **-ing**."
+  },
+  {
+    "id": "final-l02-q4-book-v2",
+    "lessonId": "course-02",
+    "topicId": "grammar-2a-v1",
+    "prompt": "Choose the plural phrase for more than one dictionary.",
+    "options": [
+      "two dictionary",
+      "two dictionarys",
+      "two dictionaries"
+    ],
+    "answer": 2,
+    "why": "Change consonant + **y** to **-ies**: **dictionaries**."
+  },
+  {
+    "id": "final-l03-q1-book-v2",
+    "lessonId": "course-03",
+    "topicId": "grammar-1b-v1",
+    "prompt": "At a hotel, ask whether this is room twelve.",
+    "options": [
+      "Is this room twelve?",
+      "Are this room twelve?",
+      "This room twelve?"
+    ],
+    "answer": 0,
+    "why": "Use **is + subject** to ask a question with **be**."
+  },
+  {
+    "id": "final-l03-q2-book-v2",
+    "lessonId": "course-03",
+    "topicId": "grammar-1c-v1",
+    "prompt": "The receptionist speaks to one guest: Here is ___ key.",
+    "options": [
+      "your",
+      "you",
+      "my"
+    ],
+    "answer": 0,
+    "why": "Use **your** before the noun **key** when speaking about the guest’s key."
+  },
+  {
+    "id": "final-l03-q3-book-v2",
+    "lessonId": "course-03",
+    "topicId": "grammar-1b-v1",
+    "prompt": "At the café, complete the description: The tea ___ hot.",
+    "options": [
+      "are",
+      "am",
+      "is"
+    ],
+    "answer": 2,
+    "why": "Use **is** with a singular noun: **the tea is hot**."
+  },
+  {
+    "id": "final-l03-q4-book-v2",
+    "lessonId": "course-03",
+    "topicId": "grammar-1a-v1",
+    "prompt": "The café clock shows 6:30. Choose the correct time phrase.",
+    "options": [
+      "half past six",
+      "half past five",
+      "a quarter past six"
+    ],
+    "answer": 0,
+    "why": "**Half past six** means **6:30**; this is the time language in Practical English Episode 2."
+  },
+  {
+    "id": "final-l04-q1",
+    "lessonId": "course-04",
+    "topicId": "grammar-3a-v1",
+    "prompt": "My aunt ___ at a hospital every weekday. (work)",
+    "options": [
+      "works",
+      "working",
+      "work"
+    ],
+    "answer": 0,
+    "why": "For a routine with **my aunt = she**, use the Present Simple and add **-s**: **works**."
+  },
+  {
+    "id": "final-l04-q2",
+    "lessonId": "course-04",
+    "topicId": "grammar-3b-v1",
+    "prompt": "___ your cousins work in an office?",
+    "options": [
+      "Do",
+      "Does",
+      "Are"
+    ],
+    "answer": 0,
+    "why": "**Your cousins = they**, so use **do + subject + base verb**."
+  },
+  {
+    "id": "final-l04-q3",
+    "lessonId": "course-04",
+    "topicId": "grammar-3c-v1",
+    "prompt": "Choose the correctly ordered question about a starting time.",
+    "options": [
+      "What time does the shop open?",
+      "What time the shop opens?",
+      "What time does the shop opens?"
+    ],
+    "answer": 0,
+    "why": "Use **question phrase + does + subject + base verb**. After does, write **open**, without s."
+  },
+  {
+    "id": "final-l04-q4",
+    "lessonId": "course-04",
+    "topicId": "grammar-3a-v1",
+    "prompt": "She ___ work on Sundays.",
+    "options": [
+      "doesn't",
+      "don't",
+      "isn't"
+    ],
+    "answer": 0,
+    "why": "Use **doesn't + base verb** for a Present Simple negative with she. Be is not the helper for this routine action."
+  },
+  {
+    "id": "final-l05-q1",
+    "lessonId": "course-05",
+    "topicId": "grammar-4b-v1",
+    "prompt": "Our study group meets ___ Thursday ___ half past six.",
+    "options": [
+      "on / at",
+      "at / in",
+      "in / on"
+    ],
+    "answer": 0,
+    "why": "Use **on** with a named day and **at** with a clock time: **on Thursday at half past six**."
+  },
+  {
+    "id": "final-l05-q2",
+    "lessonId": "course-05",
+    "topicId": "grammar-4c-v1",
+    "prompt": "Choose the usual word order.",
+    "options": [
+      "Our teacher always patient is.",
+      "Our teacher always is patiently.",
+      "Our teacher is always patient."
+    ],
+    "answer": 2,
+    "why": "A frequency adverb normally comes **after be** in this pattern: **is always patient**."
+  },
+  {
+    "id": "final-l05-q3",
+    "lessonId": "course-05",
+    "topicId": "grammar-4b-v1",
+    "prompt": "Complete the usual expression: I go ___ after class.",
+    "options": [
+      "at home",
+      "home",
+      "to home"
+    ],
+    "answer": 1,
+    "why": "Use **go home**, without to. Use **at home** when describing location, not movement."
+  },
+  {
+    "id": "final-l05-q4-book-v2",
+    "lessonId": "course-05",
+    "topicId": "grammar-4a-v1",
+    "prompt": "Sara’s brother owns one camera. Choose the correct phrase.",
+    "options": [
+      "her brothers camera",
+      "her brother’s camera",
+      "her brother camera"
+    ],
+    "answer": 1,
+    "why": "One person’s possession uses **’s**: **her brother’s camera**."
+  },
+  {
+    "id": "final-l06-q1",
+    "lessonId": "course-06",
+    "topicId": "grammar-5b-v1",
+    "prompt": "Please wait. I ___ my shoes right now. (put on)",
+    "options": [
+      "putting on",
+      "am putting on",
+      "puts on"
+    ],
+    "answer": 1,
+    "why": "For an action happening now, use **am + verb-ing** with I. **Put** doubles t: **putting**."
+  },
+  {
+    "id": "final-l06-q2",
+    "lessonId": "course-06",
+    "topicId": "grammar-5c-v1",
+    "prompt": "On most days, he ___ to college, but today he is taking a taxi.",
+    "options": [
+      "walk",
+      "is walking",
+      "walks"
+    ],
+    "answer": 2,
+    "why": "**On most days** describes a routine here. Use the Present Simple **walks** with he."
+  },
+  {
+    "id": "final-l06-q3",
+    "lessonId": "course-06",
+    "topicId": "grammar-5b-v1",
+    "prompt": "Choose the correct question about an action in progress.",
+    "options": [
+      "Do the students writing now?",
+      "Are the students writing now?",
+      "Are the students write now?"
+    ],
+    "answer": 1,
+    "why": "Use **are + subject + verb-ing** for this Present Continuous question. **Write** becomes **writing**."
+  },
+  {
+    "id": "final-l06-q4-book-v2",
+    "lessonId": "course-06",
+    "topicId": "grammar-5a-v1",
+    "prompt": "Choose the correct sentence about an ability.",
+    "options": [
+      "She can swims.",
+      "She cans swim.",
+      "She can swim."
+    ],
+    "answer": 2,
+    "why": "After **can**, use the **base verb**, with no **-s** or **to**."
+  },
+  {
+    "id": "final-l07-q1",
+    "lessonId": "course-07",
+    "topicId": "grammar-6a-v1",
+    "prompt": "I bought two tickets for Dana and me. The tickets are for ___.",
+    "options": [
+      "our",
+      "we",
+      "us"
+    ],
+    "answer": 2,
+    "why": "After the preposition **for**, use the **object pronoun us** for Dana and me."
+  },
+  {
+    "id": "final-l07-q2",
+    "lessonId": "course-07",
+    "topicId": "grammar-6b-v1",
+    "prompt": "He enjoys ___ new songs. (learn)",
+    "options": [
+      "learning",
+      "to learn",
+      "learns"
+    ],
+    "answer": 0,
+    "why": "**Enjoy** normally takes an **-ing form**: **enjoys learning**. The first verb changes for he; the activity form stays learning."
+  },
+  {
+    "id": "final-l07-q3",
+    "lessonId": "course-07",
+    "topicId": "grammar-6a-v1",
+    "prompt": "This song is beautiful. Please play ___ again.",
+    "options": [
+      "they",
+      "its",
+      "it"
+    ],
+    "answer": 2,
+    "why": "Use **it** as the object for **one song**. **Its** is possessive and normally needs a noun."
+  },
+  {
+    "id": "final-l07-q4-book-v2",
+    "lessonId": "course-07",
+    "topicId": "grammar-6c-v1",
+    "prompt": "Complete the music question: ___ you like jazz?",
+    "options": [
+      "Are",
+      "Do",
+      "Is"
+    ],
+    "answer": 1,
+    "why": "Use **do** with a present-simple main verb such as **like**."
+  },
+  {
+    "id": "final-l08-q1-book-v2",
+    "lessonId": "course-08",
+    "topicId": "grammar-2b-v1",
+    "prompt": "In a clothes shop, choose the correct description.",
+    "options": [
+      "a jacket blue",
+      "a blue jacket",
+      "a blues jacket"
+    ],
+    "answer": 1,
+    "why": "Put the **adjective before the noun**: **a blue jacket**."
+  },
+  {
+    "id": "final-l08-q2-book-v2",
+    "lessonId": "course-08",
+    "topicId": "grammar-2a-v1",
+    "prompt": "The assistant has two ___. (dress)",
+    "options": [
+      "dress",
+      "dresss",
+      "dresses"
+    ],
+    "answer": 2,
+    "why": "Add **-es** to form the plural **dresses**."
+  },
+  {
+    "id": "final-l08-q3-book-v2",
+    "lessonId": "course-08",
+    "topicId": "grammar-2c-v1",
+    "prompt": "Complete the direction: ___ left at the traffic lights.",
+    "options": [
+      "Turns",
+      "Turn",
+      "Turning"
+    ],
+    "answer": 1,
+    "why": "An instruction uses the **base verb**: **Turn left**."
+  },
+  {
+    "id": "final-l08-q4-book-v2",
+    "lessonId": "course-08",
+    "topicId": "grammar-1b-v1",
+    "prompt": "In a shop, complete the question: Where ___ the changing rooms?",
+    "options": [
+      "is",
+      "am",
+      "are"
+    ],
+    "answer": 2,
+    "why": "Use **are** with the plural noun **changing rooms**."
+  },
+  {
+    "id": "final-l09-q1",
+    "lessonId": "course-09",
+    "topicId": "grammar-7a-v1",
+    "prompt": "The streets ___ quiet yesterday morning.",
+    "options": [
+      "were",
+      "did",
+      "was"
+    ],
+    "answer": 0,
+    "why": "**Streets** is plural, so past **be** is **were**. Did does not replace be in a description."
+  },
+  {
+    "id": "final-l09-q2",
+    "lessonId": "course-09",
+    "topicId": "grammar-7b-v1",
+    "prompt": "Last night, she ___ her friend. (phone)",
+    "options": [
+      "phoned",
+      "phones",
+      "phoneed"
+    ],
+    "answer": 0,
+    "why": "For a regular verb ending in **e**, add **-d**: **phone → phoned**."
+  },
+  {
+    "id": "final-l09-q3",
+    "lessonId": "course-09",
+    "topicId": "grammar-7c-v1",
+    "prompt": "We ___ home after lunch yesterday. (come)",
+    "options": [
+      "comed",
+      "come",
+      "came"
+    ],
+    "answer": 2,
+    "why": "The irregular positive past form of **come** is **came**."
+  },
+  {
+    "id": "final-l09-q4",
+    "lessonId": "course-09",
+    "topicId": "grammar-7b-v1",
+    "prompt": "Choose the correct question about a finished journey.",
+    "options": [
+      "Were they arrive before noon?",
+      "Did they arrived before noon?",
+      "Did they arrive before noon?"
+    ],
+    "answer": 2,
+    "why": "With an action verb, use **did + subject + base verb** for a Past Simple question."
+  },
+  {
+    "id": "final-l10-q1",
+    "lessonId": "course-10",
+    "topicId": "grammar-8b-v1",
+    "prompt": "There ___ a large mirror above the sofa.",
+    "options": [
+      "is",
+      "are",
+      "be"
+    ],
+    "answer": 0,
+    "why": "One **mirror** is singular. Use **there is** to introduce one object in a place."
+  },
+  {
+    "id": "final-l10-q2",
+    "lessonId": "course-10",
+    "topicId": "grammar-8c-v1",
+    "prompt": "There ___ any clean cups in the kitchen yesterday.",
+    "options": [
+      "wasn't",
+      "isn't",
+      "weren't"
+    ],
+    "answer": 2,
+    "why": "**Cups** is plural and the time is past, so use **there weren't**."
+  },
+  {
+    "id": "final-l10-q3",
+    "lessonId": "course-10",
+    "topicId": "grammar-8b-v1",
+    "prompt": "Is there a desk by the window? Choose the complete short yes answer.",
+    "options": [
+      "Yes, there is.",
+      "Yes, it does.",
+      "Yes, there's."
+    ],
+    "answer": 0,
+    "why": "A short answer to **Is there…?** repeats **there is**, with the full final verb."
+  },
+  {
+    "id": "final-l10-q4-book-v2",
+    "lessonId": "course-10",
+    "topicId": "grammar-8a-v1",
+    "prompt": "In the detective story, complete: What did the gardener ___? (hear)",
+    "options": [
+      "heard",
+      "hear",
+      "hears"
+    ],
+    "answer": 1,
+    "why": "After **did**, use the **base verb hear**."
+  },
+  {
+    "id": "final-l11-q1",
+    "lessonId": "course-11",
+    "topicId": "grammar-9a-v1",
+    "prompt": "Choose a correct quantity for an uncountable food.",
+    "options": [
+      "three rices bowl",
+      "three bowl of rice",
+      "three bowls of rice"
+    ],
+    "answer": 2,
+    "why": "Count **rice** using a unit: **a bowl of rice**. After three, make the unit plural: **bowls**."
+  },
+  {
+    "id": "final-l11-q2",
+    "lessonId": "course-11",
+    "topicId": "grammar-9b-v1",
+    "prompt": "How ___ bottles of water do we need?",
+    "options": [
+      "many",
+      "much",
+      "a lot"
+    ],
+    "answer": 0,
+    "why": "Count the **bottles**, which are plural countable units. Use **how many bottles**, even though water itself is uncountable."
+  },
+  {
+    "id": "final-l11-q3",
+    "lessonId": "course-11",
+    "topicId": "grammar-9a-v1",
+    "prompt": "Choose a natural offer.",
+    "options": [
+      "Would you like some soup?",
+      "Would you like a soups?",
+      "Would you like an soup?"
+    ],
+    "answer": 0,
+    "why": "**Some** is common in offers with an uncountable noun such as soup. A/an cannot directly count soup in this meaning."
+  },
+  {
+    "id": "final-l11-q4-book-v2",
+    "lessonId": "course-11",
+    "topicId": "grammar-9c-v1",
+    "prompt": "A £2 ticket is ___ than a £3 ticket.",
+    "options": [
+      "cheaper",
+      "cheapest",
+      "more cheap"
+    ],
+    "answer": 0,
+    "why": "Use the comparative **cheaper + than** to compare two prices."
+  },
+  {
+    "id": "final-l12-q1",
+    "lessonId": "course-12",
+    "topicId": "grammar-10a-v1",
+    "prompt": "Of these five trips, this is ___. (exciting)",
+    "options": [
+      "the more exciting",
+      "the excitingest",
+      "the most exciting"
+    ],
+    "answer": 2,
+    "why": "Compare one trip with the whole group using **the most + longer adjective**."
+  },
+  {
+    "id": "final-l12-q2",
+    "lessonId": "course-12",
+    "topicId": "grammar-10b-v1",
+    "prompt": "They ___ going to book the tickets tonight.",
+    "options": [
+      "are",
+      "is",
+      "do"
+    ],
+    "answer": 0,
+    "why": "A going-to plan needs **be + going to + base verb**. Use **are** with they."
+  },
+  {
+    "id": "final-l12-q3",
+    "lessonId": "course-12",
+    "topicId": "grammar-10c-v1",
+    "prompt": "Look! That tower of books is unstable. It ___ fall.",
+    "options": [
+      "going to",
+      "is going to",
+      "is going to falling"
+    ],
+    "answer": 1,
+    "why": "Use **is going to + base verb** for a prediction based on visible evidence now."
+  },
+  {
+    "id": "final-l12-q4",
+    "lessonId": "course-12",
+    "topicId": "grammar-10a-v1",
+    "prompt": "Choose the correct superlative with a possessive.",
+    "options": [
+      "She is my the best friend.",
+      "She is my most best friend.",
+      "She is my best friend."
+    ],
+    "answer": 2,
+    "why": "A possessive such as **my** replaces **the** in **my best friend**. Do not use both."
+  },
+  {
+    "id": "final-l13-q1",
+    "lessonId": "course-13",
+    "topicId": "grammar-11a-v1",
+    "prompt": "Please read the message ___. (careful)",
+    "options": [
+      "carefully",
+      "careful",
+      "carefuls"
+    ],
+    "answer": 0,
+    "why": "Use an **adverb** to describe the action read: **carefully**."
+  },
+  {
+    "id": "final-l13-q2",
+    "lessonId": "course-13",
+    "topicId": "grammar-11b-v1",
+    "prompt": "She hopes ___ the exam next month.",
+    "options": [
+      "passes",
+      "passing to",
+      "to pass"
+    ],
+    "answer": 2,
+    "why": "Use **hope + to + base verb**: **hopes to pass**."
+  },
+  {
+    "id": "final-l13-q3",
+    "lessonId": "course-13",
+    "topicId": "grammar-11a-v1",
+    "prompt": "He practises every day and plays the piano very ___. (good)",
+    "options": [
+      "well",
+      "good",
+      "goodly"
+    ],
+    "answer": 0,
+    "why": "Use **well**, the irregular adverb of good, to describe how he plays."
+  },
+  {
+    "id": "final-l13-q4-book-v2",
+    "lessonId": "course-13",
+    "topicId": "grammar-11c-v1",
+    "prompt": "Complete the usual expression: She uses ___ internet to practise English.",
+    "options": [
+      "a",
+      "the",
+      "an"
+    ],
+    "answer": 1,
+    "why": "In this expression, use **the internet**."
+  },
+  {
+    "id": "final-l14-q1",
+    "lessonId": "course-14",
+    "topicId": "grammar-12a-v1",
+    "prompt": "I have never ___ a horse. (ride)",
+    "options": [
+      "ride",
+      "ridden",
+      "rode"
+    ],
+    "answer": 1,
+    "why": "The Present Perfect needs **have + past participle**. The participle of ride is **ridden**."
+  },
+  {
+    "id": "final-l14-q2",
+    "lessonId": "course-14",
+    "topicId": "grammar-12b-v1",
+    "prompt": "They ___ their grandmother last Sunday. (visit)",
+    "options": [
+      "visiting",
+      "visited",
+      "have visited"
+    ],
+    "answer": 1,
+    "why": "**Last Sunday** is a finished past time, so use the **Past Simple visited**."
+  },
+  {
+    "id": "final-l14-q3",
+    "lessonId": "course-14",
+    "topicId": "grammar-12a-v1",
+    "prompt": "Dana is still in London. Complete: Dana has ___ to London.",
+    "options": [
+      "gone",
+      "went",
+      "been"
+    ],
+    "answer": 0,
+    "why": "**Gone to** normally means the person is still away. **Been to** describes a visit and return."
+  },
+  {
+    "id": "final-l14-q4",
+    "lessonId": "course-14",
+    "topicId": "grammar-12c-v1",
+    "prompt": "Your friend says Yes, I've been to Canada. Ask about the finished visit.",
+    "options": [
+      "When have you visited Canada last year?",
+      "When did you visited Canada?",
+      "When did you visit Canada?"
+    ],
+    "answer": 2,
+    "why": "To ask when a finished visit happened, use **When did + subject + base verb?**"
+  },
+  {
+    "id": "final-l15-q1-book-v2",
+    "lessonId": "course-15",
+    "topicId": "grammar-9b-v1",
+    "prompt": "In a café, complete the request: How ___ sandwiches do we need?",
+    "options": [
+      "much",
+      "many",
+      "any"
+    ],
+    "answer": 1,
+    "why": "**Sandwiches** is countable and plural: use **how many**."
+  },
+  {
+    "id": "final-l15-q2-book-v2",
+    "lessonId": "course-15",
+    "topicId": "grammar-12c-v1",
+    "prompt": "Ask the coach departure time.",
+    "options": [
+      "What time the coach leaves?",
+      "What time does the coach leave?",
+      "What time does the coach leaves?"
+    ],
+    "answer": 1,
+    "why": "Use **question phrase + does + subject + base verb**."
+  },
+  {
+    "id": "final-l15-q3-book-v2",
+    "lessonId": "course-15",
+    "topicId": "grammar-1b-v1",
+    "prompt": "Ask where stop four is.",
+    "options": [
+      "Where is stop four?",
+      "Where are stop four?",
+      "Where stop four is?"
+    ],
+    "answer": 0,
+    "why": "Use **where + is + singular subject**."
+  },
+  {
+    "id": "final-l15-q4-book-v2",
+    "lessonId": "course-15",
+    "topicId": "grammar-5a-v1",
+    "prompt": "Ask politely about paying by card.",
+    "options": [
+      "Can I pay by card?",
+      "Can I to pay by card?",
+      "Can I pays by card?"
+    ],
+    "answer": 0,
+    "why": "A polite question with **can** uses the **base verb pay**."
+  }
+]

@@ -1,0 +1,7 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {saveWritingCheck} from '../lib/writing-check.ts';
+import {course} from '../lib/course.ts';
+import {freshLesson} from '../lib/learning.ts';
+test('five checks are saved with immutable text snapshots and duplicate retries are idempotent',()=>{const p=freshLesson();p.revisions.push({text:'Old manual version',created:1});const a=saveWritingCheck(course[0],p,'My name is Aida. I am from Kazakhstan.','one',10);assert.equal(saveWritingCheck(course[0],p,'Changed request text','one',11),a);assert.equal(p.writingChecks!.length,1);for(let i=2;i<=5;i++)saveWritingCheck(course[0],p,'My name is Aida. My class is on Monday.','check-'+i,10+i);assert.throws(()=>saveWritingCheck(course[0],p,'A sixth check.','six'),/All 5/);assert.equal(p.writingChecks![0].text,'My name is Aida. I am from Kazakhstan.');assert.equal(p.revisions[0].text,'Old manual version');p.draft='I can still edit my draft.';assert.equal(p.writingChecks!.length,5);assert.equal(saveWritingCheck(course[0],p,'','one'),a);});
+test('invalid input does not consume an attempt and another lesson has independent checks',()=>{const p=freshLesson(),q=freshLesson();assert.throws(()=>saveWritingCheck(course[0],p,'','empty'));assert.equal(p.writingChecks,undefined);saveWritingCheck(course[1],q,'I lost my bag. It is blue.','separate');assert.equal(q.writingChecks!.length,1);assert.equal(p.writingChecks,undefined);});

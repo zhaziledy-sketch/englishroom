@@ -1,0 +1,662 @@
+[
+  {
+    "id": "final-l01-q1",
+    "lessonId": "course-01",
+    "topicId": "grammar-1a-v1",
+    "prompt": "My classmates ___ ready for the first lesson.",
+    "options": [
+      "is",
+      "are",
+      "am"
+    ]
+  },
+  {
+    "id": "final-l01-q2",
+    "lessonId": "course-01",
+    "topicId": "grammar-1b-v1",
+    "prompt": "Complete the negative: I ___ a teacher; I'm a student.",
+    "options": [
+      "isn't",
+      "aren't",
+      "am not"
+    ]
+  },
+  {
+    "id": "final-l01-q3",
+    "lessonId": "course-01",
+    "topicId": "grammar-1c-v1",
+    "prompt": "We share this classroom. Use the possessive adjective for we: This is ___ classroom.",
+    "options": [
+      "us",
+      "our",
+      "we"
+    ]
+  },
+  {
+    "id": "final-l01-q4",
+    "lessonId": "course-01",
+    "topicId": "grammar-1b-v1",
+    "prompt": "Is your surname Lee? Choose the complete short yes answer.",
+    "options": [
+      "Yes, it does.",
+      "Yes, it's.",
+      "Yes, it is."
+    ]
+  },
+  {
+    "id": "final-l02-q1",
+    "lessonId": "course-02",
+    "topicId": "grammar-2a-v1",
+    "prompt": "Choose the correct phrase with a/an and a plural noun.",
+    "options": [
+      "a engineer with two watchs",
+      "an engineer with two watches",
+      "an engineer with two watch"
+    ]
+  },
+  {
+    "id": "final-l02-q2",
+    "lessonId": "course-02",
+    "topicId": "grammar-2b-v1",
+    "prompt": "Choose the correct description of two bags.",
+    "options": [
+      "two smalls blues bags",
+      "two small blue bags",
+      "two bags blue small"
+    ]
+  },
+  {
+    "id": "final-l02-q3",
+    "lessonId": "course-02",
+    "topicId": "grammar-2c-v1",
+    "prompt": "You suggest working together. Choose the correct sentence.",
+    "options": [
+      "Let's practising together.",
+      "Let's practise together.",
+      "Let's to practise together."
+    ]
+  },
+  {
+    "id": "final-l02-q4",
+    "lessonId": "course-02",
+    "topicId": "grammar-4a-v1",
+    "prompt": "One teacher owns these books. Choose the phrase.",
+    "options": [
+      "the teacher's books",
+      "the teachers' books",
+      "the teachers books"
+    ]
+  },
+  {
+    "id": "final-l03-q1",
+    "lessonId": "course-03",
+    "topicId": "grammar-5a-v1",
+    "prompt": "Ask politely for permission to use a chair.",
+    "options": [
+      "Do I can use this chair, please?",
+      "Can I to use this chair, please?",
+      "Can I use this chair, please?"
+    ]
+  },
+  {
+    "id": "final-l03-q2",
+    "lessonId": "course-03",
+    "topicId": "grammar-6c-v1",
+    "prompt": "___ the receptionist busy at the moment?",
+    "options": [
+      "Does",
+      "Is",
+      "Do"
+    ]
+  },
+  {
+    "id": "final-l03-q3",
+    "lessonId": "course-03",
+    "topicId": "grammar-5a-v1",
+    "prompt": "The guest ___ speak French, but she speaks English well. Choose the correct negative.",
+    "options": [
+      "can't",
+      "doesn't can",
+      "can't to"
+    ]
+  },
+  {
+    "id": "final-l03-q4",
+    "lessonId": "course-03",
+    "topicId": "grammar-6c-v1",
+    "prompt": "___ this hotel serve breakfast every morning?",
+    "options": [
+      "Is",
+      "Are",
+      "Does"
+    ]
+  },
+  {
+    "id": "final-l04-q1",
+    "lessonId": "course-04",
+    "topicId": "grammar-3a-v1",
+    "prompt": "My aunt ___ at a hospital every weekday. (work)",
+    "options": [
+      "works",
+      "working",
+      "work"
+    ]
+  },
+  {
+    "id": "final-l04-q2",
+    "lessonId": "course-04",
+    "topicId": "grammar-3b-v1",
+    "prompt": "___ your cousins work in an office?",
+    "options": [
+      "Do",
+      "Does",
+      "Are"
+    ]
+  },
+  {
+    "id": "final-l04-q3",
+    "lessonId": "course-04",
+    "topicId": "grammar-3c-v1",
+    "prompt": "Choose the correctly ordered question about a starting time.",
+    "options": [
+      "What time does the shop open?",
+      "What time the shop opens?",
+      "What time does the shop opens?"
+    ]
+  },
+  {
+    "id": "final-l04-q4",
+    "lessonId": "course-04",
+    "topicId": "grammar-3a-v1",
+    "prompt": "She ___ work on Sundays.",
+    "options": [
+      "doesn't",
+      "don't",
+      "isn't"
+    ]
+  },
+  {
+    "id": "final-l05-q1",
+    "lessonId": "course-05",
+    "topicId": "grammar-4b-v1",
+    "prompt": "Our study group meets ___ Thursday ___ half past six.",
+    "options": [
+      "on / at",
+      "at / in",
+      "in / on"
+    ]
+  },
+  {
+    "id": "final-l05-q2",
+    "lessonId": "course-05",
+    "topicId": "grammar-4c-v1",
+    "prompt": "Choose the usual word order.",
+    "options": [
+      "Our teacher always patient is.",
+      "Our teacher always is patiently.",
+      "Our teacher is always patient."
+    ]
+  },
+  {
+    "id": "final-l05-q3",
+    "lessonId": "course-05",
+    "topicId": "grammar-4b-v1",
+    "prompt": "Complete the usual expression: I go ___ after class.",
+    "options": [
+      "at home",
+      "home",
+      "to home"
+    ]
+  },
+  {
+    "id": "final-l05-q4",
+    "lessonId": "course-05",
+    "topicId": "grammar-4c-v1",
+    "prompt": "You study on Tuesday and Saturday each week. That is ___.",
+    "options": [
+      "twice times a week",
+      "once a week",
+      "twice a week"
+    ]
+  },
+  {
+    "id": "final-l06-q1",
+    "lessonId": "course-06",
+    "topicId": "grammar-5b-v1",
+    "prompt": "Please wait. I ___ my shoes right now. (put on)",
+    "options": [
+      "putting on",
+      "am putting on",
+      "puts on"
+    ]
+  },
+  {
+    "id": "final-l06-q2",
+    "lessonId": "course-06",
+    "topicId": "grammar-5c-v1",
+    "prompt": "On most days, he ___ to college, but today he is taking a taxi.",
+    "options": [
+      "walk",
+      "is walking",
+      "walks"
+    ]
+  },
+  {
+    "id": "final-l06-q3",
+    "lessonId": "course-06",
+    "topicId": "grammar-5b-v1",
+    "prompt": "Choose the correct question about an action in progress.",
+    "options": [
+      "Do the students writing now?",
+      "Are the students writing now?",
+      "Are the students write now?"
+    ]
+  },
+  {
+    "id": "final-l06-q4",
+    "lessonId": "course-06",
+    "topicId": "grammar-5c-v1",
+    "prompt": "Choose the normal basic state form.",
+    "options": [
+      "I am understanding the question now.",
+      "I understand the question now.",
+      "I understanding the question now."
+    ]
+  },
+  {
+    "id": "final-l07-q1",
+    "lessonId": "course-07",
+    "topicId": "grammar-6a-v1",
+    "prompt": "I bought two tickets for Dana and me. The tickets are for ___.",
+    "options": [
+      "our",
+      "we",
+      "us"
+    ]
+  },
+  {
+    "id": "final-l07-q2",
+    "lessonId": "course-07",
+    "topicId": "grammar-6b-v1",
+    "prompt": "He enjoys ___ new songs. (learn)",
+    "options": [
+      "learning",
+      "to learn",
+      "learns"
+    ]
+  },
+  {
+    "id": "final-l07-q3",
+    "lessonId": "course-07",
+    "topicId": "grammar-6a-v1",
+    "prompt": "This song is beautiful. Please play ___ again.",
+    "options": [
+      "they",
+      "its",
+      "it"
+    ]
+  },
+  {
+    "id": "final-l07-q4",
+    "lessonId": "course-07",
+    "topicId": "grammar-6b-v1",
+    "prompt": "Invite a friend using would like.",
+    "options": [
+      "Would you like join us?",
+      "Would you like to join us?",
+      "Would you like to joining us?"
+    ]
+  },
+  {
+    "id": "final-l08-q1",
+    "lessonId": "course-08",
+    "topicId": "grammar-9c-v1",
+    "prompt": "The blue suitcase is ___ than the red one. (heavy)",
+    "options": [
+      "more heavier",
+      "heavier",
+      "heavyer"
+    ]
+  },
+  {
+    "id": "final-l08-q2",
+    "lessonId": "course-08",
+    "topicId": "grammar-11c-v1",
+    "prompt": "Complete the usual fixed expression: My father is at ___ work.",
+    "options": [
+      "the",
+      "no article",
+      "an"
+    ]
+  },
+  {
+    "id": "final-l08-q3",
+    "lessonId": "course-08",
+    "topicId": "grammar-9c-v1",
+    "prompt": "This route is ___ than the other one. (good)",
+    "options": [
+      "better",
+      "more better",
+      "best"
+    ]
+  },
+  {
+    "id": "final-l08-q4",
+    "lessonId": "course-08",
+    "topicId": "grammar-11c-v1",
+    "prompt": "I bought a map. ___ map shows all the bus routes.",
+    "options": [
+      "The",
+      "A",
+      "An"
+    ]
+  },
+  {
+    "id": "final-l09-q1",
+    "lessonId": "course-09",
+    "topicId": "grammar-7a-v1",
+    "prompt": "The streets ___ quiet yesterday morning.",
+    "options": [
+      "were",
+      "did",
+      "was"
+    ]
+  },
+  {
+    "id": "final-l09-q2",
+    "lessonId": "course-09",
+    "topicId": "grammar-7b-v1",
+    "prompt": "Last night, she ___ her friend. (phone)",
+    "options": [
+      "phoned",
+      "phones",
+      "phoneed"
+    ]
+  },
+  {
+    "id": "final-l09-q3",
+    "lessonId": "course-09",
+    "topicId": "grammar-7c-v1",
+    "prompt": "We ___ home after lunch yesterday. (come)",
+    "options": [
+      "comed",
+      "come",
+      "came"
+    ]
+  },
+  {
+    "id": "final-l09-q4",
+    "lessonId": "course-09",
+    "topicId": "grammar-8a-v1",
+    "prompt": "Choose the correct question about a finished journey.",
+    "options": [
+      "Were they arrive before noon?",
+      "Did they arrived before noon?",
+      "Did they arrive before noon?"
+    ]
+  },
+  {
+    "id": "final-l10-q1",
+    "lessonId": "course-10",
+    "topicId": "grammar-8b-v1",
+    "prompt": "There ___ a large mirror above the sofa.",
+    "options": [
+      "is",
+      "are",
+      "be"
+    ]
+  },
+  {
+    "id": "final-l10-q2",
+    "lessonId": "course-10",
+    "topicId": "grammar-8c-v1",
+    "prompt": "There ___ any clean cups in the kitchen yesterday.",
+    "options": [
+      "wasn't",
+      "isn't",
+      "weren't"
+    ]
+  },
+  {
+    "id": "final-l10-q3",
+    "lessonId": "course-10",
+    "topicId": "grammar-8b-v1",
+    "prompt": "Is there a desk by the window? Choose the complete short yes answer.",
+    "options": [
+      "Yes, there is.",
+      "Yes, it does.",
+      "Yes, there's."
+    ]
+  },
+  {
+    "id": "final-l10-q4",
+    "lessonId": "course-10",
+    "topicId": "grammar-8c-v1",
+    "prompt": "Before the move, there ___ some furniture in the hall.",
+    "options": [
+      "did",
+      "were",
+      "was"
+    ]
+  },
+  {
+    "id": "final-l11-q1",
+    "lessonId": "course-11",
+    "topicId": "grammar-9a-v1",
+    "prompt": "Choose a correct quantity for an uncountable food.",
+    "options": [
+      "three rices bowl",
+      "three bowl of rice",
+      "three bowls of rice"
+    ]
+  },
+  {
+    "id": "final-l11-q2",
+    "lessonId": "course-11",
+    "topicId": "grammar-9b-v1",
+    "prompt": "How ___ bottles of water do we need?",
+    "options": [
+      "many",
+      "much",
+      "a lot"
+    ]
+  },
+  {
+    "id": "final-l11-q3",
+    "lessonId": "course-11",
+    "topicId": "grammar-9a-v1",
+    "prompt": "Choose a natural offer.",
+    "options": [
+      "Would you like some soup?",
+      "Would you like a soups?",
+      "Would you like an soup?"
+    ]
+  },
+  {
+    "id": "final-l11-q4",
+    "lessonId": "course-11",
+    "topicId": "grammar-9b-v1",
+    "prompt": "We have only a little time. Choose the correct negative.",
+    "options": [
+      "We don't have much time.",
+      "We don't have an time.",
+      "We don't have many time."
+    ]
+  },
+  {
+    "id": "final-l12-q1",
+    "lessonId": "course-12",
+    "topicId": "grammar-10a-v1",
+    "prompt": "Of these five trips, this is ___. (exciting)",
+    "options": [
+      "the more exciting",
+      "the excitingest",
+      "the most exciting"
+    ]
+  },
+  {
+    "id": "final-l12-q2",
+    "lessonId": "course-12",
+    "topicId": "grammar-10b-v1",
+    "prompt": "They ___ going to book the tickets tonight.",
+    "options": [
+      "are",
+      "is",
+      "do"
+    ]
+  },
+  {
+    "id": "final-l12-q3",
+    "lessonId": "course-12",
+    "topicId": "grammar-10c-v1",
+    "prompt": "Look! That tower of books is unstable. It ___ fall.",
+    "options": [
+      "going to",
+      "is going to",
+      "is going to falling"
+    ]
+  },
+  {
+    "id": "final-l12-q4",
+    "lessonId": "course-12",
+    "topicId": "grammar-10a-v1",
+    "prompt": "Choose the correct superlative with a possessive.",
+    "options": [
+      "She is my the best friend.",
+      "She is my most best friend.",
+      "She is my best friend."
+    ]
+  },
+  {
+    "id": "final-l13-q1",
+    "lessonId": "course-13",
+    "topicId": "grammar-11a-v1",
+    "prompt": "Please read the message ___. (careful)",
+    "options": [
+      "carefully",
+      "careful",
+      "carefuls"
+    ]
+  },
+  {
+    "id": "final-l13-q2",
+    "lessonId": "course-13",
+    "topicId": "grammar-11b-v1",
+    "prompt": "She hopes ___ the exam next month.",
+    "options": [
+      "passes",
+      "passing to",
+      "to pass"
+    ]
+  },
+  {
+    "id": "final-l13-q3",
+    "lessonId": "course-13",
+    "topicId": "grammar-11a-v1",
+    "prompt": "He practises every day and plays the piano very ___. (good)",
+    "options": [
+      "well",
+      "good",
+      "goodly"
+    ]
+  },
+  {
+    "id": "final-l13-q4",
+    "lessonId": "course-13",
+    "topicId": "grammar-11b-v1",
+    "prompt": "Choose the correct simple-present question.",
+    "options": [
+      "Does she need to practise?",
+      "Does she needs to practise?",
+      "Does she need to practises?"
+    ]
+  },
+  {
+    "id": "final-l14-q1",
+    "lessonId": "course-14",
+    "topicId": "grammar-12a-v1",
+    "prompt": "I have never ___ a horse. (ride)",
+    "options": [
+      "ride",
+      "ridden",
+      "rode"
+    ]
+  },
+  {
+    "id": "final-l14-q2",
+    "lessonId": "course-14",
+    "topicId": "grammar-12b-v1",
+    "prompt": "They ___ their grandmother last Sunday. (visit)",
+    "options": [
+      "visiting",
+      "visited",
+      "have visited"
+    ]
+  },
+  {
+    "id": "final-l14-q3",
+    "lessonId": "course-14",
+    "topicId": "grammar-12a-v1",
+    "prompt": "Dana is still in London. Complete: Dana has ___ to London.",
+    "options": [
+      "gone",
+      "went",
+      "been"
+    ]
+  },
+  {
+    "id": "final-l14-q4",
+    "lessonId": "course-14",
+    "topicId": "grammar-12b-v1",
+    "prompt": "Your friend says Yes, I've been to Canada. Ask about the finished visit.",
+    "options": [
+      "When have you visited Canada last year?",
+      "When did you visited Canada?",
+      "When did you visit Canada?"
+    ]
+  },
+  {
+    "id": "final-l15-q1",
+    "lessonId": "course-15",
+    "topicId": "grammar-12c-v1",
+    "prompt": "Ask about the number of tickets needed.",
+    "options": [
+      "How many tickets we need?",
+      "How many tickets do we need?",
+      "How much tickets do we need?"
+    ]
+  },
+  {
+    "id": "final-l15-q2",
+    "lessonId": "course-15",
+    "topicId": "grammar-12c-v1",
+    "prompt": "Choose the correct question about yesterday.",
+    "options": [
+      "Where have you lunch yesterday?",
+      "Where did you had lunch yesterday?",
+      "Where did you have lunch yesterday?"
+    ]
+  },
+  {
+    "id": "final-l15-q3",
+    "lessonId": "course-15",
+    "topicId": "grammar-12c-v1",
+    "prompt": "Check whether a visitor has eaten before you leave.",
+    "options": [
+      "Have you eaten?",
+      "Have you ate?",
+      "Do you eaten?"
+    ]
+  },
+  {
+    "id": "final-l15-q4",
+    "lessonId": "course-15",
+    "topicId": "grammar-12c-v1",
+    "prompt": "Ask politely for help with a ticket machine.",
+    "options": [
+      "Can you help me, please?",
+      "Can you to help me, please?",
+      "Do you can help me, please?"
+    ]
+  }
+]

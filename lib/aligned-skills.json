@@ -1,0 +1,1799 @@
+[
+  {
+    "lessonId": "course-01",
+    "version": 1,
+    "unitCodes": [
+      "1A",
+      "1B",
+      "1C"
+    ],
+    "title": "Meet your English Club partner",
+    "listening": {
+      "title": "Meet your English Club partner",
+      "before": "Look at the three topic labels above. Predict two words you may hear.",
+      "firstListen": "Listen once for the main situation. Answer the first question.",
+      "secondListen": "Listen again for the two details. You can pause or change the speed.",
+      "script": "Aida: Hello. My first name is Aida. What is your first name? Ben: I am Ben. My surname is Green. Aida: Are you from Canada? Ben: No, I am not. I am from Britain. Where are you from? Aida: I am from Kazakhstan. Our class is on Monday. Ben: Great. Is your phone number on this card? Aida: Yes, it is. My email address is on the back. Ben: Thank you. Can you spell your surname, please?",
+      "questions": [
+        {
+          "prompt": "What are they doing?",
+          "options": [
+            "Buying a jacket.",
+            "Booking a train.",
+            "Meeting a new classmate."
+          ],
+          "answer": 2,
+          "why": "They exchange names, countries and class information."
+        },
+        {
+          "prompt": "What is Ben’s surname?",
+          "options": [
+            "White",
+            "Green",
+            "Brown"
+          ],
+          "answer": 1,
+          "why": "Ben says: My surname is Green."
+        },
+        {
+          "prompt": "When is their class?",
+          "options": [
+            "Monday",
+            "Tuesday",
+            "Friday"
+          ],
+          "answer": 0,
+          "why": "Aida says: Our class is on Monday."
+        }
+      ]
+    },
+    "speaking": {
+      "title": "Meet your English Club partner",
+      "task": "Meet a new English Club partner and check their details.",
+      "steps": [
+        "Read your role card. Choose three useful phrases from Language focus.",
+        "Ask and answer. Give the information on your card; ask for the missing information.",
+        "Agree on the outcome below. Change one detail and practise again."
+      ],
+      "A": "You are Aida Sato, from Kazakhstan. Your class is on Monday. Ask your partner’s first name, surname and country.",
+      "B": "You are Ben Green, from Britain. Ask your partner to spell their surname. Check the class day and ask where the phone number is.",
+      "C": "If there are three of you, be the helper. Listen, ask one follow-up question, and check the agreed details. Then change roles.",
+      "outcome": "Introduce your partner in three sentences: name, country and class day.",
+      "solo": "Working alone? Record both sides of the conversation. Pause between roles. Use invented names and details.",
+      "checklist": [
+        "I complete the task and include the key information.",
+        "I ask a question and respond to an answer.",
+        "I use the lesson language and speak clearly."
+      ]
+    },
+    "writing": {
+      "title": "Meet your English Club partner",
+      "prompt": "Write an English Club profile. Give your first name, surname, country and class day. Add one question for a new partner. Write 4–5 sentences and use at least four focus entries from the lesson word bank (the first eight items in Words you will use today). You may invent names and details. Use the starter to build one clear sentence for each detail.",
+      "starter": "My first name is …",
+      "model": "My first name is Aida. My surname is Sato. My country is Kazakhstan and I am from Almaty. My class is on Monday. What is your first name?",
+      "checklist": [
+        "My writing answers each part of the task.",
+        "I use the target grammar and at least four focus word-bank entries.",
+        "I check word order, spelling, capitals and punctuation."
+      ],
+      "minimumSentences": 4,
+      "signals": [
+        {
+          "label": "Give a first name",
+          "pattern": "first name"
+        },
+        {
+          "label": "Give a surname",
+          "pattern": "surname|last name"
+        },
+        {
+          "label": "Give a country",
+          "pattern": "country|from"
+        },
+        {
+          "label": "Give a class day",
+          "pattern": "Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday"
+        }
+      ],
+      "target": {
+        "label": "Use be for personal details",
+        "pattern": "\\b(am|is|are|I.m)\\b"
+      }
+    },
+    "chunks": [
+      [
+        "What is your first name?",
+        "Ask for a personal name."
+      ],
+      [
+        "My surname is Sato.",
+        "Give a family name."
+      ],
+      [
+        "Are you from Britain?",
+        "Check a country."
+      ],
+      [
+        "Our class is on Monday.",
+        "Give the class day."
+      ]
+    ]
+  },
+  {
+    "lessonId": "course-02",
+    "version": 1,
+    "unitCodes": [
+      "2A",
+      "2B",
+      "2C"
+    ],
+    "title": "Return the missing bag",
+    "listening": {
+      "title": "Return the missing bag",
+      "before": "Look at the three topic labels above. Predict two words you may hear.",
+      "firstListen": "Listen once for the main situation. Answer the first question.",
+      "secondListen": "Listen again for the two details. You can pause or change the speed.",
+      "script": "Assistant: Is this your bag? Jo: My bag is small and green. This one is large and blue. Assistant: Two small green bags are under the desk. What is in your bag? Jo: A diary, a dictionary and a phone charger. My wallet is in my coat. Assistant: Here is a green bag with a diary and a charger. Jo: Yes, that is my bag. Please put the dictionary in it too. Assistant: Here you are. Jo: Thank you. Let us check the label before I go.",
+      "questions": [
+        {
+          "prompt": "What is Jo trying to do?",
+          "options": [
+            "Choose a hotel.",
+            "Find a missing bag.",
+            "Buy a new phone."
+          ],
+          "answer": 1,
+          "why": "Jo describes her bag at the lost-property desk."
+        },
+        {
+          "prompt": "What colour is Jo’s bag?",
+          "options": [
+            "Green",
+            "Blue",
+            "Black"
+          ],
+          "answer": 0,
+          "why": "Jo says: My bag is small and green."
+        },
+        {
+          "prompt": "Where is Jo’s wallet?",
+          "options": [
+            "Under the desk.",
+            "In the dictionary.",
+            "In her coat."
+          ],
+          "answer": 2,
+          "why": "Jo says: My wallet is in my coat."
+        }
+      ]
+    },
+    "speaking": {
+      "title": "Return the missing bag",
+      "task": "Help a partner identify the correct bag. Describe objects and give one clear instruction.",
+      "steps": [
+        "Read your role card. Choose three useful phrases from Language focus.",
+        "Ask and answer. Give the information on your card; ask for the missing information.",
+        "Agree on the outcome below. Change one detail and practise again."
+      ],
+      "A": "You lost a small green bag. It contains a diary, dictionary and charger. Your wallet is in your coat. Ask where the bags are.",
+      "B": "You work at lost property. A blue bag is on the desk; two small green bags are under it. Ask about colour, size and contents. Give the right bag back.",
+      "C": "If there are three of you, be the helper. Listen, ask one follow-up question, and check the agreed details. Then change roles.",
+      "outcome": "Identify the bag and confirm three objects. Use one instruction such as Put the diary in the bag.",
+      "solo": "Working alone? Record both sides of the conversation. Pause between roles. Use invented names and details.",
+      "checklist": [
+        "I complete the task and include the key information.",
+        "I ask a question and respond to an answer.",
+        "I use the lesson language and speak clearly."
+      ]
+    },
+    "writing": {
+      "title": "Return the missing bag",
+      "prompt": "Write a lost-property message. Describe your bag’s colour and size, name three objects inside, and give one instruction to the finder. Write 4–5 sentences and use at least four focus entries from the lesson word bank (the first eight items in Words you will use today). You may invent names and details. Use the starter to build one clear sentence for each detail.",
+      "starter": "My bag is …",
+      "model": "My bag is small and green. A diary and a dictionary are inside it. A charger and a wallet are in the front pocket. Please leave the bag at the desk.",
+      "checklist": [
+        "My writing answers each part of the task.",
+        "I use the target grammar and at least four focus word-bank entries.",
+        "I check word order, spelling, capitals and punctuation."
+      ],
+      "minimumSentences": 4,
+      "signals": [
+        {
+          "label": "Mention a bag",
+          "pattern": "\\bbag\\b"
+        },
+        {
+          "label": "Describe a colour",
+          "pattern": "green|blue|black|red|white|yellow|brown|pink"
+        },
+        {
+          "label": "Name objects inside",
+          "pattern": "diary|dictionary|charger|wallet|glasses|headphones"
+        },
+        {
+          "label": "Give a polite instruction",
+          "pattern": "please (?:leave|put|give|take|call|bring|check)"
+        }
+      ],
+      "target": {
+        "label": "Use a description or plural noun",
+        "pattern": "\\b(is|are)\\b"
+      }
+    },
+    "chunks": [
+      [
+        "My bag is small and green.",
+        "Describe size and colour."
+      ],
+      [
+        "Two bags are under the desk.",
+        "Say where things are."
+      ],
+      [
+        "What is in your bag?",
+        "Ask about contents."
+      ],
+      [
+        "Please put the diary in the bag.",
+        "Give a polite instruction."
+      ]
+    ]
+  },
+  {
+    "lessonId": "course-03",
+    "version": 1,
+    "unitCodes": [
+      "PE1",
+      "PE2"
+    ],
+    "title": "Check in, then order a drink",
+    "listening": {
+      "title": "Check in, then order a drink",
+      "before": "Look at the three topic labels above. Predict two words you may hear.",
+      "firstListen": "Listen once for the main situation. Answer the first question.",
+      "secondListen": "Listen again for the two details. You can pause or change the speed.",
+      "script": "Receptionist: Good afternoon. What is your surname? Guest: Green. I have a reservation for a single room. Receptionist: Yes. Your room is twelve. The lift is on the left. Guest: Thank you. What time is breakfast? Receptionist: Half past seven. Guest: Is there a cafe? Receptionist: Yes, beside reception. Barista: Hello. What would you like? Guest: A tea to take away, please. Barista: With milk? Guest: Yes, please. And a coffee for my friend. Barista: That is four pounds, please.",
+      "questions": [
+        {
+          "prompt": "Which two places does the guest use?",
+          "options": [
+            "Hotel reception and a café.",
+            "A clothes shop and a bank.",
+            "A station and a museum."
+          ],
+          "answer": 0,
+          "why": "The guest checks in and then orders drinks."
+        },
+        {
+          "prompt": "What is the room number?",
+          "options": [
+            "Twenty",
+            "Two",
+            "Twelve"
+          ],
+          "answer": 2,
+          "why": "The receptionist says: Your room is twelve."
+        },
+        {
+          "prompt": "What does the guest order for themself?",
+          "options": [
+            "A double room.",
+            "Tea to take away.",
+            "Coffee without milk."
+          ],
+          "answer": 1,
+          "why": "The guest asks for a tea to take away."
+        }
+      ]
+    },
+    "speaking": {
+      "title": "Check in, then order a drink",
+      "task": "Check in at a hotel, then order two drinks in its café.",
+      "steps": [
+        "Read your role card. Choose three useful phrases from Language focus.",
+        "Ask and answer. Give the information on your card; ask for the missing information.",
+        "Agree on the outcome below. Change one detail and practise again."
+      ],
+      "A": "You are Dana Green. You booked a single room. Ask where the lift is and what time breakfast starts. In the café, order tea to take away and coffee for a friend.",
+      "B": "You are the receptionist and then the barista. Room 12 is ready; the lift is left; breakfast is at 7:30. Ask about milk and confirm the drinks before giving a total of £4.",
+      "C": "If there are three of you, be the helper. Listen, ask one follow-up question, and check the agreed details. Then change roles.",
+      "outcome": "Confirm the room, breakfast time and both drinks. Use please and thank you.",
+      "solo": "Working alone? Record both sides of the conversation. Pause between roles. Use invented names and details.",
+      "checklist": [
+        "I complete the task and include the key information.",
+        "I ask a question and respond to an answer.",
+        "I use the lesson language and speak clearly."
+      ]
+    },
+    "writing": {
+      "title": "Check in, then order a drink",
+      "prompt": "Write a short message to a hotel. Say which room you need, ask where reception or the lift is, and ask about breakfast time. Add a polite drink request. Write 4–5 sentences and use at least four focus entries from the lesson word bank (the first eight items in Words you will use today). You may invent names and details. Use the starter to build one clear sentence for each detail.",
+      "starter": "Hello, I need a single room, please.",
+      "model": "Hello, I need a single room, please. Where is reception, and where is the lift? What time is breakfast? Can I have tea and coffee to take away, please?",
+      "checklist": [
+        "My writing answers each part of the task.",
+        "I use the target grammar and at least four focus word-bank entries.",
+        "I check word order, spelling, capitals and punctuation."
+      ],
+      "minimumSentences": 4,
+      "signals": [
+        {
+          "label": "Choose a single or double room",
+          "pattern": "single room|double room"
+        },
+        {
+          "label": "Ask about a hotel place",
+          "pattern": "where.*(?:reception|lift)"
+        },
+        {
+          "label": "Ask about breakfast time",
+          "pattern": "what time.*breakfast|when.*breakfast"
+        },
+        {
+          "label": "Make a polite request",
+          "pattern": "please|could|can I have"
+        }
+      ],
+      "target": {
+        "label": "Use a service question",
+        "pattern": "\\b(where is|what time is|can I have|could I have)\\b"
+      }
+    },
+    "chunks": [
+      [
+        "I have a reservation for a single room.",
+        "Explain your booking."
+      ],
+      [
+        "Where is the lift?",
+        "Ask about a hotel facility."
+      ],
+      [
+        "What time is breakfast?",
+        "Ask about a service time."
+      ],
+      [
+        "A tea to take away, please.",
+        "Order a drink politely."
+      ]
+    ]
+  },
+  {
+    "lessonId": "course-04",
+    "version": 1,
+    "unitCodes": [
+      "3A",
+      "3B",
+      "3C"
+    ],
+    "title": "Find the right person for the job",
+    "listening": {
+      "title": "Find the right person for the job",
+      "before": "Look at the three topic labels above. Predict two words you may hear.",
+      "firstListen": "Listen once for the main situation. Answer the first question.",
+      "secondListen": "Listen again for the two details. You can pause or change the speed.",
+      "script": "Maya: What do you do, Omar? Omar: I am a chef. I work at a hotel, but I do not work on Mondays. Maya: What time do you start? Omar: At ten in the morning. My sister is a nurse. She starts at seven. Maya: Does she work at the hotel too? Omar: No. She works at a hospital. Maya: And who answers the phone at your hotel? Omar: Lina. She is a receptionist. She speaks to guests and checks their bookings.",
+      "questions": [
+        {
+          "prompt": "What is the conversation about?",
+          "options": [
+            "A holiday next year.",
+            "Missing clothes.",
+            "People’s jobs and routines."
+          ],
+          "answer": 2,
+          "why": "They discuss a chef, nurse and receptionist."
+        },
+        {
+          "prompt": "Where does Omar’s sister work?",
+          "options": [
+            "At a school.",
+            "At a hospital.",
+            "At the hotel."
+          ],
+          "answer": 1,
+          "why": "Omar says his sister works at a hospital."
+        },
+        {
+          "prompt": "When does Omar start work?",
+          "options": [
+            "At ten.",
+            "At seven.",
+            "At nine."
+          ],
+          "answer": 0,
+          "why": "Omar says: At ten in the morning."
+        }
+      ]
+    },
+    "speaking": {
+      "title": "Find the right person for the job",
+      "task": "Interview a partner about people and their jobs. Find who can help a hotel guest.",
+      "steps": [
+        "Read your role card. Choose three useful phrases from Language focus.",
+        "Ask and answer. Give the information on your card; ask for the missing information.",
+        "Agree on the outcome below. Change one detail and practise again."
+      ],
+      "A": "You are a guest. You need a room booking, a meal and medical help. Ask who does each job and where they work. Ask one starting-time question.",
+      "B": "Lina is a receptionist at the hotel. Omar is a chef there and starts at ten. His sister is a nurse at a hospital and starts at seven. Answer, then ask about your partner’s job or studies.",
+      "C": "If there are three of you, be the helper. Listen, ask one follow-up question, and check the agreed details. Then change roles.",
+      "outcome": "Match three needs to the right person and report one working time.",
+      "solo": "Working alone? Record both sides of the conversation. Pause between roles. Use invented names and details.",
+      "checklist": [
+        "I complete the task and include the key information.",
+        "I ask a question and respond to an answer.",
+        "I use the lesson language and speak clearly."
+      ]
+    },
+    "writing": {
+      "title": "Find the right person for the job",
+      "prompt": "Write a short work profile about three people. Give their jobs, a workplace and a starting time. Include one negative present-simple sentence. Write 5–6 sentences and use at least four focus entries from the lesson word bank (the first eight items in Words you will use today). You may invent names and details. Put your details in a logical order and add one question.",
+      "starter": "My sister is a …",
+      "model": "My sister is a nurse. My brother is an engineer, and my friend is a chef. They work in different places, and the chef starts at ten at a hotel. My sister does not work at the hotel. My brother starts work at eight.",
+      "checklist": [
+        "My writing answers each part of the task.",
+        "I use the target grammar and at least four focus word-bank entries.",
+        "I check word order, spelling, capitals and punctuation."
+      ],
+      "minimumSentences": 4,
+      "signals": [
+        {
+          "label": "Mention jobs",
+          "pattern": "nurse|engineer|chef|teacher|waiter|receptionist|shop assistant"
+        },
+        {
+          "label": "Give a workplace",
+          "pattern": "hospital|hotel|office|school|restaurant|shop"
+        },
+        {
+          "label": "Give a starting time",
+          "pattern": "starts?.*(?:at|[0-9])"
+        },
+        {
+          "label": "Include a negative",
+          "pattern": "does not|doesn.t|do not|don.t"
+        }
+      ],
+      "target": {
+        "label": "Use present simple for work",
+        "pattern": "\\b(work|works|start|starts|does not|doesn.t)\\b"
+      }
+    },
+    "chunks": [
+      [
+        "What do you do?",
+        "Ask about a job."
+      ],
+      [
+        "Where does your sister work?",
+        "Ask about a workplace."
+      ],
+      [
+        "She does not work at the hotel.",
+        "Give negative job information."
+      ],
+      [
+        "What time do you start?",
+        "Ask about working hours."
+      ]
+    ]
+  },
+  {
+    "lessonId": "course-05",
+    "version": 1,
+    "unitCodes": [
+      "4A",
+      "4B",
+      "4C"
+    ],
+    "title": "A family photo and a healthy day",
+    "listening": {
+      "title": "A family photo and a healthy day",
+      "before": "Look at the three topic labels above. Predict two words you may hear.",
+      "firstListen": "Listen once for the main situation. Answer the first question.",
+      "secondListen": "Listen again for the two details. You can pause or change the speed.",
+      "script": "Aida: Who is in this photo? Ben: That is my sister, Maya, and that is our grandfather. Aida: Is this Maya's bicycle? Ben: Yes, it is. She usually cycles to university. Aida: What time does she have breakfast? Ben: At seven. She does homework after class and relaxes with our family in the evening. Aida: Does your grandfather cycle too? Ben: No, but he walks every day. He never drives to the local shop. We often eat together on Sundays.",
+      "questions": [
+        {
+          "prompt": "What do they discuss?",
+          "options": [
+            "A new office.",
+            "A family and its daily habits.",
+            "A train cancellation."
+          ],
+          "answer": 1,
+          "why": "A photo leads to a conversation about family routines."
+        },
+        {
+          "prompt": "Whose bicycle is in the photo?",
+          "options": [
+            "Maya’s",
+            "Her grandfather’s",
+            "Aida’s"
+          ],
+          "answer": 0,
+          "why": "Ben confirms that the bicycle is Maya’s."
+        },
+        {
+          "prompt": "How often does the grandfather walk?",
+          "options": [
+            "Only on Sundays.",
+            "Never.",
+            "Every day."
+          ],
+          "answer": 2,
+          "why": "Ben says his grandfather walks every day."
+        }
+      ]
+    },
+    "speaking": {
+      "title": "A family photo and a healthy day",
+      "task": "Use an imaginary family photo to describe two people and their routines.",
+      "steps": [
+        "Read your role card. Choose three useful phrases from Language focus.",
+        "Ask and answer. Give the information on your card; ask for the missing information.",
+        "Agree on the outcome below. Change one detail and practise again."
+      ],
+      "A": "In your photo are your sister Maya and your grandfather. Maya cycles and has breakfast at seven. Your grandfather walks daily. Ask your partner about two people in their photo.",
+      "B": "In your photo are your brother Sam and your aunt. Sam gets dressed at eight and does homework after class. Your aunt usually walks to work. Ask whose bicycle is in the other photo.",
+      "C": "If there are three of you, be the helper. Listen, ask one follow-up question, and check the agreed details. Then change roles.",
+      "outcome": "Find one shared habit and one difference. Use a possessive form and an expression of frequency.",
+      "solo": "Working alone? Record both sides of the conversation. Pause between roles. Use invented names and details.",
+      "checklist": [
+        "I complete the task and include the key information.",
+        "I ask a question and respond to an answer.",
+        "I use the lesson language and speak clearly."
+      ]
+    },
+    "writing": {
+      "title": "A family photo and a healthy day",
+      "prompt": "Write about two people in a family photo. Say whose object is in the photo, describe one person’s morning, and give one regular family habit. Write 5–6 sentences and use at least four focus entries from the lesson word bank (the first eight items in Words you will use today). You may invent names and details. Put your details in a logical order and add one question.",
+      "starter": "This is my sister’s …",
+      "model": "This is my sister’s bicycle in our family photo. She usually gets dressed and has breakfast at seven. She does homework after class and relaxes in the evening. Our grandfather never drives and walks every day. We usually spend Sundays together.",
+      "checklist": [
+        "My writing answers each part of the task.",
+        "I use the target grammar and at least four focus word-bank entries.",
+        "I check word order, spelling, capitals and punctuation."
+      ],
+      "minimumSentences": 4,
+      "signals": [
+        {
+          "label": "Mention a family member",
+          "pattern": "sister|brother|mother|father|aunt|uncle|grandfather|grandmother|cousin"
+        },
+        {
+          "label": "Show who owns something",
+          "pattern": "\\w+[’\\x27]s\\s+\\w+"
+        },
+        {
+          "label": "Describe a routine",
+          "pattern": "get dressed|gets dressed|have breakfast|has breakfast|do homework|does homework|relax"
+        },
+        {
+          "label": "Give a frequency",
+          "pattern": "usually|often|sometimes|never|every day|on Sundays"
+        }
+      ],
+      "target": {
+        "label": "Use a possessive form or routine",
+        "pattern": "[’\\x27]s\\s+\\w+|\\busually\\b"
+      }
+    },
+    "chunks": [
+      [
+        "Who is in this photo?",
+        "Ask about family members."
+      ],
+      [
+        "Whose bicycle is this?",
+        "Ask about the owner."
+      ],
+      [
+        "She usually has breakfast at seven.",
+        "Describe a routine with a time."
+      ],
+      [
+        "We often eat together on Sundays.",
+        "Describe a family habit."
+      ]
+    ]
+  },
+  {
+    "lessonId": "course-06",
+    "version": 1,
+    "unitCodes": [
+      "5A",
+      "5B",
+      "5C"
+    ],
+    "title": "Choose a club leader for today",
+    "listening": {
+      "title": "Choose a club leader for today",
+      "before": "Look at the three topic labels above. Predict two words you may hear.",
+      "firstListen": "Listen once for the main situation. Answer the first question.",
+      "secondListen": "Listen again for the two details. You can pause or change the speed.",
+      "script": "Noor: We need a leader for our outdoor club. Can you swim, Ella? Ella: Yes, I can, and I can cook. I cannot drive. Noor: Good. What are you doing now? Ella: I am reading the weather report. It is cloudy and windy, but it is warm. Noor: Do you usually swim on Sundays? Ella: Yes, but today I am helping at the club. Noor: Let us have a short walk today. Ella: Good idea. We can swim on a sunny day.",
+      "questions": [
+        {
+          "prompt": "What are they planning?",
+          "options": [
+            "A suitable club activity for today.",
+            "A hotel booking.",
+            "A birthday meal."
+          ],
+          "answer": 0,
+          "why": "They discuss abilities, weather and an activity."
+        },
+        {
+          "prompt": "What can Ella NOT do?",
+          "options": [
+            "Swim",
+            "Cook",
+            "Drive"
+          ],
+          "answer": 2,
+          "why": "Ella says: I cannot drive."
+        },
+        {
+          "prompt": "What is Ella doing now?",
+          "options": [
+            "Driving to the club.",
+            "Reading a weather report.",
+            "Swimming outdoors."
+          ],
+          "answer": 1,
+          "why": "Ella says she is reading the weather report."
+        }
+      ]
+    },
+    "speaking": {
+      "title": "Choose a club leader for today",
+      "task": "Choose a club leader and an activity that fits today’s weather.",
+      "steps": [
+        "Read your role card. Choose three useful phrases from Language focus.",
+        "Ask and answer. Give the information on your card; ask for the missing information.",
+        "Agree on the outcome. Give a reason for your choice and change one detail for a second conversation."
+      ],
+      "A": "You organise the club. You can cook and read maps, but you cannot swim. It is warm, cloudy and windy. Ask about your partner’s abilities and what they are doing now.",
+      "B": "You can swim and cook, but you cannot drive. You usually swim on Sundays; today you are helping at the club. Ask which activity is suitable and explain your choice.",
+      "C": "If there are three of you, be the helper. Listen, ask one follow-up question, and check the agreed details. Then change roles.",
+      "outcome": "Agree on a leader and today’s activity. Include can/can’t, a routine and an action happening now.",
+      "solo": "Working alone? Record both sides of the conversation. Pause between roles. Use invented names and details.",
+      "checklist": [
+        "I complete the task and include the key information.",
+        "I ask a question and respond to an answer.",
+        "I link related ideas and give a reason."
+      ]
+    },
+    "writing": {
+      "title": "Choose a club leader for today",
+      "prompt": "Write a club update. Say what you can and cannot do, describe today’s weather, and contrast what you usually do with what you are doing now. Write 5–6 sentences and use at least four focus entries from the lesson word bank (the first eight items in Words you will use today). You may invent names and details. Link related ideas with and, but or because. Include a reason for your choice.",
+      "starter": "I can …, but I cannot …",
+      "model": "I can swim, but I cannot drive. It is cloudy and windy today, but the air is warm. I usually read outside on a sunny day. Today I am reading at the club. Sara is taking photos near the window.",
+      "checklist": [
+        "My writing answers each part of the task.",
+        "I use the target grammar and at least four focus word-bank entries.",
+        "I check word order, spelling, capitals and punctuation."
+      ],
+      "minimumSentences": 4,
+      "signals": [
+        {
+          "label": "Give an ability",
+          "pattern": "\\bcan\\b"
+        },
+        {
+          "label": "Give a limitation",
+          "pattern": "cannot|can.t"
+        },
+        {
+          "label": "Describe weather",
+          "pattern": "sunny|cloudy|windy|warm|cool|rain|cold|hot"
+        },
+        {
+          "label": "Contrast a routine and now",
+          "pattern": "usually|normally|every Sunday"
+        }
+      ],
+      "target": {
+        "label": "Use present continuous",
+        "pattern": "\\b(?:am|is|are|I.m|we.re) \\w+ing\\b"
+      }
+    },
+    "chunks": [
+      [
+        "Can you swim?",
+        "Ask about an ability."
+      ],
+      [
+        "I can cook, but I cannot drive.",
+        "Compare abilities."
+      ],
+      [
+        "What are you doing now?",
+        "Ask about a current action."
+      ],
+      [
+        "I usually swim, but today I am helping.",
+        "Contrast a routine with today."
+      ]
+    ]
+  },
+  {
+    "lessonId": "course-07",
+    "version": 1,
+    "unitCodes": [
+      "6A",
+      "6B",
+      "6C"
+    ],
+    "title": "Plan a small music event",
+    "listening": {
+      "title": "Plan a small music event",
+      "before": "Look at the three topic labels above. Predict two words you may hear.",
+      "firstListen": "Listen once for the main situation. Answer the first question.",
+      "secondListen": "Listen again for the two details. You can pause or change the speed.",
+      "script": "Ada: Do you like playing music, Tom? Tom: Yes. I play the piano, and my favourite instrument is the violin. Ada: Our concert is on the third Friday in June, at six. Can you join us? Tom: Yes. Who is singing? Ada: My friend Jo. She is nervous, so please sing with her. Tom: I like singing with friends. Is the concert free? Ada: Yes, and the music room is small. Tom: That sounds fun. I love small concerts.",
+      "questions": [
+        {
+          "prompt": "What are they arranging?",
+          "options": [
+            "A sports lesson.",
+            "A shopping trip.",
+            "A small concert."
+          ],
+          "answer": 2,
+          "why": "They talk about a concert, performers and instruments."
+        },
+        {
+          "prompt": "When does the concert start?",
+          "options": [
+            "At nine.",
+            "At six.",
+            "At three."
+          ],
+          "answer": 1,
+          "why": "Ada says the concert is at six."
+        },
+        {
+          "prompt": "Who needs someone to sing with her?",
+          "options": [
+            "Jo",
+            "Ada",
+            "Tom’s sister"
+          ],
+          "answer": 0,
+          "why": "Jo is nervous, so Ada asks Tom to sing with her."
+        }
+      ]
+    },
+    "speaking": {
+      "title": "Plan a small music event",
+      "task": "Invite a friend to a music event and agree on a role for each person.",
+      "steps": [
+        "Read your role card. Choose three useful phrases from Language focus.",
+        "Ask and answer. Give the information on your card; ask for the missing information.",
+        "Agree on the outcome. Give a reason for your choice and change one detail for a second conversation."
+      ],
+      "A": "Your concert is on the third Friday in June at six. Jo is nervous about singing. Invite your partner and ask what instrument they like playing.",
+      "B": "You play the piano and like the violin. You like singing with friends. Ask the date, time and price; offer to sing with Jo.",
+      "C": "If there are three of you, be the helper. Listen, ask one follow-up question, and check the agreed details. Then change roles.",
+      "outcome": "Agree on the date, time and two performers’ roles. Use an object pronoun and like + -ing.",
+      "solo": "Working alone? Record both sides of the conversation. Pause between roles. Use invented names and details.",
+      "checklist": [
+        "I complete the task and include the key information.",
+        "I ask a question and respond to an answer.",
+        "I link related ideas and give a reason."
+      ]
+    },
+    "writing": {
+      "title": "Plan a small music event",
+      "prompt": "Write an invitation to a small concert. Give a date and time, name an instrument, say what you like doing, and invite a friend to join you. Write 5–6 sentences and use at least four focus entries from the lesson word bank (the first eight items in Words you will use today). You may invent names and details. Link related ideas with and, but or because. Include a reason for your choice.",
+      "starter": "Do you like listening to …?",
+      "model": "Do you like listening to music? Our concert is on the third Friday in June at six, with piano and violin. I love singing with friends because it is fun. Please come and sing with us. The tickets are free.",
+      "checklist": [
+        "My writing answers each part of the task.",
+        "I use the target grammar and at least four focus word-bank entries.",
+        "I check word order, spelling, capitals and punctuation."
+      ],
+      "minimumSentences": 4,
+      "signals": [
+        {
+          "label": "Mention an instrument",
+          "pattern": "piano|violin|drums|guitar|dombra|ukulele"
+        },
+        {
+          "label": "Give a date or day",
+          "pattern": "Friday|Monday|Tuesday|Wednesday|Thursday|Saturday|Sunday|June|July|third|[0-9]"
+        },
+        {
+          "label": "Describe an activity you like",
+          "pattern": "like \\w+ing|love \\w+ing|enjoy \\w+ing"
+        },
+        {
+          "label": "Invite someone",
+          "pattern": "come|join|would you like|do you want"
+        }
+      ],
+      "target": {
+        "label": "Use like/love + -ing",
+        "pattern": "\\b(?:like|love|likes|loves) \\w+ing\\b"
+      }
+    },
+    "chunks": [
+      [
+        "Do you like playing the piano?",
+        "Ask about a musical interest."
+      ],
+      [
+        "The concert is on the third Friday in June.",
+        "Give an event date."
+      ],
+      [
+        "Please sing with her.",
+        "Use an object pronoun."
+      ],
+      [
+        "Come and join us at six.",
+        "Invite someone with a time."
+      ]
+    ]
+  },
+  {
+    "lessonId": "course-08",
+    "version": 1,
+    "unitCodes": [
+      "PE3",
+      "PE4"
+    ],
+    "title": "A jacket and the way to the museum",
+    "listening": {
+      "title": "A jacket and the way to the museum",
+      "before": "Look at the three topic labels above. Predict two words you may hear.",
+      "firstListen": "Listen once for the main situation. Answer the first question.",
+      "secondListen": "Listen again for the two details. You can pause or change the speed.",
+      "script": "Assistant: Can I help you? Ali: Do you have this jacket in medium? Assistant: Yes. The changing rooms are downstairs. Ali: Thank you. This medium jacket is right for me. How much is it? Assistant: Thirty pounds. Ali: Here you are. Where is the museum from here? Assistant: Go straight on, then turn left at the traffic lights. Cross the bridge. The museum is opposite the bank. Ali: Left at the lights, then over the bridge? Assistant: That is right.",
+      "questions": [
+        {
+          "prompt": "What does Ali do?",
+          "options": [
+            "Orders soup and tea.",
+            "Buys a jacket and asks the way.",
+            "Books an airport coach."
+          ],
+          "answer": 1,
+          "why": "He asks for a jacket, pays and asks directions."
+        },
+        {
+          "prompt": "Which size does Ali buy?",
+          "options": [
+            "Medium",
+            "Small",
+            "Large"
+          ],
+          "answer": 0,
+          "why": "Ali says the medium jacket is right for him."
+        },
+        {
+          "prompt": "Where is the museum?",
+          "options": [
+            "Inside the station.",
+            "Behind the changing rooms.",
+            "Opposite the bank."
+          ],
+          "answer": 2,
+          "why": "The assistant says the museum is opposite the bank."
+        }
+      ]
+    },
+    "speaking": {
+      "title": "A jacket and the way to the museum",
+      "task": "Buy clothes for an event, then ask how to reach the event venue.",
+      "steps": [
+        "Read your role card. Choose three useful phrases from Language focus.",
+        "Ask and answer. Give the information on your card; ask for the missing information.",
+        "Agree on the outcome. Give a reason for your choice and change one detail for a second conversation."
+      ],
+      "A": "You need a medium jacket. Ask the price and to try it on. After buying it, ask the way to the museum and repeat the directions to check them.",
+      "B": "You are the assistant. The medium jacket is £30; changing rooms are downstairs. For the museum: straight on, left at the traffic lights, across the bridge, opposite the bank.",
+      "C": "If there are three of you, be the helper. Listen, ask one follow-up question, and check the agreed details. Then change roles.",
+      "outcome": "Confirm the size and price, then explain the route using three instructions.",
+      "solo": "Working alone? Record both sides of the conversation. Pause between roles. Use invented names and details.",
+      "checklist": [
+        "I complete the task and include the key information.",
+        "I ask a question and respond to an answer.",
+        "I link related ideas and give a reason."
+      ]
+    },
+    "writing": {
+      "title": "A jacket and the way to the museum",
+      "prompt": "Write a message to a friend. Describe the jacket you need and its size. Give directions from the shop to the museum, including a turn and a landmark. Write 5–6 sentences and use at least four focus entries from the lesson word bank (the first eight items in Words you will use today). You may invent names and details. Link related ideas with and, but or because. Include a reason for your choice.",
+      "starter": "From the shop, go straight on …",
+      "model": "Please buy a medium jacket for our trip. The changing rooms in the shop are downstairs. From the shop, go straight on and turn left at the traffic lights. Cross the bridge; the museum is opposite the bank. Please ask the assistant if the size is right.",
+      "checklist": [
+        "My writing answers each part of the task.",
+        "I use the target grammar and at least four focus word-bank entries.",
+        "I check word order, spelling, capitals and punctuation."
+      ],
+      "minimumSentences": 4,
+      "signals": [
+        {
+          "label": "Name a clothing item or size",
+          "pattern": "jacket|shirt|coat|medium|small|large"
+        },
+        {
+          "label": "Give a turn",
+          "pattern": "turn left|turn right"
+        },
+        {
+          "label": "Give a landmark",
+          "pattern": "bridge|traffic lights|bank|station"
+        },
+        {
+          "label": "Describe the destination",
+          "pattern": "opposite|museum"
+        }
+      ],
+      "target": {
+        "label": "Use an instruction",
+        "pattern": "\\b(?:go straight on|turn left|turn right|cross|look)\\b"
+      }
+    },
+    "chunks": [
+      [
+        "Do you have this in medium?",
+        "Ask for a clothing size."
+      ],
+      [
+        "Can I try it on?",
+        "Ask to check the fit."
+      ],
+      [
+        "Turn left at the traffic lights.",
+        "Give a direction."
+      ],
+      [
+        "The museum is opposite the bank.",
+        "Locate a destination."
+      ]
+    ]
+  },
+  {
+    "lessonId": "course-09",
+    "version": 1,
+    "unitCodes": [
+      "7A",
+      "7B",
+      "7C"
+    ],
+    "title": "The selfie from the wrong hotel",
+    "listening": {
+      "title": "The selfie from the wrong hotel",
+      "before": "Look at the three topic labels above. Predict two words you may hear.",
+      "firstListen": "Listen once for the main situation. Answer the first question.",
+      "secondListen": "Listen again for the two details. You can pause or change the speed.",
+      "script": "Aida: Who was in your New Year selfie, Ben? Ben: My cousin and I. We were at a hotel near the river. Aida: Was it your hotel? Ben: Not at first. We arrived at the wrong place! Yesterday morning I checked the photo and remembered the bridge outside. Aida: What happened next? Ben: We walked across the bridge and found our hotel. My friend came to meet us there. Aida: Did you have a good evening? Ben: Yes. Last night was noisy, but fun.",
+      "questions": [
+        {
+          "prompt": "What does Ben describe?",
+          "options": [
+            "A past mix-up and a New Year photo.",
+            "His plans for next month.",
+            "His usual school day."
+          ],
+          "answer": 0,
+          "why": "Ben tells a finished story about a hotel mistake."
+        },
+        {
+          "prompt": "Where was the first hotel?",
+          "options": [
+            "At the airport.",
+            "Behind a school.",
+            "Near the river."
+          ],
+          "answer": 2,
+          "why": "Ben says they were at a hotel near the river."
+        },
+        {
+          "prompt": "How did they reach the correct hotel?",
+          "options": [
+            "They stayed at the wrong hotel.",
+            "They walked across the bridge.",
+            "They took a train."
+          ],
+          "answer": 1,
+          "why": "Ben says they walked across the bridge and found their hotel."
+        }
+      ]
+    },
+    "speaking": {
+      "title": "The selfie from the wrong hotel",
+      "task": "Tell the story behind an imaginary selfie, then ask your partner about theirs.",
+      "steps": [
+        "Read your role card. Choose three useful phrases from Language focus.",
+        "Ask and answer. Give the information on your card; ask for the missing information.",
+        "Agree on the outcome. Your partner changes one detail; explain how your answer or plan changes."
+      ],
+      "A": "Your selfie is from New Year. You arrived at the wrong hotel near a river. You walked over a bridge to the right hotel. Explain who was there and what happened.",
+      "B": "Your selfie is from a concert last week. You visited the wrong room, phoned a friend and found the concert. Ask when and where your partner’s photo was taken.",
+      "C": "If there are three of you, be the helper. Listen, ask one follow-up question, and check the agreed details. Then change roles.",
+      "outcome": "Tell a four-part story: when and where, who was there, the mistake, and how it ended. Ask one past-simple question.",
+      "solo": "Working alone? Record both sides of the conversation. Pause between roles. Use invented names and details.",
+      "checklist": [
+        "I complete the task and include the key information.",
+        "I ask a question and respond to an answer.",
+        "I explain a choice and respond to a changed detail."
+      ]
+    },
+    "writing": {
+      "title": "The selfie from the wrong hotel",
+      "prompt": "Write the story behind a selfie. Say who was there and where you were. Describe a small mistake and how you solved it, using regular and irregular past verbs and past-time expressions. Write 6–7 sentences and use at least four focus entries from the lesson word bank (the first eight items in Words you will use today). You may invent names and details. Use time words to connect events or compare information. Check that every detail supports your message.",
+      "starter": "Last week, I was …",
+      "model": "Yesterday morning I arrived at a hotel near a river. My cousin came with me, but we were at the wrong place. We walked over the bridge and found our hotel. Last night we had a good New Year evening. We took a selfie outside the hotel. I felt happy because we were together.",
+      "checklist": [
+        "My writing answers each part of the task.",
+        "I use the target grammar and at least four focus word-bank entries.",
+        "I check word order, spelling, capitals and punctuation."
+      ],
+      "minimumSentences": 4,
+      "signals": [
+        {
+          "label": "Give a finished past time",
+          "pattern": "yesterday|last night|last week|last year|ago"
+        },
+        {
+          "label": "Use was or were",
+          "pattern": "\\bwas\\b|\\bwere\\b"
+        },
+        {
+          "label": "Describe a regular past action",
+          "pattern": "arrived|walked|visited|phoned|checked|booked"
+        },
+        {
+          "label": "Describe an irregular past action",
+          "pattern": "came|went|found|had|got|took|saw"
+        }
+      ],
+      "target": {
+        "label": "Use past simple",
+        "pattern": "\\b(was|were|arrived|came|went|walked|found|had)\\b"
+      }
+    },
+    "chunks": [
+      [
+        "Who was in your photo?",
+        "Ask about a past photo."
+      ],
+      [
+        "We were at the wrong hotel.",
+        "Describe a past situation."
+      ],
+      [
+        "What happened next?",
+        "Ask for the next event."
+      ],
+      [
+        "We walked across the bridge and found it.",
+        "Use regular and irregular past verbs."
+      ]
+    ]
+  },
+  {
+    "lessonId": "course-10",
+    "version": 1,
+    "unitCodes": [
+      "8A",
+      "8B",
+      "8C"
+    ],
+    "title": "Room 333 has changed",
+    "listening": {
+      "title": "Room 333 has changed",
+      "before": "Look at the three topic labels above. Predict two words you may hear.",
+      "firstListen": "Listen once for the main situation. Answer the first question.",
+      "secondListen": "Listen again for the two details. You can pause or change the speed.",
+      "script": "Guest: Is this room three three three? Receptionist: Yes. Is something wrong? Guest: Yesterday there were two armchairs and a carpet by the bed. Now there is one armchair, and the carpet is in the cupboard. Receptionist: Did someone move the furniture? Guest: I do not know. The ceiling is fine, and the fridge is still between the door and the shelf. Receptionist: Ah, our cleaner moved the carpet. The second armchair is behind the desk. Guest: Mystery solved. Thank you.",
+      "questions": [
+        {
+          "prompt": "What is the problem?",
+          "options": [
+            "A guest missed a train.",
+            "There is no hotel booking.",
+            "Furniture in a room seems different."
+          ],
+          "answer": 2,
+          "why": "The guest compares the room yesterday and now."
+        },
+        {
+          "prompt": "Where is the carpet now?",
+          "options": [
+            "On the ceiling.",
+            "In the cupboard.",
+            "Under the fridge."
+          ],
+          "answer": 1,
+          "why": "The guest says the carpet is in the cupboard."
+        },
+        {
+          "prompt": "Who moved the carpet?",
+          "options": [
+            "The cleaner.",
+            "Another guest.",
+            "The chef."
+          ],
+          "answer": 0,
+          "why": "The receptionist explains that the cleaner moved it."
+        }
+      ]
+    },
+    "speaking": {
+      "title": "Room 333 has changed",
+      "task": "Solve a small room mystery by comparing a picture of yesterday with a picture of today.",
+      "steps": [
+        "Read your role card. Choose three useful phrases from Language focus.",
+        "Ask and answer. Give the information on your card; ask for the missing information.",
+        "Agree on the outcome. Your partner changes one detail; explain how your answer or plan changes."
+      ],
+      "A": "Yesterday: two armchairs by the window, a carpet by the bed, a bag under the desk. Describe the room and ask what changed. Do not show your card.",
+      "B": "Today: one armchair is behind the desk, one is by the window; the carpet is in the cupboard and the bag is under the bed. Ask where things were yesterday and explain their positions now.",
+      "C": "If there are three of you, be the helper. Listen, ask one follow-up question, and check the agreed details. Then change roles.",
+      "outcome": "Find three changes. Use there was/were for yesterday, there is/are for now, and one did question.",
+      "solo": "Working alone? Record both sides of the conversation. Pause between roles. Use invented names and details.",
+      "checklist": [
+        "I complete the task and include the key information.",
+        "I ask a question and respond to an answer.",
+        "I explain a choice and respond to a changed detail."
+      ]
+    },
+    "writing": {
+      "title": "Room 333 has changed",
+      "prompt": "Write a room report. Describe two objects and where they were yesterday. Say where they are now and add a question about who moved one object. Write 6–7 sentences and use at least four focus entries from the lesson word bank (the first eight items in Words you will use today). You may invent names and details. Use time words to connect events or compare information. Check that every detail supports your message.",
+      "starter": "Yesterday there was …",
+      "model": "Yesterday there were two armchairs on the carpet. There was a bag between the cupboard and the bed. Now one armchair is behind the desk, and the bag is by the fridge. Who moved the carpet? The cupboard is still beside the door. Did anyone see the room yesterday?",
+      "checklist": [
+        "My writing answers each part of the task.",
+        "I use the target grammar and at least four focus word-bank entries.",
+        "I check word order, spelling, capitals and punctuation."
+      ],
+      "minimumSentences": 4,
+      "signals": [
+        {
+          "label": "Describe yesterday",
+          "pattern": "yesterday|before|last night"
+        },
+        {
+          "label": "Use there was or were",
+          "pattern": "there was|there were"
+        },
+        {
+          "label": "Name room objects",
+          "pattern": "armchair|carpet|cupboard|fridge|shelf|ceiling|bed|desk"
+        },
+        {
+          "label": "Give positions",
+          "pattern": "behind|between|under|next to|by|in the|on the"
+        }
+      ],
+      "target": {
+        "label": "Contrast a past and present room",
+        "pattern": "there was|there were|\\bnow\\b"
+      }
+    },
+    "chunks": [
+      [
+        "What was in the room yesterday?",
+        "Ask about a past room."
+      ],
+      [
+        "There were two armchairs by the window.",
+        "Describe past furniture."
+      ],
+      [
+        "Where is the carpet now?",
+        "Ask about a present position."
+      ],
+      [
+        "Did someone move the furniture?",
+        "Ask about a completed action."
+      ]
+    ]
+  },
+  {
+    "lessonId": "course-11",
+    "version": 1,
+    "unitCodes": [
+      "9A",
+      "9B",
+      "9C"
+    ],
+    "title": "Dinner on a small budget",
+    "listening": {
+      "title": "Dinner on a small budget",
+      "before": "Look at the three topic labels above. Predict two words you may hear.",
+      "firstListen": "Listen once for the main situation. Answer the first question.",
+      "secondListen": "Listen again for the two details. You can pause or change the speed.",
+      "script": "Jo: We need dinner for four. How many apples do we have? Sam: Six. We also have rice and carrots, but no milk. Jo: Let us buy a bottle of milk and a loaf of bread. Sam: This small bottle is one pound. The large bottle is one pound fifty. Jo: The large one is better value, but we only need a little milk. Sam: Good point. Let us take the small bottle. Bananas are cheaper than apples today. Jo: Then let us buy bananas and keep our apples for tomorrow.",
+      "questions": [
+        {
+          "prompt": "What are they doing?",
+          "options": [
+            "Discussing yesterday’s hotel.",
+            "Planning food shopping within a budget.",
+            "Booking a restaurant for fifty people."
+          ],
+          "answer": 1,
+          "why": "They check food, quantities and prices."
+        },
+        {
+          "prompt": "What do they NOT have at home?",
+          "options": [
+            "Milk",
+            "Rice",
+            "Carrots"
+          ],
+          "answer": 0,
+          "why": "Sam says they have rice and carrots, but no milk."
+        },
+        {
+          "prompt": "Why do they choose the small bottle?",
+          "options": [
+            "The large bottle is empty.",
+            "There are no large bottles.",
+            "They only need a little milk."
+          ],
+          "answer": 2,
+          "why": "Jo says they only need a little milk."
+        }
+      ]
+    },
+    "speaking": {
+      "title": "Dinner on a small budget",
+      "task": "Agree on a shopping list for a shared dinner and compare two prices.",
+      "steps": [
+        "Read your role card. Choose three useful phrases from Language focus.",
+        "Ask and answer. Give the information on your card; ask for the missing information.",
+        "Agree on the outcome. Your partner changes one detail; explain how your answer or plan changes."
+      ],
+      "A": "At home you have six apples, rice and carrots. You need milk and bread. You only need a little milk. Ask about containers and prices.",
+      "B": "Shop prices: small milk £1, large milk £1.50, bread £1.20, bananas £1.40, apples £2. Explain prices, ask how much or how many, and help choose a list.",
+      "C": "If there are three of you, be the helper. Listen, ask one follow-up question, and check the agreed details. Then change roles.",
+      "outcome": "Agree on three items, quantities and containers. Make one comparison with cheaper or better.",
+      "solo": "Working alone? Record both sides of the conversation. Pause between roles. Use invented names and details.",
+      "checklist": [
+        "I complete the task and include the key information.",
+        "I ask a question and respond to an answer.",
+        "I explain a choice and respond to a changed detail."
+      ]
+    },
+    "writing": {
+      "title": "Dinner on a small budget",
+      "prompt": "Write a dinner shopping message. Say what you have, list three things to buy with an amount or container, and compare the prices of two items. Write 6–7 sentences and use at least four focus entries from the lesson word bank (the first eight items in Words you will use today). You may invent names and details. Use time words to connect events or compare information. Check that every detail supports your message.",
+      "starter": "We have …, but we need …",
+      "model": "We have apples and rice for dinner. Please buy bananas, carrots and a bottle of milk. We also need a loaf of bread for tomorrow. Bananas are cheaper than apples, so buy a few bananas. Buy two cartons of milk. We do not need any more rice.",
+      "checklist": [
+        "My writing answers each part of the task.",
+        "I use the target grammar and at least four focus word-bank entries.",
+        "I check word order, spelling, capitals and punctuation."
+      ],
+      "minimumSentences": 4,
+      "signals": [
+        {
+          "label": "Say what you have",
+          "pattern": "\\bhave\\b"
+        },
+        {
+          "label": "Say what to buy",
+          "pattern": "buy|need"
+        },
+        {
+          "label": "Give an amount or container",
+          "pattern": "some|few|little|bottle|packet|bag|carton|[0-9]"
+        },
+        {
+          "label": "Compare two choices",
+          "pattern": "cheaper than|better than|more.*than|less.*than"
+        }
+      ],
+      "target": {
+        "label": "Use a quantity or comparison",
+        "pattern": "\\b(some|any|few|little|many|much)\\b|than"
+      }
+    },
+    "chunks": [
+      [
+        "How much milk do we need?",
+        "Ask about an uncountable quantity."
+      ],
+      [
+        "How many apples do we have?",
+        "Ask about a countable quantity."
+      ],
+      [
+        "A bottle of milk and a packet of rice.",
+        "Name food containers."
+      ],
+      [
+        "Bananas are cheaper than apples.",
+        "Compare two prices."
+      ]
+    ]
+  },
+  {
+    "lessonId": "course-12",
+    "version": 1,
+    "unitCodes": [
+      "10A",
+      "10B",
+      "10C"
+    ],
+    "title": "Plan a city day and predict a problem",
+    "listening": {
+      "title": "Plan a city day and predict a problem",
+      "before": "Look at the three topic labels above. Predict two words you may hear.",
+      "firstListen": "Listen once for the main situation. Answer the first question.",
+      "secondListen": "Listen again for the two details. You can pause or change the speed.",
+      "script": "Lily: Where are we going to meet tomorrow? Max: At the railway station at nine. We are going to visit the castle first. Lily: Is it the oldest building in the city? Max: Yes. After lunch we can visit the art gallery or the market. Lily: Let us book the gallery. Look at those dark clouds. It is going to rain. Max: Good idea. We can rent bikes another day. Lily: The museum is the cheapest indoor option, but I want to see the paintings.",
+      "questions": [
+        {
+          "prompt": "What are they discussing?",
+          "options": [
+            "Tomorrow’s city visit and the weather.",
+            "A film they have seen.",
+            "A lost bag."
+          ],
+          "answer": 0,
+          "why": "They plan where to go tomorrow and predict rain."
+        },
+        {
+          "prompt": "Where will they meet?",
+          "options": [
+            "At the art gallery.",
+            "Inside the castle.",
+            "At the railway station."
+          ],
+          "answer": 2,
+          "why": "Max says they will meet at the railway station at nine."
+        },
+        {
+          "prompt": "Why do they prefer an indoor visit?",
+          "options": [
+            "There are no bikes in the city.",
+            "They predict rain from dark clouds.",
+            "The castle is closed."
+          ],
+          "answer": 1,
+          "why": "Lily sees dark clouds and says it is going to rain."
+        }
+      ]
+    },
+    "speaking": {
+      "title": "Plan a city day and predict a problem",
+      "task": "Plan a day in a city with a partner. Choose a meeting point, two places and a plan for bad weather.",
+      "steps": [
+        "Read your role card. Choose three useful phrases from Language focus.",
+        "Ask and answer. Give the information on your card; ask for the missing information.",
+        "Agree on the outcome. Your partner changes one detail; explain how your answer or plan changes."
+      ],
+      "A": "You want to visit the castle and art gallery. Meet at the railway station at nine. You do not want to get wet. Ask your partner about prices and their preferences.",
+      "B": "The castle is the oldest building. The museum is the cheapest indoor place; the gallery has paintings. Dark clouds suggest rain. You want to rent bikes, but can change that plan.",
+      "C": "If there are three of you, be the helper. Listen, ask one follow-up question, and check the agreed details. Then change roles.",
+      "outcome": "Agree on two places, one thing to book or rent and a weather backup. Use a superlative, going to for a plan and going to for a prediction.",
+      "solo": "Working alone? Record both sides of the conversation. Pause between roles. Use invented names and details.",
+      "checklist": [
+        "I complete the task and include the key information.",
+        "I ask a question and respond to an answer.",
+        "I explain a choice and respond to a changed detail."
+      ]
+    },
+    "writing": {
+      "title": "Plan a city day and predict a problem",
+      "prompt": "Write a day-out plan. Give a meeting place and two places you are going to visit. Use a superlative to describe a place, name something to book or rent, and make a weather prediction from evidence. Write 6–7 sentences and use at least four focus entries from the lesson word bank (the first eight items in Words you will use today). You may invent names and details. Use time words to connect events or compare information. Check that every detail supports your message.",
+      "starter": "We are going to meet at …",
+      "model": "We are going to meet at the railway station. We are going to visit the oldest castle and the art gallery. Please book our tickets before we go, and we can rent bikes another day. There are dark clouds, so it is going to rain. We need raincoats because the visit is outdoors. Are you going to come with us?",
+      "checklist": [
+        "My writing answers each part of the task.",
+        "I use the target grammar and at least four focus word-bank entries.",
+        "I check word order, spelling, capitals and punctuation."
+      ],
+      "minimumSentences": 4,
+      "signals": [
+        {
+          "label": "Give a meeting place",
+          "pattern": "meet.*(?:at|in|outside|near)"
+        },
+        {
+          "label": "Name a place to visit",
+          "pattern": "castle|museum|art gallery|market|park"
+        },
+        {
+          "label": "Use a superlative",
+          "pattern": "oldest|cheapest|biggest|best|most \\w+"
+        },
+        {
+          "label": "Mention a booking or rental",
+          "pattern": "book|rent"
+        }
+      ],
+      "target": {
+        "label": "Use going to for a plan or prediction",
+        "pattern": "going to \\w+"
+      }
+    },
+    "chunks": [
+      [
+        "Where are we going to meet?",
+        "Plan a meeting place."
+      ],
+      [
+        "The castle is the oldest building.",
+        "Describe a place with a superlative."
+      ],
+      [
+        "We are going to book the gallery.",
+        "State a plan."
+      ],
+      [
+        "Look at the clouds. It is going to rain.",
+        "Make a prediction from evidence."
+      ]
+    ]
+  },
+  {
+    "lessonId": "course-13",
+    "version": 1,
+    "unitCodes": [
+      "11A",
+      "11B",
+      "11C"
+    ],
+    "title": "Use a phone politely to learn",
+    "listening": {
+      "title": "Use a phone politely to learn",
+      "before": "Look at the three topic labels above. Predict two words you may hear.",
+      "firstListen": "Listen once for the main situation. Answer the first question.",
+      "secondListen": "Listen again for the two details. You can pause or change the speed.",
+      "script": "Visitor: Excuse me. I want to learn a few local phrases. Can you help me? Aida: Of course. You can download an app, but use it quietly here. Visitor: Thank you for speaking slowly. I need to practise politely before I ask people questions. Aida: Try to remember three phrases, then put your phone away. Visitor: Can I use the internet at the museum? Aida: Yes. But you can also write words in a notebook and practise with a friend. Visitor: Good. I want to speak well, not only look at a screen.",
+      "questions": [
+        {
+          "prompt": "What does the visitor want?",
+          "options": [
+            "To buy a new phone.",
+            "To book a train online.",
+            "To learn useful language respectfully."
+          ],
+          "answer": 2,
+          "why": "The visitor wants phrases and advice for practising politely."
+        },
+        {
+          "prompt": "How should the visitor use the app here?",
+          "options": [
+            "Without listening",
+            "Quietly",
+            "Very loudly"
+          ],
+          "answer": 1,
+          "why": "Aida says to use the app quietly."
+        },
+        {
+          "prompt": "What is an option without a phone?",
+          "options": [
+            "A notebook and a friend.",
+            "A hotel reservation.",
+            "An expensive new screen."
+          ],
+          "answer": 0,
+          "why": "Aida suggests writing words in a notebook and practising with a friend."
+        }
+      ]
+    },
+    "speaking": {
+      "title": "Use a phone politely to learn",
+      "task": "Help a visitor make a polite, practical language-learning plan with and without a phone.",
+      "steps": [
+        "Read your role card. Choose three useful phrases from Language focus.",
+        "Ask and answer. Give the information on your card; ask for the missing information.",
+        "Complete the task with the role cards hidden after preparation. Ask a follow-up question and resolve one changed detail."
+      ],
+      "A": "You are a visitor. You want to learn three phrases and speak fluently. Ask how to use an app and the internet politely in a quiet museum.",
+      "B": "You are a local student. Suggest practising quietly, using the internet for words and then putting the phone away. Offer a notebook-and-friend option. Ask what the visitor needs to practise.",
+      "C": "If there are three of you, be the helper. Listen, ask one follow-up question, and check the agreed details. Then change roles.",
+      "outcome": "Agree on a three-step plan. Use want/need/try + to, an adverb such as politely, and the internet.",
+      "solo": "Working alone? Record both sides of the conversation. Pause between roles. Use invented names and details.",
+      "checklist": [
+        "I complete the task and include the key information.",
+        "I ask a question and respond to an answer.",
+        "I add a follow-up question and handle a problem with less support."
+      ]
+    },
+    "writing": {
+      "title": "Use a phone politely to learn",
+      "prompt": "Write advice for a visitor learning English. Say what they want to learn and need to practise, explain how to use the phone politely, and include an option without a phone. Write 7–8 sentences and use at least four focus entries from the lesson word bank (the first eight items in Words you will use today). You may invent names and details. Organise your message clearly. Give a reason, address a problem or alternative, and finish with a useful question or request.",
+      "starter": "You want to learn to …",
+      "model": "You want to learn to speak fluently and politely. You need to practise well before you ask people questions. Try to remember three phrases from the internet or download an app and use it quietly. Without a phone, write notes and practise with a friend. Set aside ten minutes every day. You can ask your friend for feedback. Which activity helps you most?",
+      "checklist": [
+        "My writing answers each part of the task.",
+        "I use the target grammar and at least four focus word-bank entries.",
+        "I check word order, spelling, capitals and punctuation."
+      ],
+      "minimumSentences": 4,
+      "signals": [
+        {
+          "label": "Say what to learn",
+          "pattern": "want to learn|want to speak|want to improve"
+        },
+        {
+          "label": "Say what to practise",
+          "pattern": "need to practi[cs]e|need to speak|need to learn"
+        },
+        {
+          "label": "Use an adverb",
+          "pattern": "politely|quietly|fluently|slowly|carefully|\\bwell\\b"
+        },
+        {
+          "label": "Give an offline option",
+          "pattern": "without.*phone|notebook|friend|paper|notes"
+        }
+      ],
+      "target": {
+        "label": "Use an infinitive",
+        "pattern": "\\b(?:want|need|try) to \\w+"
+      }
+    },
+    "chunks": [
+      [
+        "I want to learn useful phrases.",
+        "Say your learning goal."
+      ],
+      [
+        "Please speak slowly and politely.",
+        "Describe how to communicate."
+      ],
+      [
+        "Try to remember three phrases.",
+        "Suggest a learning step."
+      ],
+      [
+        "You can use the internet, or practise with a friend.",
+        "Offer online and offline choices."
+      ]
+    ]
+  },
+  {
+    "lessonId": "course-14",
+    "version": 1,
+    "unitCodes": [
+      "12A",
+      "12B",
+      "12C"
+    ],
+    "title": "Interview a film-club member",
+    "listening": {
+      "title": "Interview a film-club member",
+      "before": "Look at the three topic labels above. Predict two words you may hear.",
+      "firstListen": "Listen once for the main situation. Answer the first question.",
+      "secondListen": "Listen again for the two details. You can pause or change the speed.",
+      "script": "Dan: Have you seen this film before, Tara? Tara: Yes, I have seen it three times. I first watched it last summer. Dan: Have you ever spoken to an actor? Tara: No, I have not, but I have heard a director speak at a festival. Dan: Where was the festival? Tara: In Almaty. I went there in June and bought a poster. Dan: Have you eaten at the cafe beside the cinema? Tara: Yes. The soup is great. Shall we go after the film?",
+      "questions": [
+        {
+          "prompt": "What are they doing?",
+          "options": [
+            "Comparing shopping prices.",
+            "Sharing experiences at a film club.",
+            "Checking a hotel room."
+          ],
+          "answer": 1,
+          "why": "Dan interviews Tara about films and related experiences."
+        },
+        {
+          "prompt": "How many times has Tara seen the film?",
+          "options": [
+            "Three",
+            "Two",
+            "Ten"
+          ],
+          "answer": 0,
+          "why": "Tara says she has seen the film three times."
+        },
+        {
+          "prompt": "When did Tara go to the festival?",
+          "options": [
+            "Last night.",
+            "In January.",
+            "In June."
+          ],
+          "answer": 2,
+          "why": "Tara says she went there in June."
+        }
+      ]
+    },
+    "speaking": {
+      "title": "Interview a film-club member",
+      "task": "Interview a partner about films and other experiences, then ask for one finished past detail.",
+      "steps": [
+        "Read your role card. Choose three useful phrases from Language focus.",
+        "Ask and answer. Give the information on your card; ask for the missing information.",
+        "Complete the task with the role cards hidden after preparation. Ask a follow-up question and resolve one changed detail."
+      ],
+      "A": "You have seen a favourite film three times. You heard a director at an Almaty festival in June and bought a poster. You have not spoken to an actor. Answer, then interview your partner.",
+      "B": "You have seen a favourite film twice. You have sung in a school concert and eaten at a new cafe. The concert was last month. Ask your partner Have you ever…? and then a When/Where past question.",
+      "C": "If there are three of you, be the helper. Listen, ask one follow-up question, and check the agreed details. Then change roles.",
+      "outcome": "Report two experiences and one finished past detail about your partner. Use have/has + participle and a past-simple question.",
+      "solo": "Working alone? Record both sides of the conversation. Pause between roles. Use invented names and details.",
+      "checklist": [
+        "I complete the task and include the key information.",
+        "I ask a question and respond to an answer.",
+        "I add a follow-up question and handle a problem with less support."
+      ]
+    },
+    "writing": {
+      "title": "Interview a film-club member",
+      "prompt": "Write a short film-club profile about yourself or a partner. Describe two experiences with have/has + past participle. Add a finished past-time detail and one interview question. Write 7–8 sentences and use at least four focus entries from the lesson word bank (the first eight items in Words you will use today). You may invent names and details. Organise your message clearly. Give a reason, address a problem or alternative, and finish with a useful question or request.",
+      "starter": "I have seen …",
+      "model": "I have seen my favourite film three times. I have heard a director and spoken to a musician. Last June I went to a festival and bought a poster and ate lunch. Have you ever been to a film festival? The film was funny, so I recommended it to my sister. She has not seen it yet. What did you enjoy at the festival?",
+      "checklist": [
+        "My writing answers each part of the task.",
+        "I use the target grammar and at least four focus word-bank entries.",
+        "I check word order, spelling, capitals and punctuation."
+      ],
+      "minimumSentences": 4,
+      "signals": [
+        {
+          "label": "Describe an experience",
+          "pattern": "have (?:seen|heard|been|eaten|spoken|done|sung)|has (?:seen|heard|been|eaten|spoken|done|sung)"
+        },
+        {
+          "label": "Give a finished past detail",
+          "pattern": "last|yesterday|in June|in July|in 20[0-9]{2}|ago"
+        },
+        {
+          "label": "Use a past verb",
+          "pattern": "went|bought|visited|heard|saw|met"
+        },
+        {
+          "label": "Ask an interview question",
+          "pattern": "have you|has (?:he|she)|when did|where did|what did"
+        }
+      ],
+      "target": {
+        "label": "Use present perfect",
+        "pattern": "\\b(?:have|has) (?:never |ever )?(?:seen|heard|been|eaten|spoken|done|sung)\\b"
+      }
+    },
+    "chunks": [
+      [
+        "Have you seen this film before?",
+        "Ask about an experience."
+      ],
+      [
+        "I have seen it three times.",
+        "Say how often an experience has happened."
+      ],
+      [
+        "When did you go to the festival?",
+        "Ask about a finished past event."
+      ],
+      [
+        "I went in June and bought a poster.",
+        "Give a past-time detail."
+      ]
+    ]
+  },
+  {
+    "lessonId": "course-15",
+    "version": 1,
+    "unitCodes": [
+      "PE5",
+      "PE6"
+    ],
+    "title": "Lunch before the airport coach",
+    "listening": {
+      "title": "Lunch before the airport coach",
+      "before": "Look at the three topic labels above. Predict two words you may hear.",
+      "firstListen": "Listen once for the main situation. Answer the first question.",
+      "secondListen": "Listen again for the two details. You can pause or change the speed.",
+      "script": "Waiter: Are you ready to order? Jo: Could I have soup and a sandwich, please? Waiter: Certainly. Still or sparkling water? Jo: Still, please. Sam: We need the bill soon. Our airport coach leaves at half past two. Waiter: It is only one forty now. Jo: Can I pay by credit card? Waiter: Yes, of course. Sam: Which stop do we need? Jo: Stop four. The city bus leaves from stop two, but it does not go to the airport. Sam: Good. Let us check the coach ticket before we leave.",
+      "questions": [
+        {
+          "prompt": "What are Jo and Sam doing?",
+          "options": [
+            "Having lunch before an airport journey.",
+            "Checking into a hotel.",
+            "Looking for a jacket."
+          ],
+          "answer": 0,
+          "why": "They order food and check their airport coach details."
+        },
+        {
+          "prompt": "How does Jo want to pay?",
+          "options": [
+            "With a bus ticket.",
+            "With cash only.",
+            "By credit card."
+          ],
+          "answer": 2,
+          "why": "Jo asks whether she can pay by credit card."
+        },
+        {
+          "prompt": "Which stop is for the airport coach?",
+          "options": [
+            "Stop one.",
+            "Stop four.",
+            "Stop two."
+          ],
+          "answer": 1,
+          "why": "Jo says the airport coach is at stop four."
+        }
+      ]
+    },
+    "speaking": {
+      "title": "Lunch before the airport coach",
+      "task": "Order lunch and organise an airport journey without missing the correct service.",
+      "steps": [
+        "Read your role card. Choose three useful phrases from Language focus.",
+        "Ask and answer. Give the information on your card; ask for the missing information.",
+        "Complete the task with the role cards hidden after preparation. Ask a follow-up question and resolve one changed detail."
+      ],
+      "A": "You want soup, a sandwich and still water. Your airport coach is at 2:30 from stop 4. Ask for the bill, ask to pay by credit card, and check the transport details.",
+      "B": "You are the waiter, then a travel helper. Lunch is ready; cards are accepted. It is 1:40. The city bus is at stop 2 but does not go to the airport. Check your partner’s destination and ticket.",
+      "C": "If there are three of you, be the helper. Listen, ask one follow-up question, and check the agreed details. Then change roles.",
+      "outcome": "Confirm the order, payment method, departure time and correct stop. Repeat any important number.",
+      "solo": "Working alone? Record both sides of the conversation. Pause between roles. Use invented names and details.",
+      "checklist": [
+        "I complete the task and include the key information.",
+        "I ask a question and respond to an answer.",
+        "I add a follow-up question and handle a problem with less support."
+      ]
+    },
+    "writing": {
+      "title": "Lunch before the airport coach",
+      "prompt": "Write a travel message to a friend. Give your cafe order and how you want to pay. Say which service goes to the airport, its departure time and its stop. Add a polite request. Write 7–8 sentences and use at least four focus entries from the lesson word bank (the first eight items in Words you will use today). You may invent names and details. Organise your message clearly. Give a reason, address a problem or alternative, and finish with a useful question or request.",
+      "starter": "Our airport coach leaves at …",
+      "model": "Could I have soup and a sandwich, please? Can I pay by credit card? Our airport coach leaves at two thirty from stop four. We need the coach, because the city bus does not go to the airport. Please check the departure time before we leave. We should be at the stop ten minutes early. Could you help me with my bag, please?",
+      "checklist": [
+        "My writing answers each part of the task.",
+        "I use the target grammar and at least four focus word-bank entries.",
+        "I check word order, spelling, capitals and punctuation."
+      ],
+      "minimumSentences": 4,
+      "signals": [
+        {
+          "label": "Give a food or drink order",
+          "pattern": "soup|sandwich|water|tea|coffee"
+        },
+        {
+          "label": "Give a payment method",
+          "pattern": "card|cash|contactless"
+        },
+        {
+          "label": "Name a service",
+          "pattern": "coach|bus|train"
+        },
+        {
+          "label": "Give a departure time or stop",
+          "pattern": "leaves|departure|stop (?:four|[0-9])|two thirty|[0-9]:[0-9]"
+        }
+      ],
+      "target": {
+        "label": "Use a polite request",
+        "pattern": "could I|can I|please|I would like|I.d like"
+      }
+    },
+    "chunks": [
+      [
+        "Could I have soup and a sandwich, please?",
+        "Order a meal politely."
+      ],
+      [
+        "Can I pay by credit card?",
+        "Ask about payment."
+      ],
+      [
+        "What time does the airport coach leave?",
+        "Check a departure time."
+      ],
+      [
+        "It leaves at half past two from stop four.",
+        "Confirm the time and place."
+      ]
+    ]
+  }
+]

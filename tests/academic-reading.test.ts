@@ -1,0 +1,10 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import readings from '../lib/academic-readings-v1.json' with {type:'json'};
+import previous from '../lib/online-readings-v1.json' with {type:'json'};
+import {grammarTopics} from '../lib/grammar-public.ts';
+import {course,publicCourseLesson} from '../lib/course.ts';
+import {assessChallenge} from '../lib/challenges.ts';
+import {taskStage} from '../lib/progress-summary.ts';
+test('archived academic texts retain their original 36 grammar examples after course realignment',()=>{assert.equal(readings.length,15);assert.equal(readings.flatMap(a=>a.grammarFocus).length,36);assert.deepEqual(new Set(readings.flatMap(a=>a.grammarFocus.map(f=>f.topicId))),new Set(grammarTopics.map(g=>g.id)));for(const a of readings){const plain=a.paragraphs.map(p=>p.text.replaceAll('**','')).join(' ');assert.ok(plain.split(/\s+/).length>=90);assert.ok(a.genre);assert.ok(a.note.includes('fictional'));assert.ok(a.note.includes('not an extract'));assert.ok(a.url.startsWith('https://'));for(const g of a.grammarFocus){assert.ok(grammarTopics.some(t=>t.id===g.topicId));assert.ok(plain.includes(g.example),g.topicId);assert.ok(a.paragraphs.some(p=>p.text.includes('**'+g.example+'**')),g.topicId);}}});
+test('new academic tasks grade their own keys and retain the archived source tasks under distinct IDs',()=>{for(const a of readings){const l=course.find(l=>l.id===a.lessonId)!;for(const id of [...a.taskIds,...previous.find(p=>p.lessonId===a.lessonId)!.taskIds]){const c=l.challenges.find(c=>c.id===id)!;assert.ok(c);assert.equal(taskStage(l,id),1);assert.equal(assessChallenge(c,c.prompts.map(p=>p.accepted[0]),'','model').score,c.prompts.length);const projection=publicCourseLesson(l).challenges.find(c=>c.id===id)!;assert.ok(projection.prompts.every(p=>!('accepted' in p)&&!('reason' in p)));}}});

@@ -1,0 +1,10 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import readings from '../lib/online-readings-v1.json' with {type:'json'};
+import {course,publicCourseLesson} from '../lib/course.ts';
+import {assessChallenge} from '../lib/challenges.ts';
+import {freshLesson} from '../lib/learning.ts';
+import {taskStage,mistakesForLesson,lessonSummary} from '../lib/progress-summary.ts';
+test('15 sourced readings link one distinct article to each lesson with adaptation and author credits',()=>{assert.equal(readings.length,15);assert.equal(new Set(readings.map(a=>a.url)).size,15);for(const a of readings){assert.ok(a.url.startsWith('https://en.wikipedia.org/wiki/'));assert.ok(a.authorsUrl.includes('action=history'));assert.equal(a.license,'CC BY-SA 4.0');assert.ok(a.note.includes('adaptation'));assert.equal(a.paragraphs.length,3);assert.equal(a.words.length,3);assert.ok(a.paragraphs.map(p=>p.text).join(' ').split(/\s+/).length>=80);const l=course.find(l=>l.id===a.lessonId)!;assert.equal(a.taskIds.length,3);for(const id of a.taskIds){const c=l.challenges.find(c=>c.id===id)!;assert.equal(c.prompts.length,3);assert.equal(taskStage(l,id),1);assert.equal(assessChallenge(c,c.prompts.map(p=>p.accepted[0]),'',crypto.randomUUID()).score,3);const pub=publicCourseLesson(l).challenges.find(c=>c.id===id)!;assert.ok(pub.prompts.every(p=>!('accepted' in p)&&!('reason' in p)));}}});
+test('new reading attempts have their own IDs and useful mistake links without changing old evidence',()=>{const l=course[2],p=freshLesson(),id=readings[2].taskIds[1],c=l.challenges.find(c=>c.id===id)!;p.challengeAttempts=[assessChallenge(c,['wrong','wrong','wrong'],'','first')];assert.equal(mistakesForLesson(l,p).filter(m=>m.taskKey===id).length,3);assert.equal(lessonSummary(l,p).checked,1);p.challengeAttempts.push(assessChallenge(c,c.prompts.map(p=>p.accepted[0]),'','second'));assert.equal(mistakesForLesson(l,p).length,0);assert.equal(p.challengeAttempts.length,2);assert.equal(lessonSummary(l,p).corrected,3);});

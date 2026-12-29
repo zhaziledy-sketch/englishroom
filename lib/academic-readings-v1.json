@@ -1,0 +1,953 @@
+[
+  {
+    "lessonId": "course-01",
+    "title": "A first-year research group",
+    "genre": "Project profile",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "University projects often involve group work. Members bring different experiences and may work at different speeds. The following profile introduces a fictional student group before its first research meeting."
+      },
+      {
+        "label": "B",
+        "text": "**I am Dana**, a first-year education student. Our project is about study spaces. Omar is our group coordinator, and Aida is our note-taker. We are classmates, but **we are not teachers**. Their subject is education too."
+      },
+      {
+        "label": "C",
+        "text": "Are you the coordinator? Omar answers, \"Yes, I am.\" Is Aida the coordinator? No, she is not. **Her role** is to keep a record of our ideas. A clear profile helps the group understand who is responsible for each task."
+      }
+    ],
+    "words": [
+      {
+        "term": "coordinator",
+        "meaning": "a person who organises a group"
+      },
+      {
+        "term": "profile",
+        "meaning": "a short description of a person or project"
+      },
+      {
+        "term": "role",
+        "meaning": "a person’s responsibility in a group"
+      }
+    ],
+    "sourceTitle": "Starting your group project",
+    "url": "https://library.leeds.ac.uk/info/1401/academic-skills/110/group-work",
+    "authorsUrl": "https://library.leeds.ac.uk/info/1401/academic-skills/110/group-work",
+    "publisher": "University of Leeds Library",
+    "accessed": "2026-12-22",
+    "license": "",
+    "licenseUrl": "",
+    "note": "Background source for the academic context. The case, wording and activities are original English Room teaching materials, not an extract from a research paper. People, timings and sample data are fictional unless the text identifies a historical event.",
+    "taskIds": [
+      "academic-reading-01-v1-headings",
+      "academic-reading-01-v1-facts",
+      "academic-reading-01-v1-grammar"
+    ],
+    "grammarFocus": [
+      {
+        "topicId": "grammar-1a-v1",
+        "code": "1A",
+        "title": "Be: positive forms and subject pronouns",
+        "example": "I am Dana"
+      },
+      {
+        "topicId": "grammar-1b-v1",
+        "code": "1B",
+        "title": "Be: negatives and questions",
+        "example": "we are not teachers"
+      },
+      {
+        "topicId": "grammar-1c-v1",
+        "code": "1C",
+        "title": "Possessive adjectives",
+        "example": "Her role"
+      }
+    ],
+    "reaction": "Summarise the main point in two sentences. Use one highlighted form, then explain which paragraph supports your answer."
+  },
+  {
+    "lessonId": "course-02",
+    "title": "Organising research materials",
+    "genre": "Materials inventory",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Academic notes need a clear record of the sources behind them. Keeping an author, title and publication date helps a student find information again. This fictional inventory shows one group organising its materials."
+      },
+      {
+        "label": "B",
+        "text": "There is a notebook, **an article** and two folders on the desk. The group uses **small blue labels** for books and large green labels for folders. These are Aida’s notes. Omar’s folder contains the project plan."
+      },
+      {
+        "label": "C",
+        "text": "Whose notebook is this? It is **Dana’s notebook**. Check the author’s name before writing a reference. Keep the title with the notes. **Let’s put** the materials in order. The list is a record of objects and ownership, not evidence that the project is complete."
+      }
+    ],
+    "words": [
+      {
+        "term": "inventory",
+        "meaning": "a list of items"
+      },
+      {
+        "term": "source",
+        "meaning": "a text or other material used for information"
+      },
+      {
+        "term": "ownership",
+        "meaning": "the fact that something belongs to someone"
+      }
+    ],
+    "sourceTitle": "Skills for good academic practice",
+    "url": "https://library.leeds.ac.uk/info/1401/academic-skills/46/academic-integrity-and-plagiarism/2",
+    "authorsUrl": "https://library.leeds.ac.uk/info/1401/academic-skills/46/academic-integrity-and-plagiarism/2",
+    "publisher": "University of Leeds Library",
+    "accessed": "2026-12-22",
+    "license": "",
+    "licenseUrl": "",
+    "note": "Background source for the academic context. The case, wording and activities are original English Room teaching materials, not an extract from a research paper. People, timings and sample data are fictional unless the text identifies a historical event.",
+    "taskIds": [
+      "academic-reading-02-v1-headings",
+      "academic-reading-02-v1-facts",
+      "academic-reading-02-v1-grammar"
+    ],
+    "grammarFocus": [
+      {
+        "topicId": "grammar-2a-v1",
+        "code": "2A",
+        "title": "A/an and singular/plural nouns",
+        "example": "an article"
+      },
+      {
+        "topicId": "grammar-2b-v1",
+        "code": "2B",
+        "title": "Adjectives",
+        "example": "small blue labels"
+      },
+      {
+        "topicId": "grammar-2c-v1",
+        "code": "2C",
+        "title": "Imperatives and let's",
+        "example": "Let’s put"
+      },
+      {
+        "topicId": "grammar-4a-v1",
+        "code": "4A",
+        "title": "Possessive 's and Whose…?",
+        "example": "Dana’s notebook"
+      }
+    ],
+    "reaction": "Summarise the main point in two sentences. Use one highlighted form, then explain which paragraph supports your answer."
+  },
+  {
+    "lessonId": "course-03",
+    "title": "Access to academic study spaces",
+    "genre": "Student information enquiry",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "University libraries can provide different spaces for individual work and group discussion. The Moore Library describes bookable rooms for activities including presentations. The enquiry below is a fictional language model, not the library’s actual booking policy."
+      },
+      {
+        "label": "B",
+        "text": "A student asks a librarian, \"**Can I use** a group room for our presentation?\" The librarian replies, \"You can practise there when you have a booking. You can’t use the quiet area for a noisy discussion.\" The group checks the conditions before choosing a room."
+      },
+      {
+        "label": "C",
+        "text": "Is the room available? This question asks about its present state. **Does the room have** a screen? This question asks about a feature. Clear questions help students get the information they need before they begin their academic work."
+      }
+    ],
+    "words": [
+      {
+        "term": "enquiry",
+        "meaning": "a request for information"
+      },
+      {
+        "term": "available",
+        "meaning": "ready or free to be used"
+      },
+      {
+        "term": "booking",
+        "meaning": "an arrangement to use a room at a particular time"
+      }
+    ],
+    "sourceTitle": "Study Spaces",
+    "url": "https://moore.libraries.cam.ac.uk/study-spaces",
+    "authorsUrl": "https://moore.libraries.cam.ac.uk/study-spaces",
+    "publisher": "University of Cambridge, Betty & Gordon Moore Library",
+    "accessed": "2026-12-22",
+    "license": "",
+    "licenseUrl": "",
+    "note": "Background source for the academic context. The case, wording and activities are original English Room teaching materials, not an extract from a research paper. People, timings and sample data are fictional unless the text identifies a historical event.",
+    "taskIds": [
+      "academic-reading-03-v1-headings",
+      "academic-reading-03-v1-facts",
+      "academic-reading-03-v1-grammar"
+    ],
+    "grammarFocus": [
+      {
+        "topicId": "grammar-5a-v1",
+        "code": "5A",
+        "title": "Can and can't",
+        "example": "Can I use"
+      },
+      {
+        "topicId": "grammar-6c-v1",
+        "code": "6C",
+        "title": "Be or do?",
+        "example": "Does the room have"
+      }
+    ],
+    "reaction": "Summarise the main point in two sentences. Use one highlighted form, then explain which paragraph supports your answer."
+  },
+  {
+    "lessonId": "course-04",
+    "title": "What does a research team do?",
+    "genre": "Scientific work profile",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "NASA’s account of a day in space describes research, exercise and communication with people on the ground. Scientific work involves more than one activity. The fictional team below helps us describe regular research duties."
+      },
+      {
+        "label": "B",
+        "text": "Dr Lee studies plant growth. **She records observations** and checks the equipment. She does not work alone. Two assistants prepare the materials. They do not decide the results before they collect information. Their routine keeps tasks organised."
+      },
+      {
+        "label": "C",
+        "text": "Do the assistants prepare materials? Yes, they do. **Does Dr Lee check the equipment?** Yes, she does. **Where does she record observations?** She records them in a project notebook. These questions separate a person’s role from the particular work that person does each day."
+      }
+    ],
+    "words": [
+      {
+        "term": "observation",
+        "meaning": "information recorded by watching carefully"
+      },
+      {
+        "term": "equipment",
+        "meaning": "the tools used for a task"
+      },
+      {
+        "term": "duty",
+        "meaning": "a task that is part of someone’s work"
+      }
+    ],
+    "sourceTitle": "A Day in Space",
+    "url": "https://www.nasa.gov/podcasts/curious-universe/a-day-in-space/",
+    "authorsUrl": "https://www.nasa.gov/podcasts/curious-universe/a-day-in-space/",
+    "publisher": "NASA",
+    "accessed": "2026-12-22",
+    "license": "",
+    "licenseUrl": "",
+    "note": "Background source for the academic context. The case, wording and activities are original English Room teaching materials, not an extract from a research paper. People, timings and sample data are fictional unless the text identifies a historical event.",
+    "taskIds": [
+      "academic-reading-04-v1-headings",
+      "academic-reading-04-v1-facts",
+      "academic-reading-04-v1-grammar"
+    ],
+    "grammarFocus": [
+      {
+        "topicId": "grammar-3a-v1",
+        "code": "3A",
+        "title": "Present simple: positive and negative",
+        "example": "She records observations"
+      },
+      {
+        "topicId": "grammar-3b-v1",
+        "code": "3B",
+        "title": "Present simple: questions and short answers",
+        "example": "Does Dr Lee check the equipment?"
+      },
+      {
+        "topicId": "grammar-3c-v1",
+        "code": "3C",
+        "title": "Word order in questions",
+        "example": "Where does she record observations?"
+      }
+    ],
+    "reaction": "Summarise the main point in two sentences. Use one highlighted form, then explain which paragraph supports your answer."
+  },
+  {
+    "lessonId": "course-05",
+    "title": "Planning time for academic reading",
+    "genre": "Study routine and timetable",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "The Open University describes academic reading and organised notes as important study skills. A large reading task can be divided into smaller steps. This fictional timetable shows how one student makes time for them."
+      },
+      {
+        "label": "B",
+        "text": "Dana studies at the library on Monday and Wednesday. Her reading session starts **at nine**. **She usually reads** a short section before making notes. She is never late for the group meeting. In the evening, she checks the next day’s plan."
+      },
+      {
+        "label": "C",
+        "text": "Dana goes to the library twice a week. She often studies in the morning, but she does not read every source from beginning to end. First she checks its purpose. Her timetable describes when she studies and how often she returns to the work."
+      }
+    ],
+    "words": [
+      {
+        "term": "timetable",
+        "meaning": "a plan showing times for activities"
+      },
+      {
+        "term": "session",
+        "meaning": "a period spent on one activity"
+      },
+      {
+        "term": "purpose",
+        "meaning": "the reason for doing something"
+      }
+    ],
+    "sourceTitle": "Week 1: Reading skills for university study",
+    "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=19202&printable=1",
+    "authorsUrl": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=19202&printable=1",
+    "publisher": "The Open University, OpenLearn",
+    "accessed": "2026-12-22",
+    "license": "",
+    "licenseUrl": "",
+    "note": "Background source for the academic context. The case, wording and activities are original English Room teaching materials, not an extract from a research paper. People, timings and sample data are fictional unless the text identifies a historical event.",
+    "taskIds": [
+      "academic-reading-05-v1-headings",
+      "academic-reading-05-v1-facts",
+      "academic-reading-05-v1-grammar"
+    ],
+    "grammarFocus": [
+      {
+        "topicId": "grammar-4b-v1",
+        "code": "4B",
+        "title": "In, on, at and to",
+        "example": "at nine"
+      },
+      {
+        "topicId": "grammar-4c-v1",
+        "code": "4C",
+        "title": "Frequency adverbs and expressions",
+        "example": "She usually reads"
+      }
+    ],
+    "reaction": "Summarise the main point in two sentences. Use one highlighted form, then explain which paragraph supports your answer."
+  },
+  {
+    "lessonId": "course-06",
+    "title": "Routine and observation in a plant project",
+    "genre": "Research field note",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "NASA’s account of work on the space station includes plant research and contact with ground teams. A researcher must distinguish a regular procedure from an observation at a particular moment. The following note is a fictional classroom example."
+      },
+      {
+        "label": "B",
+        "text": "Our student team usually measures the plants on Mondays. We record the height of each plant in the same notebook. The assistant normally checks the water before the measurement. This routine makes the procedure clear to every team member."
+      },
+      {
+        "label": "C",
+        "text": "Today the team is working in a different room. **Aida is measuring** the plants, and Omar is recording the numbers. The assistant is checking the water now. **We usually use the main laboratory, but today we are using a small teaching room**. This note describes a temporary change, not a new routine."
+      }
+    ],
+    "words": [
+      {
+        "term": "procedure",
+        "meaning": "an agreed way of carrying out a task"
+      },
+      {
+        "term": "measurement",
+        "meaning": "a number showing the size or amount of something"
+      },
+      {
+        "term": "temporary",
+        "meaning": "lasting for a limited time"
+      }
+    ],
+    "sourceTitle": "A Day in Space",
+    "url": "https://www.nasa.gov/podcasts/curious-universe/a-day-in-space/",
+    "authorsUrl": "https://www.nasa.gov/podcasts/curious-universe/a-day-in-space/",
+    "publisher": "NASA",
+    "accessed": "2026-12-22",
+    "license": "",
+    "licenseUrl": "",
+    "note": "Background source for the academic context. The case, wording and activities are original English Room teaching materials, not an extract from a research paper. People, timings and sample data are fictional unless the text identifies a historical event.",
+    "taskIds": [
+      "academic-reading-06-v1-headings",
+      "academic-reading-06-v1-facts",
+      "academic-reading-06-v1-grammar"
+    ],
+    "grammarFocus": [
+      {
+        "topicId": "grammar-5b-v1",
+        "code": "5B",
+        "title": "Present continuous",
+        "example": "Aida is measuring"
+      },
+      {
+        "topicId": "grammar-5c-v1",
+        "code": "5C",
+        "title": "Present simple or present continuous?",
+        "example": "We usually use the main laboratory, but today we are using a small teaching room"
+      }
+    ],
+    "reaction": "Summarise the main point in two sentences. Use one highlighted form, then explain which paragraph supports your answer."
+  },
+  {
+    "lessonId": "course-07",
+    "title": "Participation in a peer-learning group",
+    "genre": "Collaborative learning note",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "University group work brings together people with different experiences and working habits. Members need to agree how to meet and share tasks. This fictional peer-learning group practises those skills while preparing a short academic presentation."
+      },
+      {
+        "label": "B",
+        "text": "Aida likes explaining ideas, while Omar enjoys checking examples. Dana likes making diagrams. The group asks each member about these preferences before sharing the work. Aida says, \"**I like helping** other students understand a difficult point.\""
+      },
+      {
+        "label": "C",
+        "text": "Dana has a useful diagram. She shows it to Omar, and he explains it to the group. The tutor gives them feedback. The members **listen to her** and discuss the changes. They invite a new student to join them because sharing different skills can support the task."
+      }
+    ],
+    "words": [
+      {
+        "term": "peer",
+        "meaning": "someone studying at a similar level"
+      },
+      {
+        "term": "feedback",
+        "meaning": "information that helps someone improve work"
+      },
+      {
+        "term": "diagram",
+        "meaning": "a simple drawing that explains an idea"
+      }
+    ],
+    "sourceTitle": "Starting your group project",
+    "url": "https://library.leeds.ac.uk/info/1401/academic-skills/110/group-work",
+    "authorsUrl": "https://library.leeds.ac.uk/info/1401/academic-skills/110/group-work",
+    "publisher": "University of Leeds Library",
+    "accessed": "2026-12-22",
+    "license": "",
+    "licenseUrl": "",
+    "note": "Background source for the academic context. The case, wording and activities are original English Room teaching materials, not an extract from a research paper. People, timings and sample data are fictional unless the text identifies a historical event.",
+    "taskIds": [
+      "academic-reading-07-v1-headings",
+      "academic-reading-07-v1-facts",
+      "academic-reading-07-v1-grammar"
+    ],
+    "grammarFocus": [
+      {
+        "topicId": "grammar-6a-v1",
+        "code": "6A",
+        "title": "Object pronouns",
+        "example": "listen to her"
+      },
+      {
+        "topicId": "grammar-6b-v1",
+        "code": "6B",
+        "title": "Like + verb-ing",
+        "example": "I like helping"
+      }
+    ],
+    "reaction": "Summarise the main point in two sentences. Use one highlighted form, then explain which paragraph supports your answer."
+  },
+  {
+    "lessonId": "course-08",
+    "title": "Comparing places for academic work",
+    "genre": "Study-space comparison",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "The Moore Library describes spaces for several kinds of study. A suitable space depends on the task. The following comparison concerns two fictional rooms and does not report measurements from the real library."
+      },
+      {
+        "label": "B",
+        "text": "Room A is **quieter than** Room B. Its tables are larger, but Room B is brighter. Students use Room A for individual reading and Room B for group discussion. The comparison concerns these two rooms; it does not prove that one kind of room is always better."
+      },
+      {
+        "label": "C",
+        "text": "Students **go to university** to study many subjects. In this example, they meet at the university library before a seminar. The library is beside the main hall. A good choice depends on the planned activity, not only on which room looks more attractive."
+      }
+    ],
+    "words": [
+      {
+        "term": "comparison",
+        "meaning": "a description of similarities or differences"
+      },
+      {
+        "term": "individual",
+        "meaning": "involving one person"
+      },
+      {
+        "term": "suitable",
+        "meaning": "right for a particular purpose"
+      }
+    ],
+    "sourceTitle": "Study Spaces",
+    "url": "https://moore.libraries.cam.ac.uk/study-spaces",
+    "authorsUrl": "https://moore.libraries.cam.ac.uk/study-spaces",
+    "publisher": "University of Cambridge, Betty & Gordon Moore Library",
+    "accessed": "2026-12-22",
+    "license": "",
+    "licenseUrl": "",
+    "note": "Background source for the academic context. The case, wording and activities are original English Room teaching materials, not an extract from a research paper. People, timings and sample data are fictional unless the text identifies a historical event.",
+    "taskIds": [
+      "academic-reading-08-v1-headings",
+      "academic-reading-08-v1-facts",
+      "academic-reading-08-v1-grammar"
+    ],
+    "grammarFocus": [
+      {
+        "topicId": "grammar-9c-v1",
+        "code": "9C",
+        "title": "Comparative adjectives",
+        "example": "quieter than"
+      },
+      {
+        "topicId": "grammar-11c-v1",
+        "code": "11C",
+        "title": "The or no article",
+        "example": "go to university"
+      }
+    ],
+    "reaction": "Summarise the main point in two sentences. Use one highlighted form, then explain which paragraph supports your answer."
+  },
+  {
+    "lessonId": "course-09",
+    "title": "Apollo 11: a short historical report",
+    "genre": "Historical science summary",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Apollo 11 was a space mission in 1969. **The crew members were** Neil Armstrong, Buzz Aldrin and Michael Collins. The mission launched on 16 July. Its purpose was to take people to the Moon and return them safely."
+      },
+      {
+        "label": "B",
+        "text": "Armstrong and Aldrin landed on the Moon. **They collected material** and worked on the surface. Collins stayed in the command module. He did not walk on the Moon during this mission. **The crew had** different responsibilities."
+      },
+      {
+        "label": "C",
+        "text": "In a classroom discussion, a student asks, \"**Did all three astronauts walk on the Moon?**\" The answer is no. Another asks, \"Where was Collins?\" He was in the command module. A short report uses dates and past verbs to describe completed events and distinguish the people involved."
+      }
+    ],
+    "words": [
+      {
+        "term": "historical",
+        "meaning": "connected with events in the past"
+      },
+      {
+        "term": "crew",
+        "meaning": "the people working on a spacecraft"
+      },
+      {
+        "term": "responsibility",
+        "meaning": "a task or duty someone must carry out"
+      }
+    ],
+    "sourceTitle": "Apollo 11",
+    "url": "https://www.nasa.gov/mission/apollo-11/",
+    "authorsUrl": "https://www.nasa.gov/mission/apollo-11/",
+    "publisher": "NASA",
+    "accessed": "2026-12-22",
+    "license": "",
+    "licenseUrl": "",
+    "note": "Background source for the academic context. The case, wording and activities are original English Room teaching materials, not an extract from a research paper. People, timings and sample data are fictional unless the text identifies a historical event.",
+    "taskIds": [
+      "academic-reading-09-v1-headings",
+      "academic-reading-09-v1-facts",
+      "academic-reading-09-v1-grammar"
+    ],
+    "grammarFocus": [
+      {
+        "topicId": "grammar-7a-v1",
+        "code": "7A",
+        "title": "Past simple of be: was/were",
+        "example": "The crew members were"
+      },
+      {
+        "topicId": "grammar-7b-v1",
+        "code": "7B",
+        "title": "Past simple: regular verbs",
+        "example": "They collected material"
+      },
+      {
+        "topicId": "grammar-7c-v1",
+        "code": "7C",
+        "title": "Past simple: irregular verbs",
+        "example": "The crew had"
+      },
+      {
+        "topicId": "grammar-8a-v1",
+        "code": "8A",
+        "title": "Past simple: mixed verb review",
+        "example": "Did all three astronauts walk on the Moon?"
+      }
+    ],
+    "reaction": "Summarise the main point in two sentences. Use one highlighted form, then explain which paragraph supports your answer."
+  },
+  {
+    "lessonId": "course-10",
+    "title": "A learning room before and after change",
+    "genre": "Facilities description",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "University libraries offer different study facilities. The Moore Library lists equipment and bookable spaces. The description below is a fictional before-and-after comparison designed to help students describe a learning environment clearly."
+      },
+      {
+        "label": "B",
+        "text": "There is a large table in the room. **There are some chairs** beside it, and there is a screen on the wall. There aren’t any computers on the desks. Students bring their own laptops when they need them."
+      },
+      {
+        "label": "C",
+        "text": "Before the change, **there were six small desks** and there was an old cupboard. There wasn’t a screen. Now the furniture supports group work. This description records what is present and what was present before; it does not measure whether learning has improved."
+      }
+    ],
+    "words": [
+      {
+        "term": "facility",
+        "meaning": "a space or service provided for an activity"
+      },
+      {
+        "term": "environment",
+        "meaning": "the conditions around a person"
+      },
+      {
+        "term": "furniture",
+        "meaning": "objects such as tables, chairs and cupboards"
+      }
+    ],
+    "sourceTitle": "Study Spaces",
+    "url": "https://moore.libraries.cam.ac.uk/study-spaces",
+    "authorsUrl": "https://moore.libraries.cam.ac.uk/study-spaces",
+    "publisher": "University of Cambridge, Betty & Gordon Moore Library",
+    "accessed": "2026-12-22",
+    "license": "",
+    "licenseUrl": "",
+    "note": "Background source for the academic context. The case, wording and activities are original English Room teaching materials, not an extract from a research paper. People, timings and sample data are fictional unless the text identifies a historical event.",
+    "taskIds": [
+      "academic-reading-10-v1-headings",
+      "academic-reading-10-v1-facts",
+      "academic-reading-10-v1-grammar"
+    ],
+    "grammarFocus": [
+      {
+        "topicId": "grammar-8b-v1",
+        "code": "8B",
+        "title": "There is/are and some/any",
+        "example": "There are some chairs"
+      },
+      {
+        "topicId": "grammar-8c-v1",
+        "code": "8C",
+        "title": "There was/were",
+        "example": "there were six small desks"
+      }
+    ],
+    "reaction": "Summarise the main point in two sentences. Use one highlighted form, then explain which paragraph supports your answer."
+  },
+  {
+    "lessonId": "course-11",
+    "title": "Describing food in a campus-café audit",
+    "genre": "Quantitative observation note",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Harvard’s Healthy Eating Plate groups foods into categories such as vegetables, whole grains and protein sources. The classroom audit below uses food vocabulary to practise describing quantities. Its numbers are invented and are not dietary advice."
+      },
+      {
+        "label": "B",
+        "text": "The students list three apples, two bowls of rice and a bottle of water on one table. They see **some vegetables**, but they do not see any milk. Rice and water are recorded with containers because the nouns are uncountable here."
+      },
+      {
+        "label": "C",
+        "text": "How many apples are there? There are three apples. **How much water** is there? There is one bottle of water. The team records a lot of food categories but only a small sample of meals. The note describes this sample, not every student’s eating habits."
+      }
+    ],
+    "words": [
+      {
+        "term": "audit",
+        "meaning": "a systematic check or record"
+      },
+      {
+        "term": "quantity",
+        "meaning": "how much or how many of something there is"
+      },
+      {
+        "term": "sample",
+        "meaning": "a smaller part selected for examination"
+      }
+    ],
+    "sourceTitle": "Healthy Eating Plate",
+    "url": "https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/",
+    "authorsUrl": "https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/",
+    "publisher": "Harvard T.H. Chan School of Public Health, The Nutrition Source",
+    "accessed": "2026-12-22",
+    "license": "",
+    "licenseUrl": "",
+    "note": "Background source for the academic context. The case, wording and activities are original English Room teaching materials, not an extract from a research paper. People, timings and sample data are fictional unless the text identifies a historical event.",
+    "taskIds": [
+      "academic-reading-11-v1-headings",
+      "academic-reading-11-v1-facts",
+      "academic-reading-11-v1-grammar"
+    ],
+    "grammarFocus": [
+      {
+        "topicId": "grammar-9a-v1",
+        "code": "9A",
+        "title": "Countable/uncountable nouns; a/an, some/any",
+        "example": "some vegetables"
+      },
+      {
+        "topicId": "grammar-9b-v1",
+        "code": "9B",
+        "title": "Quantifiers: how much, how many and a lot of",
+        "example": "How much water"
+      }
+    ],
+    "reaction": "Summarise the main point in two sentences. Use one highlighted form, then explain which paragraph supports your answer."
+  },
+  {
+    "lessonId": "course-12",
+    "title": "Planning a group research presentation",
+    "genre": "Project plan and prediction",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Good group work needs a suitable meeting time and clear arrangements. Members can use a shared calendar to keep track of a plan. The fictional project below concerns students comparing three places for a presentation."
+      },
+      {
+        "label": "B",
+        "text": "Room C is **the largest of the three rooms**. It also has the clearest screen in the students’ comparison. The group is going to use it for a short presentation on Friday. They are not going to invite a large audience."
+      },
+      {
+        "label": "C",
+        "text": "Aida **is going to explain** the method, and Omar is going to show the results. Look at the number of names on their invitation list: the small practice room **is going to be crowded**. This is a prediction based on that list. A prediction is different from a decision about who will speak."
+      }
+    ],
+    "words": [
+      {
+        "term": "method",
+        "meaning": "the way a task or study is carried out"
+      },
+      {
+        "term": "audience",
+        "meaning": "the people who listen to a presentation"
+      },
+      {
+        "term": "prediction",
+        "meaning": "a statement about what may happen"
+      }
+    ],
+    "sourceTitle": "Starting your group project",
+    "url": "https://library.leeds.ac.uk/info/1401/academic-skills/110/group-work",
+    "authorsUrl": "https://library.leeds.ac.uk/info/1401/academic-skills/110/group-work",
+    "publisher": "University of Leeds Library",
+    "accessed": "2026-12-22",
+    "license": "",
+    "licenseUrl": "",
+    "note": "Background source for the academic context. The case, wording and activities are original English Room teaching materials, not an extract from a research paper. People, timings and sample data are fictional unless the text identifies a historical event.",
+    "taskIds": [
+      "academic-reading-12-v1-headings",
+      "academic-reading-12-v1-facts",
+      "academic-reading-12-v1-grammar"
+    ],
+    "grammarFocus": [
+      {
+        "topicId": "grammar-10a-v1",
+        "code": "10A",
+        "title": "Superlative adjectives",
+        "example": "the largest of the three rooms"
+      },
+      {
+        "topicId": "grammar-10b-v1",
+        "code": "10B",
+        "title": "Be going to: plans",
+        "example": "is going to explain"
+      },
+      {
+        "topicId": "grammar-10c-v1",
+        "code": "10C",
+        "title": "Be going to: predictions",
+        "example": "is going to be crowded"
+      }
+    ],
+    "reaction": "Summarise the main point in two sentences. Use one highlighted form, then explain which paragraph supports your answer."
+  },
+  {
+    "lessonId": "course-13",
+    "title": "Reading sources and making useful notes",
+    "genre": "Academic study strategy",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "The Open University introduces active reading and organised note-making for university study. Students need to select useful information rather than treat every sentence as equally important. The following study plan is an original classroom example."
+      },
+      {
+        "label": "B",
+        "text": "Dana **wants to understand** an article before writing a summary. She **reads the title carefully** and quickly checks its headings. Then she reads the relevant section slowly. She writes clearly and separates the writer’s ideas from her own questions."
+      },
+      {
+        "label": "C",
+        "text": "Dana needs to record the source details to find the article again. She plans to compare her notes with the original. She does not try to copy the whole text. The aim is to make a useful record of meaning, not simply to produce a long page of notes."
+      }
+    ],
+    "words": [
+      {
+        "term": "relevant",
+        "meaning": "connected with the purpose of the task"
+      },
+      {
+        "term": "summary",
+        "meaning": "a short account of the main ideas"
+      },
+      {
+        "term": "source details",
+        "meaning": "information identifying a source, such as its author and title"
+      }
+    ],
+    "sourceTitle": "Week 1: Reading skills for university study",
+    "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=19202&printable=1",
+    "authorsUrl": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=19202&printable=1",
+    "publisher": "The Open University, OpenLearn",
+    "accessed": "2026-12-22",
+    "license": "",
+    "licenseUrl": "",
+    "note": "Background source for the academic context. The case, wording and activities are original English Room teaching materials, not an extract from a research paper. People, timings and sample data are fictional unless the text identifies a historical event.",
+    "taskIds": [
+      "academic-reading-13-v1-headings",
+      "academic-reading-13-v1-facts",
+      "academic-reading-13-v1-grammar"
+    ],
+    "grammarFocus": [
+      {
+        "topicId": "grammar-11a-v1",
+        "code": "11A",
+        "title": "Adverbs: manner and modifiers",
+        "example": "reads the title carefully"
+      },
+      {
+        "topicId": "grammar-11b-v1",
+        "code": "11B",
+        "title": "Verb + to + infinitive",
+        "example": "wants to understand"
+      }
+    ],
+    "reaction": "Summarise the main point in two sentences. Use one highlighted form, then explain which paragraph supports your answer."
+  },
+  {
+    "lessonId": "course-14",
+    "title": "Reflecting on academic experience",
+    "genre": "Student portfolio entry",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Good academic practice includes keeping track of sources and making the use of other people’s ideas clear. A portfolio can also describe a student’s experience. The entry below is fictional and does not report the achievements of a real learner."
+      },
+      {
+        "label": "B",
+        "text": "**I have worked** on two group projects. I have written a short summary, but I have never presented at a conference. My partner has used an online reference tool. We have both learned to keep a record of our sources."
+      },
+      {
+        "label": "C",
+        "text": "**Last month, I presented** our classroom poster. I spoke for three minutes and answered two questions. Have you ever explained a project in English? When did you do it? The first question asks about experience; the second asks for a particular finished time."
+      }
+    ],
+    "words": [
+      {
+        "term": "portfolio",
+        "meaning": "a collection showing someone’s work and development"
+      },
+      {
+        "term": "achievement",
+        "meaning": "something a person has successfully done"
+      },
+      {
+        "term": "reference tool",
+        "meaning": "a tool for keeping or organising source information"
+      }
+    ],
+    "sourceTitle": "Skills for good academic practice",
+    "url": "https://library.leeds.ac.uk/info/1401/academic-skills/46/academic-integrity-and-plagiarism/2",
+    "authorsUrl": "https://library.leeds.ac.uk/info/1401/academic-skills/46/academic-integrity-and-plagiarism/2",
+    "publisher": "University of Leeds Library",
+    "accessed": "2026-12-22",
+    "license": "",
+    "licenseUrl": "",
+    "note": "Background source for the academic context. The case, wording and activities are original English Room teaching materials, not an extract from a research paper. People, timings and sample data are fictional unless the text identifies a historical event.",
+    "taskIds": [
+      "academic-reading-14-v1-headings",
+      "academic-reading-14-v1-facts",
+      "academic-reading-14-v1-grammar"
+    ],
+    "grammarFocus": [
+      {
+        "topicId": "grammar-12a-v1",
+        "code": "12A",
+        "title": "Present perfect",
+        "example": "I have worked"
+      },
+      {
+        "topicId": "grammar-12b-v1",
+        "code": "12B",
+        "title": "Present perfect or past simple?",
+        "example": "Last month, I presented"
+      }
+    ],
+    "reaction": "Summarise the main point in two sentences. Use one highlighted form, then explain which paragraph supports your answer."
+  },
+  {
+    "lessonId": "course-15",
+    "title": "Arrangements for a student research seminar",
+    "genre": "Academic event information",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "A group project needs clear information about meeting dates, times and places. Shared calendars can help members keep those details together. This fictional seminar information sheet revises questions for academic events and practical arrangements."
+      },
+      {
+        "label": "B",
+        "text": "Where is the seminar? It is in the main teaching building. **What time does it start?** It starts at ten. Who is presenting first? Aida is presenting first. How many speakers are there? There are three. These details help visitors plan their arrival."
+      },
+      {
+        "label": "C",
+        "text": "A visitor asks, \"Could I have a programme, please?\" Another asks, \"Which bus goes to the main building?\" After the seminar, a student asks, \"Did the group answer your question?\" The information sheet brings together present, continuous and past question forms in one academic setting."
+      }
+    ],
+    "words": [
+      {
+        "term": "seminar",
+        "meaning": "a meeting for academic discussion"
+      },
+      {
+        "term": "programme",
+        "meaning": "a written plan of an event"
+      },
+      {
+        "term": "arrangement",
+        "meaning": "a plan made for an activity"
+      }
+    ],
+    "sourceTitle": "Starting your group project",
+    "url": "https://library.leeds.ac.uk/info/1401/academic-skills/110/group-work",
+    "authorsUrl": "https://library.leeds.ac.uk/info/1401/academic-skills/110/group-work",
+    "publisher": "University of Leeds Library",
+    "accessed": "2026-12-22",
+    "license": "",
+    "licenseUrl": "",
+    "note": "Background source for the academic context. The case, wording and activities are original English Room teaching materials, not an extract from a research paper. People, timings and sample data are fictional unless the text identifies a historical event.",
+    "taskIds": [
+      "academic-reading-15-v1-headings",
+      "academic-reading-15-v1-facts",
+      "academic-reading-15-v1-grammar"
+    ],
+    "grammarFocus": [
+      {
+        "topicId": "grammar-12c-v1",
+        "code": "12C",
+        "title": "Revision: forming questions",
+        "example": "What time does it start?"
+      }
+    ],
+    "reaction": "Summarise the main point in two sentences. Use one highlighted form, then explain which paragraph supports your answer."
+  }
+]

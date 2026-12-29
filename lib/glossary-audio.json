@@ -1,0 +1,3699 @@
+{
+  "version": 1,
+  "accent": "en-GB",
+  "voice": "en-GB-SoniaNeural",
+  "provider": "Microsoft Edge neural TTS",
+  "rate": "-10%",
+  "entries": {
+    "student": {
+      "spoken": "student",
+      "file": "/audio/glossary/word-6cc38b4ee1be787e.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "partner": {
+      "spoken": "partner",
+      "file": "/audio/glossary/word-7143b5add14f02f5.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "class": {
+      "spoken": "class",
+      "file": "/audio/glossary/word-e389bf76035116ad.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "city": {
+      "spoken": "city",
+      "file": "/audio/glossary/word-f63c0d41cf561ad5.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "country": {
+      "spoken": "country",
+      "file": "/audio/glossary/word-a854c09e3161dac5.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "introduce yourself": {
+      "spoken": "introduce yourself",
+      "file": "/audio/glossary/word-c4ef0c3184c91e2c.mp3",
+      "duration": 2.736,
+      "bytes": 22124
+    },
+    "together": {
+      "spoken": "together",
+      "file": "/audio/glossary/word-a55c00da2b9d28e7.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "spell": {
+      "spoken": "spell",
+      "file": "/audio/glossary/word-1e5c46abc8cf8f1b.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "what's your name?": {
+      "spoken": "What's your name?",
+      "file": "/audio/glossary/word-970f9a005c5481bc.mp3",
+      "duration": 2.256,
+      "bytes": 18284
+    },
+    "i'm from…": {
+      "spoken": "I'm from",
+      "file": "/audio/glossary/word-3d8a02fdfc5cd546.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "nice to meet you.": {
+      "spoken": "Nice to meet you",
+      "file": "/audio/glossary/word-596e418f5a93efae.mp3",
+      "duration": 2.544,
+      "bytes": 20588
+    },
+    "sorry, again, please?": {
+      "spoken": "Sorry, again, please?",
+      "file": "/audio/glossary/word-338ab51af7b10c10.mp3",
+      "duration": 3.432,
+      "bytes": 27692
+    },
+    "first name": {
+      "spoken": "first name",
+      "file": "/audio/glossary/word-a6c1a6c35679802d.mp3",
+      "duration": 2.28,
+      "bytes": 18476
+    },
+    "surname": {
+      "spoken": "surname",
+      "file": "/audio/glossary/word-80c504f4e6825199.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "nationality": {
+      "spoken": "nationality",
+      "file": "/audio/glossary/word-6accbc3d18ab3107.mp3",
+      "duration": 2.304,
+      "bytes": 18668
+    },
+    "language": {
+      "spoken": "language",
+      "file": "/audio/glossary/word-19c2feed7679f955.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "address": {
+      "spoken": "address",
+      "file": "/audio/glossary/word-e18f06cce0bf07b7.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "email address": {
+      "spoken": "email address",
+      "file": "/audio/glossary/word-a57aebbb22addb97.mp3",
+      "duration": 2.4,
+      "bytes": 19436
+    },
+    "number": {
+      "spoken": "number",
+      "file": "/audio/glossary/word-1f20b88eec3df6e4.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "friend": {
+      "spoken": "friend",
+      "file": "/audio/glossary/word-412655fb6fb2724c.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "classmate": {
+      "spoken": "classmate",
+      "file": "/audio/glossary/word-d8889287ef813f51.mp3",
+      "duration": 2.184,
+      "bytes": 17708
+    },
+    "neighbour": {
+      "spoken": "neighbour",
+      "file": "/audio/glossary/word-3e605e98aa557aa8.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "family": {
+      "spoken": "family",
+      "file": "/audio/glossary/word-524f962c439c0332.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "mother": {
+      "spoken": "mother",
+      "file": "/audio/glossary/word-f08eca94153daf77.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "father": {
+      "spoken": "father",
+      "file": "/audio/glossary/word-1e10228ae6b0c07a.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "sister": {
+      "spoken": "sister",
+      "file": "/audio/glossary/word-8afbf746bedb02af.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "brother": {
+      "spoken": "brother",
+      "file": "/audio/glossary/word-1f2dcb27745a59f4.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "parents": {
+      "spoken": "parents",
+      "file": "/audio/glossary/word-dc42051c0c0622bc.mp3",
+      "duration": 2.136,
+      "bytes": 17324
+    },
+    "husband": {
+      "spoken": "husband",
+      "file": "/audio/glossary/word-a4ebb8ae441c7d9b.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "wife": {
+      "spoken": "wife",
+      "file": "/audio/glossary/word-fbc08941557dd9e3.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "child": {
+      "spoken": "child",
+      "file": "/audio/glossary/word-a069115e74940a2f.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "adult": {
+      "spoken": "adult",
+      "file": "/audio/glossary/word-7e6bf1a9a9a38cb0.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "age": {
+      "spoken": "age",
+      "file": "/audio/glossary/word-458c29e904ae4e61.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "married": {
+      "spoken": "married",
+      "file": "/audio/glossary/word-c8d1cb0f233223d6.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "single": {
+      "spoken": "single",
+      "file": "/audio/glossary/word-d75b12595f284c26.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "friendly": {
+      "spoken": "friendly",
+      "file": "/audio/glossary/word-338279c399bd825e.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "shy": {
+      "spoken": "shy",
+      "file": "/audio/glossary/word-47de11fafa28169c.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "hello": {
+      "spoken": "hello",
+      "file": "/audio/glossary/word-036cb25da54d9d8d.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "goodbye": {
+      "spoken": "goodbye",
+      "file": "/audio/glossary/word-756617168ebc366f.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "how are you?": {
+      "spoken": "How are you?",
+      "file": "/audio/glossary/word-b785e7c4b0d7cd68.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "bag": {
+      "spoken": "bag",
+      "file": "/audio/glossary/word-ab9b0d41b39a3a02.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "notebook": {
+      "spoken": "notebook",
+      "file": "/audio/glossary/word-d98460085eb30e9b.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "pencil": {
+      "spoken": "pencil",
+      "file": "/audio/glossary/word-527a1bd2a251556d.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "keys": {
+      "spoken": "keys",
+      "file": "/audio/glossary/word-28d5a4069a12309a.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "phone": {
+      "spoken": "phone",
+      "file": "/audio/glossary/word-fb3368fa27f100bf.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "chair": {
+      "spoken": "chair",
+      "file": "/audio/glossary/word-c37db72e76e1b1c2.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "classroom": {
+      "spoken": "classroom",
+      "file": "/audio/glossary/word-98e14db6e5f90ca8.mp3",
+      "duration": 2.136,
+      "bytes": 17324
+    },
+    "small": {
+      "spoken": "small",
+      "file": "/audio/glossary/word-bf2480fc773534ea.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "what is it?": {
+      "spoken": "What is it?",
+      "file": "/audio/glossary/word-c60b65d22b105edb.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "is this your…?": {
+      "spoken": "Is this your?",
+      "file": "/audio/glossary/word-38689f405198c3e0.mp3",
+      "duration": 2.136,
+      "bytes": 17324
+    },
+    "these are my…": {
+      "spoken": "These are my",
+      "file": "/audio/glossary/word-99ed95e11dc3e46a.mp3",
+      "duration": 2.232,
+      "bytes": 18092
+    },
+    "please open your book.": {
+      "spoken": "Please open your book",
+      "file": "/audio/glossary/word-67a4c42031eff234.mp3",
+      "duration": 2.76,
+      "bytes": 22316
+    },
+    "book": {
+      "spoken": "book",
+      "file": "/audio/glossary/word-21bed3ff24174b7d.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "pen": {
+      "spoken": "pen",
+      "file": "/audio/glossary/word-10f9fe18338f199f.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "eraser": {
+      "spoken": "eraser",
+      "file": "/audio/glossary/word-bdfddb5f837ad4ca.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "ruler": {
+      "spoken": "ruler",
+      "file": "/audio/glossary/word-7a9c0501b99ecca9.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "pencil case": {
+      "spoken": "pencil case",
+      "file": "/audio/glossary/word-79128d0e70747514.mp3",
+      "duration": 2.376,
+      "bytes": 19244
+    },
+    "wallet": {
+      "spoken": "wallet",
+      "file": "/audio/glossary/word-ff55a6d1ee1cb26a.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "purse": {
+      "spoken": "purse",
+      "file": "/audio/glossary/word-1b918dc49b4c6fd2.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "watch": {
+      "spoken": "watch",
+      "file": "/audio/glossary/word-fd1d9a104658aa3b.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "umbrella": {
+      "spoken": "umbrella",
+      "file": "/audio/glossary/word-6d874a1d1799fcaa.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "laptop": {
+      "spoken": "laptop",
+      "file": "/audio/glossary/word-c8f01bba65e20fd0.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "headphones": {
+      "spoken": "headphones",
+      "file": "/audio/glossary/word-be37bd236977d969.mp3",
+      "duration": 2.184,
+      "bytes": 17708
+    },
+    "charger": {
+      "spoken": "charger",
+      "file": "/audio/glossary/word-cc46a19bd7d765b1.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "glasses": {
+      "spoken": "glasses",
+      "file": "/audio/glossary/word-4795aaf468fa70f6.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "bottle": {
+      "spoken": "bottle",
+      "file": "/audio/glossary/word-d959feb8c43edab7.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "door": {
+      "spoken": "door",
+      "file": "/audio/glossary/word-2751c35f0b768b7b.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "table": {
+      "spoken": "table",
+      "file": "/audio/glossary/word-10137839ee394ba3.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "board": {
+      "spoken": "board",
+      "file": "/audio/glossary/word-d97e8b2857206d49.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "page": {
+      "spoken": "page",
+      "file": "/audio/glossary/word-e7f70dea3e0ca4f2.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "colour": {
+      "spoken": "colour",
+      "file": "/audio/glossary/word-e2ef72d1fa27b410.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "red": {
+      "spoken": "red",
+      "file": "/audio/glossary/word-a07798f688d45e85.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "blue": {
+      "spoken": "blue",
+      "file": "/audio/glossary/word-c41d295f5d9bbd77.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "green": {
+      "spoken": "green",
+      "file": "/audio/glossary/word-253b95a504ec09a5.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "black": {
+      "spoken": "black",
+      "file": "/audio/glossary/word-a5c264038af47c19.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "white": {
+      "spoken": "white",
+      "file": "/audio/glossary/word-59d333deda192940.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "big": {
+      "spoken": "big",
+      "file": "/audio/glossary/word-f990c2e8a6a2176a.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "new": {
+      "spoken": "new",
+      "file": "/audio/glossary/word-d0ffcc42553e29fc.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "old": {
+      "spoken": "old",
+      "file": "/audio/glossary/word-25d84060e13b9bf5.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "whose is this?": {
+      "spoken": "Whose is this?",
+      "file": "/audio/glossary/word-608678379788b215.mp3",
+      "duration": 2.256,
+      "bytes": 18284
+    },
+    "reservation": {
+      "spoken": "reservation",
+      "file": "/audio/glossary/word-ed7a6c41a22585b5.mp3",
+      "duration": 2.28,
+      "bytes": 18476
+    },
+    "receptionist": {
+      "spoken": "receptionist",
+      "file": "/audio/glossary/word-7657e28ee4467d48.mp3",
+      "duration": 2.424,
+      "bytes": 19628
+    },
+    "room number": {
+      "spoken": "room number",
+      "file": "/audio/glossary/word-848a72441b41f8b7.mp3",
+      "duration": 2.256,
+      "bytes": 18284
+    },
+    "check in": {
+      "spoken": "check in",
+      "file": "/audio/glossary/word-3ad50b4dc14478be.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "order": {
+      "spoken": "order",
+      "file": "/audio/glossary/word-98e7361794fd56a7.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "milk": {
+      "spoken": "milk",
+      "file": "/audio/glossary/word-e4080d0eb9003ac0.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "black coffee": {
+      "spoken": "black coffee",
+      "file": "/audio/glossary/word-562ecece3ab28b70.mp3",
+      "duration": 2.184,
+      "bytes": 17708
+    },
+    "pound": {
+      "spoken": "pound",
+      "file": "/audio/glossary/word-9114ae96c739c162.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "i have a reservation.": {
+      "spoken": "I have a reservation",
+      "file": "/audio/glossary/word-4fb28592e35782e7.mp3",
+      "duration": 2.712,
+      "bytes": 21932
+    },
+    "can i have…?": {
+      "spoken": "Can I have?",
+      "file": "/audio/glossary/word-424bc6f75b750bb4.mp3",
+      "duration": 2.136,
+      "bytes": 17324
+    },
+    "to take away, please.": {
+      "spoken": "To take away, please",
+      "file": "/audio/glossary/word-668f9b8cb8ccfb88.mp3",
+      "duration": 3.096,
+      "bytes": 25004
+    },
+    "can you repeat that?": {
+      "spoken": "Can you repeat that?",
+      "file": "/audio/glossary/word-2c6994574e465d31.mp3",
+      "duration": 2.496,
+      "bytes": 20204
+    },
+    "hotel": {
+      "spoken": "hotel",
+      "file": "/audio/glossary/word-5f8598285be41197.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "reception": {
+      "spoken": "reception",
+      "file": "/audio/glossary/word-4d2272395053231f.mp3",
+      "duration": 2.136,
+      "bytes": 17324
+    },
+    "passport": {
+      "spoken": "passport",
+      "file": "/audio/glossary/word-43ad8151ba2ae61f.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "guest": {
+      "spoken": "guest",
+      "file": "/audio/glossary/word-00d07836e74fa73e.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "single room": {
+      "spoken": "single room",
+      "file": "/audio/glossary/word-720a9981aefb3749.mp3",
+      "duration": 2.304,
+      "bytes": 18668
+    },
+    "double room": {
+      "spoken": "double room",
+      "file": "/audio/glossary/word-51e06f57f2c7155e.mp3",
+      "duration": 2.208,
+      "bytes": 17900
+    },
+    "twin room": {
+      "spoken": "twin room",
+      "file": "/audio/glossary/word-22060321297e75db.mp3",
+      "duration": 2.16,
+      "bytes": 17516
+    },
+    "night": {
+      "spoken": "night",
+      "file": "/audio/glossary/word-e147f92e47652c4b.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "breakfast": {
+      "spoken": "breakfast",
+      "file": "/audio/glossary/word-4274c27beb271a15.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "included": {
+      "spoken": "included",
+      "file": "/audio/glossary/word-76fa5633d6d85dd3.mp3",
+      "duration": 2.136,
+      "bytes": 17324
+    },
+    "lift": {
+      "spoken": "lift",
+      "file": "/audio/glossary/word-db80788db0180fe2.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "floor": {
+      "spoken": "floor",
+      "file": "/audio/glossary/word-0ee58f8dfde581df.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "key card": {
+      "spoken": "key card",
+      "file": "/audio/glossary/word-7f55e7dd8d4bd807.mp3",
+      "duration": 2.136,
+      "bytes": 17324
+    },
+    "check out": {
+      "spoken": "check out",
+      "file": "/audio/glossary/word-82b30fdc4fa720c7.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "café": {
+      "spoken": "café",
+      "file": "/audio/glossary/word-fb9a8de8b50a0039.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "customer": {
+      "spoken": "customer",
+      "file": "/audio/glossary/word-c46af9b88c282bd3.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "barista": {
+      "spoken": "barista",
+      "file": "/audio/glossary/word-8dcedf9852f6a093.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "tea": {
+      "spoken": "tea",
+      "file": "/audio/glossary/word-fb88bb6be585296e.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "coffee": {
+      "spoken": "coffee",
+      "file": "/audio/glossary/word-44207dfb0c143936.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "water": {
+      "spoken": "water",
+      "file": "/audio/glossary/word-b71884b0d0c8a72f.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "juice": {
+      "spoken": "juice",
+      "file": "/audio/glossary/word-6729a8a94ed4712b.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "cup": {
+      "spoken": "cup",
+      "file": "/audio/glossary/word-4aec0693d26107b3.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "glass": {
+      "spoken": "glass",
+      "file": "/audio/glossary/word-4ce28a40917730af.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "hot": {
+      "spoken": "hot",
+      "file": "/audio/glossary/word-604a065e605b7ba8.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "cold": {
+      "spoken": "cold",
+      "file": "/audio/glossary/word-408ad0fb16c24961.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "bill": {
+      "spoken": "bill",
+      "file": "/audio/glossary/word-9b7db7191c15a856.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "receipt": {
+      "spoken": "receipt",
+      "file": "/audio/glossary/word-a8d28b6f3d178aa9.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "have it here": {
+      "spoken": "have it here",
+      "file": "/audio/glossary/word-69b53e50db1dc289.mp3",
+      "duration": 2.16,
+      "bytes": 17516
+    },
+    "job": {
+      "spoken": "job",
+      "file": "/audio/glossary/word-462a9608dd04ecdd.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "teacher": {
+      "spoken": "teacher",
+      "file": "/audio/glossary/word-d59588def9be115f.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "nurse": {
+      "spoken": "nurse",
+      "file": "/audio/glossary/word-1b182a23041213e3.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "cook": {
+      "spoken": "cook",
+      "file": "/audio/glossary/word-bd64da71b7997a20.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "waiter": {
+      "spoken": "waiter",
+      "file": "/audio/glossary/word-3abecaa4e8cf6b36.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "office": {
+      "spoken": "office",
+      "file": "/audio/glossary/word-4bf00ca763d59da3.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "hospital": {
+      "spoken": "hospital",
+      "file": "/audio/glossary/word-651d30f88820240c.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "finish work": {
+      "spoken": "finish work",
+      "file": "/audio/glossary/word-49132609a96f5092.mp3",
+      "duration": 2.352,
+      "bytes": 19052
+    },
+    "what do you do?": {
+      "spoken": "What do you do?",
+      "file": "/audio/glossary/word-a45245c5d36470e0.mp3",
+      "duration": 2.28,
+      "bytes": 18476
+    },
+    "where do you work?": {
+      "spoken": "Where do you work?",
+      "file": "/audio/glossary/word-c896005ead783a43.mp3",
+      "duration": 2.352,
+      "bytes": 19052
+    },
+    "at night": {
+      "spoken": "at night",
+      "file": "/audio/glossary/word-43dd906058abd9a9.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "what time do you start?": {
+      "spoken": "What time do you start?",
+      "file": "/audio/glossary/word-8aa9042355272647.mp3",
+      "duration": 2.76,
+      "bytes": 22316
+    },
+    "workplace": {
+      "spoken": "workplace",
+      "file": "/audio/glossary/word-e54c57a29b19b5eb.mp3",
+      "duration": 2.256,
+      "bytes": 18284
+    },
+    "school": {
+      "spoken": "school",
+      "file": "/audio/glossary/word-613e32e05672d1bf.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "restaurant": {
+      "spoken": "restaurant",
+      "file": "/audio/glossary/word-ca33541d6344685d.mp3",
+      "duration": 2.16,
+      "bytes": 17516
+    },
+    "shop": {
+      "spoken": "shop",
+      "file": "/audio/glossary/word-f74139133b2c00b9.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "factory": {
+      "spoken": "factory",
+      "file": "/audio/glossary/word-bc805cf41f9f15a7.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "farm": {
+      "spoken": "farm",
+      "file": "/audio/glossary/word-09699f95e614ae69.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "doctor": {
+      "spoken": "doctor",
+      "file": "/audio/glossary/word-c965ebc6a8caa8fd.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "dentist": {
+      "spoken": "dentist",
+      "file": "/audio/glossary/word-f61af41573861751.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "driver": {
+      "spoken": "driver",
+      "file": "/audio/glossary/word-a0e3adc7f1cd6c66.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "engineer": {
+      "spoken": "engineer",
+      "file": "/audio/glossary/word-72d595a8c8877088.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "manager": {
+      "spoken": "manager",
+      "file": "/audio/glossary/word-8728cbefedbb81df.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "shop assistant": {
+      "spoken": "shop assistant",
+      "file": "/audio/glossary/word-580accc7f9efc734.mp3",
+      "duration": 2.4,
+      "bytes": 19436
+    },
+    "police officer": {
+      "spoken": "police officer",
+      "file": "/audio/glossary/word-dff50196f8db7e28.mp3",
+      "duration": 2.352,
+      "bytes": 19052
+    },
+    "farmer": {
+      "spoken": "farmer",
+      "file": "/audio/glossary/word-43cfc47250259359.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "artist": {
+      "spoken": "artist",
+      "file": "/audio/glossary/word-5db22f92db735f43.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "musician": {
+      "spoken": "musician",
+      "file": "/audio/glossary/word-decbb044b8bc2c75.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "colleague": {
+      "spoken": "colleague",
+      "file": "/audio/glossary/word-65880f530d703e27.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "boss": {
+      "spoken": "boss",
+      "file": "/audio/glossary/word-0abad11d4a68c155.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "uniform": {
+      "spoken": "uniform",
+      "file": "/audio/glossary/word-88a6ab4f6df621d3.mp3",
+      "duration": 2.184,
+      "bytes": 17708
+    },
+    "salary": {
+      "spoken": "salary",
+      "file": "/audio/glossary/word-ff9dba1271dd119d.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "full-time": {
+      "spoken": "full-time",
+      "file": "/audio/glossary/word-a882075355f49b68.mp3",
+      "duration": 2.184,
+      "bytes": 17708
+    },
+    "part-time": {
+      "spoken": "part-time",
+      "file": "/audio/glossary/word-02e42ba4c81613ff.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "busy": {
+      "spoken": "busy",
+      "file": "/audio/glossary/word-d7af22695cdcc4f9.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "start work": {
+      "spoken": "start work",
+      "file": "/audio/glossary/word-c6689061f107c638.mp3",
+      "duration": 2.352,
+      "bytes": 19052
+    },
+    "day off": {
+      "spoken": "day off",
+      "file": "/audio/glossary/word-539c4ce354d5f473.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "weekend": {
+      "spoken": "weekend",
+      "file": "/audio/glossary/word-6680f503051bdc9b.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "shift": {
+      "spoken": "shift",
+      "file": "/audio/glossary/word-34fdb46113d0f2cc.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "work from home": {
+      "spoken": "work from home",
+      "file": "/audio/glossary/word-737bf4bcb2a20f96.mp3",
+      "duration": 2.424,
+      "bytes": 19628
+    },
+    "get up": {
+      "spoken": "get up",
+      "file": "/audio/glossary/word-12ee256546749f21.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "have lunch": {
+      "spoken": "have lunch",
+      "file": "/audio/glossary/word-648e553e1a5198f8.mp3",
+      "duration": 2.136,
+      "bytes": 17324
+    },
+    "walk home": {
+      "spoken": "walk home",
+      "file": "/audio/glossary/word-a0ff933b24d69c30.mp3",
+      "duration": 2.136,
+      "bytes": 17324
+    },
+    "do homework": {
+      "spoken": "do homework",
+      "file": "/audio/glossary/word-ac249dcaaa38d765.mp3",
+      "duration": 2.376,
+      "bytes": 19244
+    },
+    "usually": {
+      "spoken": "usually",
+      "file": "/audio/glossary/word-2aa0bc0061298033.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "in the evening": {
+      "spoken": "in the evening",
+      "file": "/audio/glossary/word-5d575e450fa6cf92.mp3",
+      "duration": 2.256,
+      "bytes": 18284
+    },
+    "after class": {
+      "spoken": "after class",
+      "file": "/audio/glossary/word-cc23463d424e2365.mp3",
+      "duration": 2.352,
+      "bytes": 19052
+    },
+    "free": {
+      "spoken": "free",
+      "file": "/audio/glossary/word-628a89173487694c.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "what time do you…?": {
+      "spoken": "What time do you?",
+      "file": "/audio/glossary/word-2ddeef1a7dc6fee4.mp3",
+      "duration": 2.448,
+      "bytes": 19820
+    },
+    "are you free at…?": {
+      "spoken": "Are you free at?",
+      "file": "/audio/glossary/word-c131eadce80b1963.mp3",
+      "duration": 2.4,
+      "bytes": 19436
+    },
+    "let's meet at…": {
+      "spoken": "Let's meet at",
+      "file": "/audio/glossary/word-630ca6b72b9c8714.mp3",
+      "duration": 2.4,
+      "bytes": 19436
+    },
+    "on fridays": {
+      "spoken": "on Fridays",
+      "file": "/audio/glossary/word-832de141d5c1495c.mp3",
+      "duration": 2.376,
+      "bytes": 19244
+    },
+    "wake up": {
+      "spoken": "wake up",
+      "file": "/audio/glossary/word-947ea07cccc36819.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "have breakfast": {
+      "spoken": "have breakfast",
+      "file": "/audio/glossary/word-aba663c399db8e80.mp3",
+      "duration": 2.4,
+      "bytes": 19436
+    },
+    "take a shower": {
+      "spoken": "take a shower",
+      "file": "/audio/glossary/word-64878e4c46961bef.mp3",
+      "duration": 2.28,
+      "bytes": 18476
+    },
+    "get dressed": {
+      "spoken": "get dressed",
+      "file": "/audio/glossary/word-6e97453fbfb13679.mp3",
+      "duration": 2.232,
+      "bytes": 18092
+    },
+    "brush your teeth": {
+      "spoken": "brush your teeth",
+      "file": "/audio/glossary/word-169fb731e10d2101.mp3",
+      "duration": 2.376,
+      "bytes": 19244
+    },
+    "leave home": {
+      "spoken": "leave home",
+      "file": "/audio/glossary/word-37eaebdab21ee2b8.mp3",
+      "duration": 2.16,
+      "bytes": 17516
+    },
+    "go to class": {
+      "spoken": "go to class",
+      "file": "/audio/glossary/word-10694366327eb79b.mp3",
+      "duration": 2.376,
+      "bytes": 19244
+    },
+    "have dinner": {
+      "spoken": "have dinner",
+      "file": "/audio/glossary/word-3027f2de9dc46746.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "get home": {
+      "spoken": "get home",
+      "file": "/audio/glossary/word-d6438db61b50359a.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "relax": {
+      "spoken": "relax",
+      "file": "/audio/glossary/word-57d335c0c09b3a95.mp3",
+      "duration": 2.136,
+      "bytes": 17324
+    },
+    "watch tv": {
+      "spoken": "watch TV",
+      "file": "/audio/glossary/word-c4520135c22f0212.mp3",
+      "duration": 2.28,
+      "bytes": 18476
+    },
+    "read a book": {
+      "spoken": "read a book",
+      "file": "/audio/glossary/word-1f950a638e62d2e9.mp3",
+      "duration": 2.208,
+      "bytes": 17900
+    },
+    "go to bed": {
+      "spoken": "go to bed",
+      "file": "/audio/glossary/word-0a83171921632afe.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "early": {
+      "spoken": "early",
+      "file": "/audio/glossary/word-422be6eba2f4c6da.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "late": {
+      "spoken": "late",
+      "file": "/audio/glossary/word-66a1f92afbd96227.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "always": {
+      "spoken": "always",
+      "file": "/audio/glossary/word-2ed81fe60e7e6ddb.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "often": {
+      "spoken": "often",
+      "file": "/audio/glossary/word-4e70c8bea75af8d4.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "sometimes": {
+      "spoken": "sometimes",
+      "file": "/audio/glossary/word-9b9e788c1dd49afa.mp3",
+      "duration": 2.208,
+      "bytes": 17900
+    },
+    "never": {
+      "spoken": "never",
+      "file": "/audio/glossary/word-77b631016c8646fc.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "morning": {
+      "spoken": "morning",
+      "file": "/audio/glossary/word-fd6eaa0e8b9a91fc.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "afternoon": {
+      "spoken": "afternoon",
+      "file": "/audio/glossary/word-95ed3b1feb96a295.mp3",
+      "duration": 2.16,
+      "bytes": 17516
+    },
+    "midnight": {
+      "spoken": "midnight",
+      "file": "/audio/glossary/word-adbad35289041f02.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "noon": {
+      "spoken": "noon",
+      "file": "/audio/glossary/word-de59d3991ce55568.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "every day": {
+      "spoken": "every day",
+      "file": "/audio/glossary/word-e2a4d4637e793f55.mp3",
+      "duration": 2.136,
+      "bytes": 17324
+    },
+    "once a week": {
+      "spoken": "once a week",
+      "file": "/audio/glossary/word-87832dd0f5a5eaca.mp3",
+      "duration": 2.304,
+      "bytes": 18668
+    },
+    "twice a week": {
+      "spoken": "twice a week",
+      "file": "/audio/glossary/word-7af95dcd220e0d28.mp3",
+      "duration": 2.352,
+      "bytes": 19052
+    },
+    "half past seven": {
+      "spoken": "half past seven",
+      "file": "/audio/glossary/word-76548449d14a84cc.mp3",
+      "duration": 2.712,
+      "bytes": 21932
+    },
+    "quarter past eight": {
+      "spoken": "quarter past eight",
+      "file": "/audio/glossary/word-e344b5f7d263e689.mp3",
+      "duration": 2.616,
+      "bytes": 21164
+    },
+    "today": {
+      "spoken": "today",
+      "file": "/audio/glossary/word-4a705a3391dbf75a.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "now": {
+      "spoken": "now",
+      "file": "/audio/glossary/word-2400a6ae63351bf6.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "work at home": {
+      "spoken": "work at home",
+      "file": "/audio/glossary/word-3f01947895742fa9.mp3",
+      "duration": 2.304,
+      "bytes": 18668
+    },
+    "make lunch": {
+      "spoken": "make lunch",
+      "file": "/audio/glossary/word-c1b777367516b493.mp3",
+      "duration": 2.232,
+      "bytes": 18092
+    },
+    "kitchen": {
+      "spoken": "kitchen",
+      "file": "/audio/glossary/word-c070e1b3c7d2a7b7.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "library": {
+      "spoken": "library",
+      "file": "/audio/glossary/word-66e975c25b0a753a.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "take photos": {
+      "spoken": "take photos",
+      "file": "/audio/glossary/word-51b8b080645a2608.mp3",
+      "duration": 2.4,
+      "bytes": 19436
+    },
+    "sunny": {
+      "spoken": "sunny",
+      "file": "/audio/glossary/word-c0c33f2dd029ce0c.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "what are you doing?": {
+      "spoken": "What are you doing?",
+      "file": "/audio/glossary/word-5115af3934df7bf1.mp3",
+      "duration": 2.4,
+      "bytes": 19436
+    },
+    "i'm working…": {
+      "spoken": "I'm working",
+      "file": "/audio/glossary/word-756bb6790a3866d0.mp3",
+      "duration": 2.256,
+      "bytes": 18284
+    },
+    "she isn't sleeping.": {
+      "spoken": "She isn't sleeping",
+      "file": "/audio/glossary/word-03c41acc0a263072.mp3",
+      "duration": 2.616,
+      "bytes": 21164
+    },
+    "it's raining.": {
+      "spoken": "It's raining",
+      "file": "/audio/glossary/word-732a4e867ce8376a.mp3",
+      "duration": 2.232,
+      "bytes": 18092
+    },
+    "clean": {
+      "spoken": "clean",
+      "file": "/audio/glossary/word-5533de2cb2100005.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "wash": {
+      "spoken": "wash",
+      "file": "/audio/glossary/word-8be844a5a029e21c.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "study": {
+      "spoken": "study",
+      "file": "/audio/glossary/word-bfd3d5393d973b78.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "read": {
+      "spoken": "read",
+      "file": "/audio/glossary/word-216efea72024803b.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "write": {
+      "spoken": "write",
+      "file": "/audio/glossary/word-cef12d470a5cda24.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "listen": {
+      "spoken": "listen",
+      "file": "/audio/glossary/word-4293aed79a63f3c6.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "talk": {
+      "spoken": "talk",
+      "file": "/audio/glossary/word-debcddea563d51c3.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "wait": {
+      "spoken": "wait",
+      "file": "/audio/glossary/word-e9ab214b9efe2cc4.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "walk": {
+      "spoken": "walk",
+      "file": "/audio/glossary/word-bbc399bfe62541af.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "run": {
+      "spoken": "run",
+      "file": "/audio/glossary/word-f78ae9b8a396c5e7.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "swim": {
+      "spoken": "swim",
+      "file": "/audio/glossary/word-118488c04faa7d85.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "dance": {
+      "spoken": "dance",
+      "file": "/audio/glossary/word-d7fe8d0bdb806960.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "sing": {
+      "spoken": "sing",
+      "file": "/audio/glossary/word-20b3d5a7e919c10a.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "sleep": {
+      "spoken": "sleep",
+      "file": "/audio/glossary/word-242542dbc33d6b31.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "wear": {
+      "spoken": "wear",
+      "file": "/audio/glossary/word-a60a19083ceeb256.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "rain": {
+      "spoken": "rain",
+      "file": "/audio/glossary/word-917f85c0c92f16ce.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "snow": {
+      "spoken": "snow",
+      "file": "/audio/glossary/word-d828588108141b59.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "cloudy": {
+      "spoken": "cloudy",
+      "file": "/audio/glossary/word-3efa0a0c6bbe29ae.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "windy": {
+      "spoken": "windy",
+      "file": "/audio/glossary/word-25b033f010383423.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "warm": {
+      "spoken": "warm",
+      "file": "/audio/glossary/word-790bf78c5c0f5d65.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "cool": {
+      "spoken": "cool",
+      "file": "/audio/glossary/word-5e37abd412407709.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "weather": {
+      "spoken": "weather",
+      "file": "/audio/glossary/word-ba4d4c3c644f712f.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "at the moment": {
+      "spoken": "at the moment",
+      "file": "/audio/glossary/word-ac26f8a2a462581e.mp3",
+      "duration": 2.352,
+      "bytes": 19052
+    },
+    "right now": {
+      "spoken": "right now",
+      "file": "/audio/glossary/word-363543c669f85778.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "this week": {
+      "spoken": "this week",
+      "file": "/audio/glossary/word-29e772a3f6005b28.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "cousin": {
+      "spoken": "cousin",
+      "file": "/audio/glossary/word-cf15c63c4a7ee41d.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "park": {
+      "spoken": "park",
+      "file": "/audio/glossary/word-4b638d6ce70e80bf.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "invite": {
+      "spoken": "invite",
+      "file": "/audio/glossary/word-754cc521cd3fe3d7.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "concert": {
+      "spoken": "concert",
+      "file": "/audio/glossary/word-420f2d39b13c046f.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "live music": {
+      "spoken": "live music",
+      "file": "/audio/glossary/word-1ed4e242702eb416.mp3",
+      "duration": 2.376,
+      "bytes": 19244
+    },
+    "reading group": {
+      "spoken": "reading group",
+      "file": "/audio/glossary/word-50e9d27339c4a611.mp3",
+      "duration": 2.304,
+      "bytes": 18668
+    },
+    "event": {
+      "spoken": "event",
+      "file": "/audio/glossary/word-f5abc12af6618ae1.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "outside": {
+      "spoken": "outside",
+      "file": "/audio/glossary/word-191fe5989ea4faef.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "quarter to ten": {
+      "spoken": "quarter to ten",
+      "file": "/audio/glossary/word-7b5d20d71a241b20.mp3",
+      "duration": 2.4,
+      "bytes": 19436
+    },
+    "do you like…?": {
+      "spoken": "Do you like?",
+      "file": "/audio/glossary/word-0ca5242cd5f60e98.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "would you like to come?": {
+      "spoken": "Would you like to come?",
+      "file": "/audio/glossary/word-eb5f70a261d833f1.mp3",
+      "duration": 2.544,
+      "bytes": 20588
+    },
+    "when is it?": {
+      "spoken": "When is it?",
+      "file": "/audio/glossary/word-db88575fecd0c627.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "let's go together.": {
+      "spoken": "Let's go together",
+      "file": "/audio/glossary/word-cec4213cb0f6927e.mp3",
+      "duration": 2.52,
+      "bytes": 20396
+    },
+    "hobby": {
+      "spoken": "hobby",
+      "file": "/audio/glossary/word-7bc2b2e0e00fabe3.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "free time": {
+      "spoken": "free time",
+      "file": "/audio/glossary/word-2f72a99e08c52be5.mp3",
+      "duration": 2.208,
+      "bytes": 17900
+    },
+    "music": {
+      "spoken": "music",
+      "file": "/audio/glossary/word-b33602f9443cae4d.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "film": {
+      "spoken": "film",
+      "file": "/audio/glossary/word-b8da657393967ce4.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "cinema": {
+      "spoken": "cinema",
+      "file": "/audio/glossary/word-c9b85578b9288fac.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "theatre": {
+      "spoken": "theatre",
+      "file": "/audio/glossary/word-c406f85467776f83.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "exhibition": {
+      "spoken": "exhibition",
+      "file": "/audio/glossary/word-6b154f19e5887204.mp3",
+      "duration": 2.136,
+      "bytes": 17324
+    },
+    "ticket": {
+      "spoken": "ticket",
+      "file": "/audio/glossary/word-2195189027d649f3.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "band": {
+      "spoken": "band",
+      "file": "/audio/glossary/word-88a0d7cace11ec26.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "singer": {
+      "spoken": "singer",
+      "file": "/audio/glossary/word-a27de1daf66bdd8f.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "song": {
+      "spoken": "song",
+      "file": "/audio/glossary/word-b92e79d16726128b.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "sport": {
+      "spoken": "sport",
+      "file": "/audio/glossary/word-672657d143dba55d.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "football": {
+      "spoken": "football",
+      "file": "/audio/glossary/word-20b2a6356f9e69bb.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "swimming": {
+      "spoken": "swimming",
+      "file": "/audio/glossary/word-fb9ca45d9fdb48b7.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "cycling": {
+      "spoken": "cycling",
+      "file": "/audio/glossary/word-0a660eb6c6004548.mp3",
+      "duration": 2.136,
+      "bytes": 17324
+    },
+    "painting": {
+      "spoken": "painting",
+      "file": "/audio/glossary/word-2bb34a6d9b8fbfd3.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "photography": {
+      "spoken": "photography",
+      "file": "/audio/glossary/word-3b1f8f870c0f7da6.mp3",
+      "duration": 2.16,
+      "bytes": 17516
+    },
+    "dancing": {
+      "spoken": "dancing",
+      "file": "/audio/glossary/word-265ebcc43b3bebce.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "reading": {
+      "spoken": "reading",
+      "file": "/audio/glossary/word-d444902437ddc5bf.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "favourite": {
+      "spoken": "favourite",
+      "file": "/audio/glossary/word-bc8a2cfe9062f10e.mp3",
+      "duration": 2.184,
+      "bytes": 17708
+    },
+    "interesting": {
+      "spoken": "interesting",
+      "file": "/audio/glossary/word-92df4a8c7a516c31.mp3",
+      "duration": 2.208,
+      "bytes": 17900
+    },
+    "boring": {
+      "spoken": "boring",
+      "file": "/audio/glossary/word-b55bab6ee3aa14c8.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "fun": {
+      "spoken": "fun",
+      "file": "/audio/glossary/word-da99fdad9bf59c9a.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "available": {
+      "spoken": "available",
+      "file": "/audio/glossary/word-5462e2909fce10c3.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "until": {
+      "spoken": "until",
+      "file": "/audio/glossary/word-613dee6b0642d499.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "sounds good.": {
+      "spoken": "Sounds good",
+      "file": "/audio/glossary/word-490fbb181f3e22de.mp3",
+      "duration": 2.304,
+      "bytes": 18668
+    },
+    "sorry, i can't.": {
+      "spoken": "Sorry, I can't",
+      "file": "/audio/glossary/word-82d41f95a37fcf85.mp3",
+      "duration": 2.76,
+      "bytes": 22316
+    },
+    "station": {
+      "spoken": "station",
+      "file": "/audio/glossary/word-0c0c838ff05d09fd.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "turn left": {
+      "spoken": "turn left",
+      "file": "/audio/glossary/word-1ec29a0144fd9f57.mp3",
+      "duration": 2.208,
+      "bytes": 17900
+    },
+    "turn right": {
+      "spoken": "turn right",
+      "file": "/audio/glossary/word-984438bd977997a5.mp3",
+      "duration": 2.208,
+      "bytes": 17900
+    },
+    "go straight on": {
+      "spoken": "go straight on",
+      "file": "/audio/glossary/word-874e8180100c98cc.mp3",
+      "duration": 2.4,
+      "bytes": 19436
+    },
+    "next to": {
+      "spoken": "next to",
+      "file": "/audio/glossary/word-577eb8bb74edb9f1.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "opposite": {
+      "spoken": "opposite",
+      "file": "/audio/glossary/word-fa93414e1b723ec2.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "medium": {
+      "spoken": "medium",
+      "file": "/audio/glossary/word-61cf81a87ee54eac.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "sold out": {
+      "spoken": "sold out",
+      "file": "/audio/glossary/word-0b2b0679fecba20d.mp3",
+      "duration": 2.208,
+      "bytes": 17900
+    },
+    "how do i get to…?": {
+      "spoken": "How do I get to?",
+      "file": "/audio/glossary/word-f0cc2e0c5e8ec0d3.mp3",
+      "duration": 2.472,
+      "bytes": 20012
+    },
+    "do you have it in…?": {
+      "spoken": "Do you have it in?",
+      "file": "/audio/glossary/word-fa903182fbf171ce.mp3",
+      "duration": 2.376,
+      "bytes": 19244
+    },
+    "can i try it on?": {
+      "spoken": "Can I try it on?",
+      "file": "/audio/glossary/word-c6bd02af905b888f.mp3",
+      "duration": 2.4,
+      "bytes": 19436
+    },
+    "can i help?": {
+      "spoken": "Can I help?",
+      "file": "/audio/glossary/word-cc5c065ae3040be0.mp3",
+      "duration": 2.136,
+      "bytes": 17324
+    },
+    "map": {
+      "spoken": "map",
+      "file": "/audio/glossary/word-4464acbfb1210b34.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "street": {
+      "spoken": "street",
+      "file": "/audio/glossary/word-983b97c042f93e45.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "road": {
+      "spoken": "road",
+      "file": "/audio/glossary/word-8493c03281937c3a.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "corner": {
+      "spoken": "corner",
+      "file": "/audio/glossary/word-8e6af89129a4f6c8.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "traffic lights": {
+      "spoken": "traffic lights",
+      "file": "/audio/glossary/word-81d6b98f7d21d288.mp3",
+      "duration": 2.424,
+      "bytes": 19628
+    },
+    "crossing": {
+      "spoken": "crossing",
+      "file": "/audio/glossary/word-278cec0f11caf741.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "bridge": {
+      "spoken": "bridge",
+      "file": "/audio/glossary/word-d66dbe44a24240d3.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "bank": {
+      "spoken": "bank",
+      "file": "/audio/glossary/word-9be97162bd03bfd6.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "post office": {
+      "spoken": "post office",
+      "file": "/audio/glossary/word-0e4ed93e9263d309.mp3",
+      "duration": 2.328,
+      "bytes": 18860
+    },
+    "pharmacy": {
+      "spoken": "pharmacy",
+      "file": "/audio/glossary/word-1ab73986ad2f2ecd.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "supermarket": {
+      "spoken": "supermarket",
+      "file": "/audio/glossary/word-411ed39f80cc8893.mp3",
+      "duration": 2.328,
+      "bytes": 18860
+    },
+    "bookshop": {
+      "spoken": "bookshop",
+      "file": "/audio/glossary/word-ae9bcbbc91f029a9.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "clothes shop": {
+      "spoken": "clothes shop",
+      "file": "/audio/glossary/word-0133e9da13c95567.mp3",
+      "duration": 2.28,
+      "bytes": 18476
+    },
+    "entrance": {
+      "spoken": "entrance",
+      "file": "/audio/glossary/word-ac083259699e0235.mp3",
+      "duration": 2.136,
+      "bytes": 17324
+    },
+    "exit": {
+      "spoken": "exit",
+      "file": "/audio/glossary/word-c4c363a35ab7dc88.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "near": {
+      "spoken": "near",
+      "file": "/audio/glossary/word-92aefb5391b41d6b.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "far": {
+      "spoken": "far",
+      "file": "/audio/glossary/word-ec643fc8cb5538c9.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "between": {
+      "spoken": "between",
+      "file": "/audio/glossary/word-6601321c612745f8.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "behind": {
+      "spoken": "behind",
+      "file": "/audio/glossary/word-eae3ad79c83b3107.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "in front of": {
+      "spoken": "in front of",
+      "file": "/audio/glossary/word-fab0cfb201d33107.mp3",
+      "duration": 2.208,
+      "bytes": 17900
+    },
+    "t-shirt": {
+      "spoken": "T-shirt",
+      "file": "/audio/glossary/word-5b59235bbd17ced9.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "shirt": {
+      "spoken": "shirt",
+      "file": "/audio/glossary/word-99b73f45e029d220.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "trousers": {
+      "spoken": "trousers",
+      "file": "/audio/glossary/word-b59337ad64d0be39.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "shoes": {
+      "spoken": "shoes",
+      "file": "/audio/glossary/word-8dc2635c6eb7302e.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "large": {
+      "spoken": "large",
+      "file": "/audio/glossary/word-000d56fac83ff9e6.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "size": {
+      "spoken": "size",
+      "file": "/audio/glossary/word-256e99372f7d0cc7.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "changing room": {
+      "spoken": "changing room",
+      "file": "/audio/glossary/word-d4771eecbfac2dce.mp3",
+      "duration": 2.352,
+      "bytes": 19052
+    },
+    "how much is it?": {
+      "spoken": "How much is it?",
+      "file": "/audio/glossary/word-732e78af81b6428f.mp3",
+      "duration": 2.376,
+      "bytes": 19244
+    },
+    "yesterday": {
+      "spoken": "yesterday",
+      "file": "/audio/glossary/word-a951063daf0fb452.mp3",
+      "duration": 2.16,
+      "bytes": 17516
+    },
+    "visited": {
+      "spoken": "visited",
+      "file": "/audio/glossary/word-6dedd25203919947.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "went": {
+      "spoken": "went",
+      "file": "/audio/glossary/word-1981b170dfcddecd.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "took a bus": {
+      "spoken": "took a bus",
+      "file": "/audio/glossary/word-1c1dc2a67dbfaf56.mp3",
+      "duration": 2.184,
+      "bytes": 17708
+    },
+    "met": {
+      "spoken": "met",
+      "file": "/audio/glossary/word-087326b4e1bdf4af.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "had lunch": {
+      "spoken": "had lunch",
+      "file": "/audio/glossary/word-34f8ea31e92b0806.mp3",
+      "duration": 2.16,
+      "bytes": 17516
+    },
+    "left": {
+      "spoken": "left",
+      "file": "/audio/glossary/word-3835455fb836d2f7.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "then": {
+      "spoken": "then",
+      "file": "/audio/glossary/word-35a1850a3f99416e.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "did you go…?": {
+      "spoken": "Did you go?",
+      "file": "/audio/glossary/word-578dc4ec5249c947.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "where were you?": {
+      "spoken": "Where were you?",
+      "file": "/audio/glossary/word-2d34d1a9252234c1.mp3",
+      "duration": 2.136,
+      "bytes": 17324
+    },
+    "i didn't…": {
+      "spoken": "I didn't",
+      "file": "/audio/glossary/word-9e53fc42eef5d9dd.mp3",
+      "duration": 2.136,
+      "bytes": 17324
+    },
+    "after all": {
+      "spoken": "after all",
+      "file": "/audio/glossary/word-e054a334d838157d.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "last night": {
+      "spoken": "last night",
+      "file": "/audio/glossary/word-ecd00deb1c9bdc22.mp3",
+      "duration": 2.28,
+      "bytes": 18476
+    },
+    "last weekend": {
+      "spoken": "last weekend",
+      "file": "/audio/glossary/word-f6168b6819d57301.mp3",
+      "duration": 2.424,
+      "bytes": 19628
+    },
+    "ago": {
+      "spoken": "ago",
+      "file": "/audio/glossary/word-37b9519e7298bd42.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "after that": {
+      "spoken": "after that",
+      "file": "/audio/glossary/word-4b456d870e4e038a.mp3",
+      "duration": 2.208,
+      "bytes": 17900
+    },
+    "finally": {
+      "spoken": "finally",
+      "file": "/audio/glossary/word-8ebcde66f458cbbf.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "was": {
+      "spoken": "was",
+      "file": "/audio/glossary/word-3b480432c64238a1.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "were": {
+      "spoken": "were",
+      "file": "/audio/glossary/word-c556e50fe80fe35b.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "had": {
+      "spoken": "had",
+      "file": "/audio/glossary/word-aecc4c8e09ca924b.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "saw": {
+      "spoken": "saw",
+      "file": "/audio/glossary/word-e232f737ce828533.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "ate": {
+      "spoken": "ate",
+      "file": "/audio/glossary/word-e8c258903c963f49.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "drank": {
+      "spoken": "drank",
+      "file": "/audio/glossary/word-00635f54d422be03.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "bought": {
+      "spoken": "bought",
+      "file": "/audio/glossary/word-f7c07f8199c43f10.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "came": {
+      "spoken": "came",
+      "file": "/audio/glossary/word-e49d979f354a32e0.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "got": {
+      "spoken": "got",
+      "file": "/audio/glossary/word-7ffa28b3298c91fe.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "made": {
+      "spoken": "made",
+      "file": "/audio/glossary/word-f924ab5ad7190567.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "called": {
+      "spoken": "called",
+      "file": "/audio/glossary/word-3b6defd133063c58.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "watched": {
+      "spoken": "watched",
+      "file": "/audio/glossary/word-412d516600254aae.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "walked": {
+      "spoken": "walked",
+      "file": "/audio/glossary/word-89ccbbc19dec79ad.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "played": {
+      "spoken": "played",
+      "file": "/audio/glossary/word-46d1cb1bab749450.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "missed": {
+      "spoken": "missed",
+      "file": "/audio/glossary/word-fafb1d081dc6e6bf.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "train": {
+      "spoken": "train",
+      "file": "/audio/glossary/word-093f33025dfc8327.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "journey": {
+      "spoken": "journey",
+      "file": "/audio/glossary/word-e880c0c09c702d3a.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "river": {
+      "spoken": "river",
+      "file": "/audio/glossary/word-b56c092d45621538.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "coast": {
+      "spoken": "coast",
+      "file": "/audio/glossary/word-70d50d3c6c43a403.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "town centre": {
+      "spoken": "town centre",
+      "file": "/audio/glossary/word-f9c31b4a38f84f1f.mp3",
+      "duration": 2.328,
+      "bytes": 18860
+    },
+    "grandmother": {
+      "spoken": "grandmother",
+      "file": "/audio/glossary/word-8c025ca9052964f5.mp3",
+      "duration": 2.208,
+      "bytes": 17900
+    },
+    "tired": {
+      "spoken": "tired",
+      "file": "/audio/glossary/word-b4104b31a41cddb9.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "happy": {
+      "spoken": "happy",
+      "file": "/audio/glossary/word-c6d17e7b1747d723.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "room": {
+      "spoken": "room",
+      "file": "/audio/glossary/word-e1dbf64c63157bfe.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "desk": {
+      "spoken": "desk",
+      "file": "/audio/glossary/word-f47bb6b2610ac3e3.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "window": {
+      "spoken": "window",
+      "file": "/audio/glossary/word-20b303b2d894244b.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "lamp": {
+      "spoken": "lamp",
+      "file": "/audio/glossary/word-a95a708ad0f191d8.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "under": {
+      "spoken": "under",
+      "file": "/audio/glossary/word-738ca218d303dd51.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "borrowed": {
+      "spoken": "borrowed",
+      "file": "/audio/glossary/word-30a452fb133388a7.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "still": {
+      "spoken": "still",
+      "file": "/audio/glossary/word-48331b604c932d9a.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "battery": {
+      "spoken": "battery",
+      "file": "/audio/glossary/word-187c544af4de05af.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "there was…": {
+      "spoken": "There was",
+      "file": "/audio/glossary/word-3e8cbd6fec3b2a63.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "there were…": {
+      "spoken": "There were",
+      "file": "/audio/glossary/word-74f3f2ad9b89c35c.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "what changed?": {
+      "spoken": "What changed?",
+      "file": "/audio/glossary/word-f7cfabebbbd7aaae.mp3",
+      "duration": 2.304,
+      "bytes": 18668
+    },
+    "maybe…": {
+      "spoken": "Maybe",
+      "file": "/audio/glossary/word-7279cd391f1166cf.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "house": {
+      "spoken": "house",
+      "file": "/audio/glossary/word-ff2222647d2722e9.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "flat": {
+      "spoken": "flat",
+      "file": "/audio/glossary/word-c54ecdde469052cb.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "living room": {
+      "spoken": "living room",
+      "file": "/audio/glossary/word-82e7dc55fb8c0cac.mp3",
+      "duration": 2.16,
+      "bytes": 17516
+    },
+    "bedroom": {
+      "spoken": "bedroom",
+      "file": "/audio/glossary/word-f1d74ce35d4fcd08.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "bathroom": {
+      "spoken": "bathroom",
+      "file": "/audio/glossary/word-bdd10285f0f537bd.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "hall": {
+      "spoken": "hall",
+      "file": "/audio/glossary/word-44e72f3a37a21bd0.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "stairs": {
+      "spoken": "stairs",
+      "file": "/audio/glossary/word-4c08acce787803cb.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "bed": {
+      "spoken": "bed",
+      "file": "/audio/glossary/word-c82a42a24fad84c9.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "sofa": {
+      "spoken": "sofa",
+      "file": "/audio/glossary/word-986ac87000199175.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "armchair": {
+      "spoken": "armchair",
+      "file": "/audio/glossary/word-d867f1c3f2351d07.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "shelf": {
+      "spoken": "shelf",
+      "file": "/audio/glossary/word-7b05f5dbbf502a60.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "wardrobe": {
+      "spoken": "wardrobe",
+      "file": "/audio/glossary/word-a49d6d3a2dda3cb7.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "carpet": {
+      "spoken": "carpet",
+      "file": "/audio/glossary/word-a5c7160ccbf28266.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "curtains": {
+      "spoken": "curtains",
+      "file": "/audio/glossary/word-884c1dc7b67949f6.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "mirror": {
+      "spoken": "mirror",
+      "file": "/audio/glossary/word-530178fbf4d0f08b.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "picture": {
+      "spoken": "picture",
+      "file": "/audio/glossary/word-58431e5971e47237.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "wall": {
+      "spoken": "wall",
+      "file": "/audio/glossary/word-ffb0dbbec1a21157.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "ceiling": {
+      "spoken": "ceiling",
+      "file": "/audio/glossary/word-a2f562b3a095d98f.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "fridge": {
+      "spoken": "fridge",
+      "file": "/audio/glossary/word-115f5ab6e0951a24.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "cooker": {
+      "spoken": "cooker",
+      "file": "/audio/glossary/word-a749f5291b759944.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "sink": {
+      "spoken": "sink",
+      "file": "/audio/glossary/word-ce427b8e7cebbee4.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "clock": {
+      "spoken": "clock",
+      "file": "/audio/glossary/word-313e759f3d2d3215.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "on": {
+      "spoken": "on",
+      "file": "/audio/glossary/word-4f62f04ff00d91ba.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "in": {
+      "spoken": "in",
+      "file": "/audio/glossary/word-4c9c51c767fbfe2e.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "above": {
+      "spoken": "above",
+      "file": "/audio/glossary/word-35ea37e855705334.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "below": {
+      "spoken": "below",
+      "file": "/audio/glossary/word-7af8827b74a4a020.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "shopping list": {
+      "spoken": "shopping list",
+      "file": "/audio/glossary/word-6627235f30d112d8.mp3",
+      "duration": 2.328,
+      "bytes": 18860
+    },
+    "bread": {
+      "spoken": "bread",
+      "file": "/audio/glossary/word-6c7d4994a6d65397.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "rice": {
+      "spoken": "rice",
+      "file": "/audio/glossary/word-f7e8b4c0cb1620f9.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "sugar": {
+      "spoken": "sugar",
+      "file": "/audio/glossary/word-73be9b6166bbcfe3.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "cupboard": {
+      "spoken": "cupboard",
+      "file": "/audio/glossary/word-5665175c00cd65f6.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "each": {
+      "spoken": "each",
+      "file": "/audio/glossary/word-cd5d3722298b02a8.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "expensive": {
+      "spoken": "expensive",
+      "file": "/audio/glossary/word-4a1f261a2acc1aba.mp3",
+      "duration": 2.256,
+      "bytes": 18284
+    },
+    "how many…?": {
+      "spoken": "How many?",
+      "file": "/audio/glossary/word-8242b064be85e46a.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "how much…?": {
+      "spoken": "How much?",
+      "file": "/audio/glossary/word-66f29556c171c646.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "we need some…": {
+      "spoken": "We need some",
+      "file": "/audio/glossary/word-a97f51347195406b.mp3",
+      "duration": 2.304,
+      "bytes": 18668
+    },
+    "we don't have any…": {
+      "spoken": "We don't have any",
+      "file": "/audio/glossary/word-dcb939c58f9e17ed.mp3",
+      "duration": 2.52,
+      "bytes": 20396
+    },
+    "apple": {
+      "spoken": "apple",
+      "file": "/audio/glossary/word-bbfad586df826174.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "banana": {
+      "spoken": "banana",
+      "file": "/audio/glossary/word-6cd716028b0d5073.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "orange": {
+      "spoken": "orange",
+      "file": "/audio/glossary/word-bbf31f8738f1d4ac.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "potato": {
+      "spoken": "potato",
+      "file": "/audio/glossary/word-f0b206bd720dae1c.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "tomato": {
+      "spoken": "tomato",
+      "file": "/audio/glossary/word-a6c141b00825b3c3.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "onion": {
+      "spoken": "onion",
+      "file": "/audio/glossary/word-3bbbff54549977b7.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "carrot": {
+      "spoken": "carrot",
+      "file": "/audio/glossary/word-972923e792562c32.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "egg": {
+      "spoken": "egg",
+      "file": "/audio/glossary/word-69d3510c1c4ec27b.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "cheese": {
+      "spoken": "cheese",
+      "file": "/audio/glossary/word-e78dcbd8495be418.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "butter": {
+      "spoken": "butter",
+      "file": "/audio/glossary/word-9ff0204ac690b5c7.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "yogurt": {
+      "spoken": "yogurt",
+      "file": "/audio/glossary/word-ea19af8bf35b327c.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "fish": {
+      "spoken": "fish",
+      "file": "/audio/glossary/word-fd6534c29c0fb79c.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "meat": {
+      "spoken": "meat",
+      "file": "/audio/glossary/word-058bb07de7978646.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "chicken": {
+      "spoken": "chicken",
+      "file": "/audio/glossary/word-670d7dbbbef6481d.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "pasta": {
+      "spoken": "pasta",
+      "file": "/audio/glossary/word-8a14dfbde70b352d.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "packet": {
+      "spoken": "packet",
+      "file": "/audio/glossary/word-59a2c4184073075f.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "loaf": {
+      "spoken": "loaf",
+      "file": "/audio/glossary/word-16e54180292bfa0a.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "kilogram": {
+      "spoken": "kilogram",
+      "file": "/audio/glossary/word-fcb32e14f4d8d945.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "litre": {
+      "spoken": "litre",
+      "file": "/audio/glossary/word-f30a1e7ae201304b.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "gram": {
+      "spoken": "gram",
+      "file": "/audio/glossary/word-389c3ff470474669.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "price": {
+      "spoken": "price",
+      "file": "/audio/glossary/word-45b42b9a8a84762c.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "cheap": {
+      "spoken": "cheap",
+      "file": "/audio/glossary/word-d9ed4b74cd67df06.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "full": {
+      "spoken": "full",
+      "file": "/audio/glossary/word-7975557fd2ed73a9.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "empty": {
+      "spoken": "empty",
+      "file": "/audio/glossary/word-328976cb90f22b66.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "basket": {
+      "spoken": "basket",
+      "file": "/audio/glossary/word-8a6a7e85583ee862.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "trolley": {
+      "spoken": "trolley",
+      "file": "/audio/glossary/word-c92b8a77b45dd4ef.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "day out": {
+      "spoken": "day out",
+      "file": "/audio/glossary/word-2f4f8bbc744b32f8.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "plan": {
+      "spoken": "plan",
+      "file": "/audio/glossary/word-bdb26456db1b0d34.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "museum": {
+      "spoken": "museum",
+      "file": "/audio/glossary/word-65e9283d8be43fda.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "boat trip": {
+      "spoken": "boat trip",
+      "file": "/audio/glossary/word-3a3cd7ec4d926e88.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "closed": {
+      "spoken": "closed",
+      "file": "/audio/glossary/word-4891998e06582db9.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "first": {
+      "spoken": "first",
+      "file": "/audio/glossary/word-2bbb5beb6c99079e.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "in the afternoon": {
+      "spoken": "in the afternoon",
+      "file": "/audio/glossary/word-7e329fb9a05cd9a3.mp3",
+      "duration": 2.4,
+      "bytes": 19436
+    },
+    "we're going to…": {
+      "spoken": "We're going to",
+      "file": "/audio/glossary/word-aa3050f1d53ba562.mp3",
+      "duration": 2.232,
+      "bytes": 18092
+    },
+    "what are you going to do?": {
+      "spoken": "What are you going to do?",
+      "file": "/audio/glossary/word-c55db9466cb85aaa.mp3",
+      "duration": 2.712,
+      "bytes": 21932
+    },
+    "it opens at…": {
+      "spoken": "It opens at",
+      "file": "/audio/glossary/word-bbef886bb38bb6f8.mp3",
+      "duration": 2.4,
+      "bytes": 19436
+    },
+    "we can't go because…": {
+      "spoken": "We can't go because",
+      "file": "/audio/glossary/word-50ee94a4c7f78c4f.mp3",
+      "duration": 2.808,
+      "bytes": 22700
+    },
+    "tomorrow": {
+      "spoken": "tomorrow",
+      "file": "/audio/glossary/word-0f914aa297a994ef.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "next week": {
+      "spoken": "next week",
+      "file": "/audio/glossary/word-3aa54ea49e28e25a.mp3",
+      "duration": 2.28,
+      "bytes": 18476
+    },
+    "saturday": {
+      "spoken": "Saturday",
+      "file": "/audio/glossary/word-07b654caefefe8df.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "sunday": {
+      "spoken": "Sunday",
+      "file": "/audio/glossary/word-8432d5380283cff1.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "evening": {
+      "spoken": "evening",
+      "file": "/audio/glossary/word-1f4a7eb2612e52da.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "meeting point": {
+      "spoken": "meeting point",
+      "file": "/audio/glossary/word-8ddbf72c379f0e3b.mp3",
+      "duration": 2.328,
+      "bytes": 18860
+    },
+    "timetable": {
+      "spoken": "timetable",
+      "file": "/audio/glossary/word-24bb7111c60bd03b.mp3",
+      "duration": 2.208,
+      "bytes": 17900
+    },
+    "opening hours": {
+      "spoken": "opening hours",
+      "file": "/audio/glossary/word-c50356d92b8cd0e3.mp3",
+      "duration": 2.472,
+      "bytes": 20012
+    },
+    "closing time": {
+      "spoken": "closing time",
+      "file": "/audio/glossary/word-197c5a53cf75cb45.mp3",
+      "duration": 2.352,
+      "bytes": 19052
+    },
+    "booking": {
+      "spoken": "booking",
+      "file": "/audio/glossary/word-28ad1c4429eabe15.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "return ticket": {
+      "spoken": "return ticket",
+      "file": "/audio/glossary/word-f78fde7a6bb8174c.mp3",
+      "duration": 2.4,
+      "bytes": 19436
+    },
+    "single ticket": {
+      "spoken": "single ticket",
+      "file": "/audio/glossary/word-0d0220ba1a73fb5e.mp3",
+      "duration": 2.352,
+      "bytes": 19052
+    },
+    "bus": {
+      "spoken": "bus",
+      "file": "/audio/glossary/word-f2178e7ba74b4336.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "on foot": {
+      "spoken": "on foot",
+      "file": "/audio/glossary/word-862e825a020a338d.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "by bus": {
+      "spoken": "by bus",
+      "file": "/audio/glossary/word-bbb89349be5ebb56.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "arrive": {
+      "spoken": "arrive",
+      "file": "/audio/glossary/word-8d98cf17c5f03829.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "leave": {
+      "spoken": "leave",
+      "file": "/audio/glossary/word-92764033902e9700.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "bring": {
+      "spoken": "bring",
+      "file": "/audio/glossary/word-a00f9cd4dffd226c.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "backpack": {
+      "spoken": "backpack",
+      "file": "/audio/glossary/word-96abcde1c4dd006d.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "picnic": {
+      "spoken": "picnic",
+      "file": "/audio/glossary/word-daf0e76beb719d43.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "weather forecast": {
+      "spoken": "weather forecast",
+      "file": "/audio/glossary/word-a5990bfed7d41e83.mp3",
+      "duration": 2.496,
+      "bytes": 20204
+    },
+    "change": {
+      "spoken": "change",
+      "file": "/audio/glossary/word-9a14e1a267faae2c.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "because": {
+      "spoken": "because",
+      "file": "/audio/glossary/word-513fd475b3023ae7.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "instead": {
+      "spoken": "instead",
+      "file": "/audio/glossary/word-de27b24a8c452f3c.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "practise": {
+      "spoken": "practise",
+      "file": "/audio/glossary/word-6763e62c1e10e78e.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "clearly": {
+      "spoken": "clearly",
+      "file": "/audio/glossary/word-6d1b8207eeedf241.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "dialogue": {
+      "spoken": "dialogue",
+      "file": "/audio/glossary/word-947d8ea9b88c5ddb.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "phrase": {
+      "spoken": "phrase",
+      "file": "/audio/glossary/word-d83e7ac85d6fa9b0.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "aloud": {
+      "spoken": "aloud",
+      "file": "/audio/glossary/word-b23fa2fe95608aad.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "repeat": {
+      "spoken": "repeat",
+      "file": "/audio/glossary/word-a2c8941c8f441cb7.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "word list": {
+      "spoken": "word list",
+      "file": "/audio/glossary/word-36b0aaf82b65c4c3.mp3",
+      "duration": 2.256,
+      "bytes": 18284
+    },
+    "every evening": {
+      "spoken": "every evening",
+      "file": "/audio/glossary/word-bf4e5e9143ccebec.mp3",
+      "duration": 2.304,
+      "bytes": 18668
+    },
+    "i want to learn…": {
+      "spoken": "I want to learn",
+      "file": "/audio/glossary/word-ce96d6fbba708186.mp3",
+      "duration": 2.4,
+      "bytes": 19436
+    },
+    "i need to practise…": {
+      "spoken": "I need to practise",
+      "file": "/audio/glossary/word-cf08d06853d57c37.mp3",
+      "duration": 2.64,
+      "bytes": 21356
+    },
+    "for five minutes": {
+      "spoken": "for five minutes",
+      "file": "/audio/glossary/word-1552e3bd840afb42.mp3",
+      "duration": 2.616,
+      "bytes": 21164
+    },
+    "can we practise together?": {
+      "spoken": "Can we practise together?",
+      "file": "/audio/glossary/word-e4109a61a939145f.mp3",
+      "duration": 2.832,
+      "bytes": 22892
+    },
+    "word": {
+      "spoken": "word",
+      "file": "/audio/glossary/word-659c9a0ef3ff4269.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "sentence": {
+      "spoken": "sentence",
+      "file": "/audio/glossary/word-e7fbf030d1c977bb.mp3",
+      "duration": 2.136,
+      "bytes": 17324
+    },
+    "question": {
+      "spoken": "question",
+      "file": "/audio/glossary/word-349b6385f690f81d.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "answer": {
+      "spoken": "answer",
+      "file": "/audio/glossary/word-7ea6498eaa4ba695.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "pronunciation": {
+      "spoken": "pronunciation",
+      "file": "/audio/glossary/word-a47e123a67e603e1.mp3",
+      "duration": 2.448,
+      "bytes": 19820
+    },
+    "vocabulary": {
+      "spoken": "vocabulary",
+      "file": "/audio/glossary/word-a256762491cd2a76.mp3",
+      "duration": 2.184,
+      "bytes": 17708
+    },
+    "grammar": {
+      "spoken": "grammar",
+      "file": "/audio/glossary/word-4568e1a0d53f7de0.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "meaning": {
+      "spoken": "meaning",
+      "file": "/audio/glossary/word-6a7f2019d6efb233.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "mistake": {
+      "spoken": "mistake",
+      "file": "/audio/glossary/word-b11628100c1ccf85.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "feedback": {
+      "spoken": "feedback",
+      "file": "/audio/glossary/word-c83278d64a27912d.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "correction": {
+      "spoken": "correction",
+      "file": "/audio/glossary/word-f897b138ca00ef36.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "goal": {
+      "spoken": "goal",
+      "file": "/audio/glossary/word-5c37d84ba1255b62.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "progress": {
+      "spoken": "progress",
+      "file": "/audio/glossary/word-676ed712d0a3a348.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "practice": {
+      "spoken": "practice",
+      "file": "/audio/glossary/word-33b014724731a8ab.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "lesson": {
+      "spoken": "lesson",
+      "file": "/audio/glossary/word-3365fa5d13a6e1ec.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "recording": {
+      "spoken": "recording",
+      "file": "/audio/glossary/word-7c651014c040aa26.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "message": {
+      "spoken": "message",
+      "file": "/audio/glossary/word-40fd6c54e1af9c22.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "notes": {
+      "spoken": "notes",
+      "file": "/audio/glossary/word-0b6d44f0e3a9af85.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "listening": {
+      "spoken": "listening",
+      "file": "/audio/glossary/word-7a1f11989ae56dc8.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "speaking": {
+      "spoken": "speaking",
+      "file": "/audio/glossary/word-1a88fe362c2fb083.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "writing": {
+      "spoken": "writing",
+      "file": "/audio/glossary/word-70ff2871c8b6bef0.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "understand": {
+      "spoken": "understand",
+      "file": "/audio/glossary/word-983f205651f08bfd.mp3",
+      "duration": 2.256,
+      "bytes": 18284
+    },
+    "remember": {
+      "spoken": "remember",
+      "file": "/audio/glossary/word-5cd70b21e658c527.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "forget": {
+      "spoken": "forget",
+      "file": "/audio/glossary/word-691d0fa36df83bdf.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "check": {
+      "spoken": "check",
+      "file": "/audio/glossary/word-dc25af160022fde3.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "improve": {
+      "spoken": "improve",
+      "file": "/audio/glossary/word-984b91006528d834.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "app": {
+      "spoken": "app",
+      "file": "/audio/glossary/word-8792377ec9b55c1d.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "experience": {
+      "spoken": "experience",
+      "file": "/audio/glossary/word-8724ff2486cd2e3c.mp3",
+      "duration": 2.376,
+      "bytes": 19244
+    },
+    "been to": {
+      "spoken": "been to",
+      "file": "/audio/glossary/word-e98d7ba69c444725.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "ever": {
+      "spoken": "ever",
+      "file": "/audio/glossary/word-97b38b4929b63877.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "tried": {
+      "spoken": "tried",
+      "file": "/audio/glossary/word-742d85a804930589.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "stayed": {
+      "spoken": "stayed",
+      "file": "/audio/glossary/word-2dbf2e97f7330612.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "skiing": {
+      "spoken": "skiing",
+      "file": "/audio/glossary/word-f665790c583036d3.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "last year": {
+      "spoken": "last year",
+      "file": "/audio/glossary/word-ac944b8bf6dc49d2.mp3",
+      "duration": 2.184,
+      "bytes": 17708
+    },
+    "have you ever…?": {
+      "spoken": "Have you ever?",
+      "file": "/audio/glossary/word-c5c27e68e0a80174.mp3",
+      "duration": 2.184,
+      "bytes": 17708
+    },
+    "i've never tried…": {
+      "spoken": "I've never tried",
+      "file": "/audio/glossary/word-5b2734be5db86d39.mp3",
+      "duration": 2.496,
+      "bytes": 20204
+    },
+    "when did you go?": {
+      "spoken": "When did you go?",
+      "file": "/audio/glossary/word-1929932da4c8f6ca.mp3",
+      "duration": 2.352,
+      "bytes": 19052
+    },
+    "what was it like?": {
+      "spoken": "What was it like?",
+      "file": "/audio/glossary/word-65ba698155c69f12.mp3",
+      "duration": 2.376,
+      "bytes": 19244
+    },
+    "travel": {
+      "spoken": "travel",
+      "file": "/audio/glossary/word-aadfbb8a1947a351.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "abroad": {
+      "spoken": "abroad",
+      "file": "/audio/glossary/word-c255c81558846564.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "trip": {
+      "spoken": "trip",
+      "file": "/audio/glossary/word-6ba6ae02d8d3249b.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "holiday": {
+      "spoken": "holiday",
+      "file": "/audio/glossary/word-93b9c8f10dafebcb.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "flight": {
+      "spoken": "flight",
+      "file": "/audio/glossary/word-67c78443a1fd76f1.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "airport": {
+      "spoken": "airport",
+      "file": "/audio/glossary/word-4ad6adfdc8c2e70b.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "plane": {
+      "spoken": "plane",
+      "file": "/audio/glossary/word-8a1ab50e25e90927.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "beach": {
+      "spoken": "beach",
+      "file": "/audio/glossary/word-fcfe1728f858570e.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "mountain": {
+      "spoken": "mountain",
+      "file": "/audio/glossary/word-f75c3922173bcd0e.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "sea": {
+      "spoken": "sea",
+      "file": "/audio/glossary/word-e42bbe7f46bdc82f.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "lake": {
+      "spoken": "lake",
+      "file": "/audio/glossary/word-0454b124aa8fa193.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "forest": {
+      "spoken": "forest",
+      "file": "/audio/glossary/word-545eccf583a94436.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "village": {
+      "spoken": "village",
+      "file": "/audio/glossary/word-accbcece32742012.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "capital": {
+      "spoken": "capital",
+      "file": "/audio/glossary/word-1ee45f2739615e8c.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "sightseeing": {
+      "spoken": "sightseeing",
+      "file": "/audio/glossary/word-376a75663f735857.mp3",
+      "duration": 2.232,
+      "bytes": 18092
+    },
+    "souvenir": {
+      "spoken": "souvenir",
+      "file": "/audio/glossary/word-bc503c9e3b0e96ee.mp3",
+      "duration": 2.136,
+      "bytes": 17324
+    },
+    "local food": {
+      "spoken": "local food",
+      "file": "/audio/glossary/word-4775c15227331325.mp3",
+      "duration": 2.328,
+      "bytes": 18860
+    },
+    "snowboarding": {
+      "spoken": "snowboarding",
+      "file": "/audio/glossary/word-01259ef4e1fbb6c1.mp3",
+      "duration": 2.304,
+      "bytes": 18668
+    },
+    "camping": {
+      "spoken": "camping",
+      "file": "/audio/glossary/word-700bc658887cfdab.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "hiking": {
+      "spoken": "hiking",
+      "file": "/audio/glossary/word-05aaedf7a98493cd.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "climbing": {
+      "spoken": "climbing",
+      "file": "/audio/glossary/word-42e4d5722ed4b70d.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "rode": {
+      "spoken": "rode",
+      "file": "/audio/glossary/word-9696757224301298.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "flown": {
+      "spoken": "flown",
+      "file": "/audio/glossary/word-29930f02d99d488f.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "seen": {
+      "spoken": "seen",
+      "file": "/audio/glossary/word-7b98063006b5ad8d.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "eaten": {
+      "spoken": "eaten",
+      "file": "/audio/glossary/word-0d642b02822bf27d.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "beautiful": {
+      "spoken": "beautiful",
+      "file": "/audio/glossary/word-11772149387b9560.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "exciting": {
+      "spoken": "exciting",
+      "file": "/audio/glossary/word-bc4108d72ccf87ab.mp3",
+      "duration": 2.184,
+      "bytes": 17708
+    },
+    "unusual": {
+      "spoken": "unusual",
+      "file": "/audio/glossary/word-d614b245c0795312.mp3",
+      "duration": 2.184,
+      "bytes": 17708
+    },
+    "menu": {
+      "spoken": "menu",
+      "file": "/audio/glossary/word-4170de40462f5355.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "cheese sandwich": {
+      "spoken": "cheese sandwich",
+      "file": "/audio/glossary/word-2f8d7ffccbf02280.mp3",
+      "duration": 2.544,
+      "bytes": 20588
+    },
+    "vegetable soup": {
+      "spoken": "vegetable soup",
+      "file": "/audio/glossary/word-7062f70e893d1152.mp3",
+      "duration": 2.376,
+      "bytes": 19244
+    },
+    "vegetarian": {
+      "spoken": "vegetarian",
+      "file": "/audio/glossary/word-ba2f11469392ae61.mp3",
+      "duration": 2.28,
+      "bytes": 18476
+    },
+    "bus stop": {
+      "spoken": "bus stop",
+      "file": "/audio/glossary/word-4cae03850955cf98.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "leaves": {
+      "spoken": "leaves",
+      "file": "/audio/glossary/word-c99f38071d1755b4.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "cancelled": {
+      "spoken": "cancelled",
+      "file": "/audio/glossary/word-507f00b7f882bce6.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "quarter past three": {
+      "spoken": "quarter past three",
+      "file": "/audio/glossary/word-4050fc31b14d529a.mp3",
+      "duration": 2.736,
+      "bytes": 22124
+    },
+    "could i have…?": {
+      "spoken": "Could I have?",
+      "file": "/audio/glossary/word-34338d05ac7c5598.mp3",
+      "duration": 2.16,
+      "bytes": 17516
+    },
+    "is there a vegetarian option?": {
+      "spoken": "Is there a vegetarian option?",
+      "file": "/audio/glossary/word-c8ff0cb33b644767.mp3",
+      "duration": 3.192,
+      "bytes": 25772
+    },
+    "what time does it leave?": {
+      "spoken": "What time does it leave?",
+      "file": "/audio/glossary/word-779ffe1e1a308185.mp3",
+      "duration": 2.76,
+      "bytes": 22316
+    },
+    "the plan has changed.": {
+      "spoken": "The plan has changed",
+      "file": "/audio/glossary/word-6bb0a703160f4a26.mp3",
+      "duration": 2.784,
+      "bytes": 22508
+    },
+    "sandwich": {
+      "spoken": "sandwich",
+      "file": "/audio/glossary/word-2c6e5ddbb18017da.mp3",
+      "duration": 2.184,
+      "bytes": 17708
+    },
+    "salad": {
+      "spoken": "salad",
+      "file": "/audio/glossary/word-a9077843b1e35b83.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "beef": {
+      "spoken": "beef",
+      "file": "/audio/glossary/word-3afdee0fda194d29.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "vegetables": {
+      "spoken": "vegetables",
+      "file": "/audio/glossary/word-f919d3d527466d2d.mp3",
+      "duration": 2.16,
+      "bytes": 17516
+    },
+    "still water": {
+      "spoken": "still water",
+      "file": "/audio/glossary/word-4a63e2e16366988b.mp3",
+      "duration": 2.352,
+      "bytes": 19052
+    },
+    "sparkling water": {
+      "spoken": "sparkling water",
+      "file": "/audio/glossary/word-75abc7b642021fb6.mp3",
+      "duration": 2.616,
+      "bytes": 21164
+    },
+    "allergy": {
+      "spoken": "allergy",
+      "file": "/audio/glossary/word-6d48d025f8f99dd1.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "nuts": {
+      "spoken": "nuts",
+      "file": "/audio/glossary/word-3879300dbc7485f7.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "cash": {
+      "spoken": "cash",
+      "file": "/audio/glossary/word-72c4f80a609092d9.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "card": {
+      "spoken": "card",
+      "file": "/audio/glossary/word-a11e454a6f7dd717.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "passenger": {
+      "spoken": "passenger",
+      "file": "/audio/glossary/word-4628d99c9fcbc678.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "platform": {
+      "spoken": "platform",
+      "file": "/audio/glossary/word-cef4a3e39b5abb0e.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "departure": {
+      "spoken": "departure",
+      "file": "/audio/glossary/word-c5a501d128602334.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "arrival": {
+      "spoken": "arrival",
+      "file": "/audio/glossary/word-28e9c2b9841ef68a.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "delayed": {
+      "spoken": "delayed",
+      "file": "/audio/glossary/word-7a5808fa1cbf48ab.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "next": {
+      "spoken": "next",
+      "file": "/audio/glossary/word-a30fc29da4dd0602.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "last bus": {
+      "spoken": "last bus",
+      "file": "/audio/glossary/word-f9d17be11a24c47d.mp3",
+      "duration": 2.28,
+      "bytes": 18476
+    },
+    "destination": {
+      "spoken": "destination",
+      "file": "/audio/glossary/word-0f69a2d9622e53a0.mp3",
+      "duration": 2.28,
+      "bytes": 18476
+    },
+    "single fare": {
+      "spoken": "single fare",
+      "file": "/audio/glossary/word-aad708f23731f2d9.mp3",
+      "duration": 2.328,
+      "bytes": 18860
+    },
+    "get on": {
+      "spoken": "get on",
+      "file": "/audio/glossary/word-c63fd33613c34f00.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "get off": {
+      "spoken": "get off",
+      "file": "/audio/glossary/word-49321b3bbc0a7587.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "organiser": {
+      "spoken": "organiser",
+      "file": "/audio/glossary/word-bf9405385cbc525f.mp3",
+      "duration": 2.184,
+      "bytes": 17708
+    },
+    "visitor": {
+      "spoken": "visitor",
+      "file": "/audio/glossary/word-e7a5c8dc53420ca7.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "introduce": {
+      "spoken": "introduce",
+      "file": "/audio/glossary/word-92850b354278febd.mp3",
+      "duration": 2.256,
+      "bytes": 18284
+    },
+    "label": {
+      "spoken": "label",
+      "file": "/audio/glossary/word-bbb685eab2782c1d.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "scarf": {
+      "spoken": "scarf",
+      "file": "/audio/glossary/word-12d6f20441b0ded1.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "assistant": {
+      "spoken": "assistant",
+      "file": "/audio/glossary/word-5a9c45c06030f79c.mp3",
+      "duration": 2.136,
+      "bytes": 17324
+    },
+    "comfortable": {
+      "spoken": "comfortable",
+      "file": "/audio/glossary/word-e648f44742b5dd21.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "curious": {
+      "spoken": "curious",
+      "file": "/audio/glossary/word-1b05f971e75d91c8.mp3",
+      "duration": 2.184,
+      "bytes": 17708
+    },
+    "gate": {
+      "spoken": "gate",
+      "file": "/audio/glossary/word-cf70ee470f1a21de.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "roof": {
+      "spoken": "roof",
+      "file": "/audio/glossary/word-5ab0fe015c34c267.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "seat": {
+      "spoken": "seat",
+      "file": "/audio/glossary/word-a228e6b2ef1740a9.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "probably": {
+      "spoken": "probably",
+      "file": "/audio/glossary/word-1f446e709fd9747b.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "jumper": {
+      "spoken": "jumper",
+      "file": "/audio/glossary/word-af56d4d99934b2de.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "season": {
+      "spoken": "season",
+      "file": "/audio/glossary/word-2c063859a2229069.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "stage": {
+      "spoken": "stage",
+      "file": "/audio/glossary/word-e50d03250e61aab8.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "audience": {
+      "spoken": "audience",
+      "file": "/audio/glossary/word-9698c7f01341d79d.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "invitation": {
+      "spoken": "invitation",
+      "file": "/audio/glossary/word-1f8709239d71feff.mp3",
+      "duration": 2.232,
+      "bytes": 18092
+    },
+    "underground": {
+      "spoken": "underground",
+      "file": "/audio/glossary/word-69ae07b96fc7dde1.mp3",
+      "duration": 2.16,
+      "bytes": 17516
+    },
+    "point": {
+      "spoken": "point",
+      "file": "/audio/glossary/word-e9535cf0f5b952c3.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "crew": {
+      "spoken": "crew",
+      "file": "/audio/glossary/word-6799b362b32548ad.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "surface": {
+      "spoken": "surface",
+      "file": "/audio/glossary/word-13ce3f300ae37c73.mp3",
+      "duration": 2.136,
+      "bytes": 17324
+    },
+    "essential": {
+      "spoken": "essential",
+      "file": "/audio/glossary/word-231653edb32c796d.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "fold": {
+      "spoken": "fold",
+      "file": "/audio/glossary/word-31ae29948b679985.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "volunteer": {
+      "spoken": "volunteer",
+      "file": "/audio/glossary/word-ea56cf041557c8d4.mp3",
+      "duration": 2.136,
+      "bytes": 17324
+    },
+    "grain": {
+      "spoken": "grain",
+      "file": "/audio/glossary/word-17a1abe12d63cc56.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "kit": {
+      "spoken": "kit",
+      "file": "/audio/glossary/word-1c7e26664ab35c60.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "geyser": {
+      "spoken": "geyser",
+      "file": "/audio/glossary/word-1ea79e9f32b7522c.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "eruption": {
+      "spoken": "eruption",
+      "file": "/audio/glossary/word-c07261275e223cd1.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "prediction": {
+      "spoken": "prediction",
+      "file": "/audio/glossary/word-ee7b83cc5359be21.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "flashcard": {
+      "spoken": "flashcard",
+      "file": "/audio/glossary/word-ad0653d4eb1e65d0.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "review": {
+      "spoken": "review",
+      "file": "/audio/glossary/word-2c12b33e2a14c161.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "gap": {
+      "spoken": "gap",
+      "file": "/audio/glossary/word-e6680abc87b4ed8c.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "trader": {
+      "spoken": "trader",
+      "file": "/audio/glossary/word-838c19ac74380e65.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "postcard": {
+      "spoken": "postcard",
+      "file": "/audio/glossary/word-8c7b3245cd1832bf.mp3",
+      "duration": 2.136,
+      "bytes": 17324
+    },
+    "guide": {
+      "spoken": "guide",
+      "file": "/audio/glossary/word-6adfaf43e21320bf.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "stall": {
+      "spoken": "stall",
+      "file": "/audio/glossary/word-7ca985be63b9b56d.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    },
+    "exchange": {
+      "spoken": "exchange",
+      "file": "/audio/glossary/word-d6ec824d96de102a.mp3",
+      "duration": 2.112,
+      "bytes": 17132
+    }
+  }
+}

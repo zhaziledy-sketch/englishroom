@@ -1,0 +1,4277 @@
+[
+  {
+    "lessonId": "course-01",
+    "entries": [
+      [
+        "student",
+        "a person who studies",
+        "студент; учащийся",
+        "Dana is a new student.",
+        "студент; білім алушы"
+      ],
+      [
+        "partner",
+        "a person you do an activity with",
+        "партнёр по заданию",
+        "Ask your partner a question.",
+        "тапсырмадағы серіктес"
+      ],
+      [
+        "class",
+        "a lesson or a group of learners",
+        "занятие; учебная группа",
+        "Our English class starts at four.",
+        "сабақ; оқу тобы"
+      ],
+      [
+        "city",
+        "a large town",
+        "город",
+        "Almaty is a city in Kazakhstan.",
+        "қала"
+      ],
+      [
+        "country",
+        "a place with its own government",
+        "страна",
+        "Kazakhstan is my home country.",
+        "ел; мемлекет"
+      ],
+      [
+        "introduce yourself",
+        "tell someone your name and a little about you",
+        "представиться",
+        "Please introduce yourself to the group.",
+        "өзіңді таныстыру"
+      ],
+      [
+        "together",
+        "with another person or other people",
+        "вместе",
+        "We study English together.",
+        "бірге"
+      ],
+      [
+        "spell",
+        "say or write the letters of a word in order",
+        "произносить или писать по буквам",
+        "Can you spell your name?",
+        "әріптеп айту немесе жазу"
+      ],
+      [
+        "What's your name?",
+        "ask someone to tell you their name",
+        "Как тебя / вас зовут?",
+        "Hello! What's your name?",
+        "Атың кім? / Атыңыз кім?"
+      ],
+      [
+        "I'm from…",
+        "say your home city or country",
+        "Я из…",
+        "I'm from Astana.",
+        "Мен … қаласынанмын / еліненмін."
+      ],
+      [
+        "Nice to meet you.",
+        "a friendly greeting when meeting someone for the first time",
+        "Приятно познакомиться.",
+        "I'm Omar. Nice to meet you.",
+        "Танысқаныма қуаныштымын."
+      ],
+      [
+        "Sorry, again, please?",
+        "politely ask someone to say something again",
+        "Извините, повторите, пожалуйста.",
+        "Sorry, again, please? Is your name Mira?",
+        "Кешіріңіз, тағы бір рет қайталаңызшы."
+      ],
+      [
+        "first name",
+        "your personal name",
+        "имя",
+        "My first name is Dana.",
+        "есім; аты"
+      ],
+      [
+        "surname",
+        "the family name you share with relatives",
+        "фамилия",
+        "My surname is Smith.",
+        "тегі"
+      ],
+      [
+        "nationality",
+        "belonging to a particular country",
+        "гражданство; национальная принадлежность",
+        "What is your nationality?",
+        "азаматтығы; ұлттық тиесілігі"
+      ],
+      [
+        "language",
+        "words people use to communicate",
+        "язык",
+        "English is an international language.",
+        "тіл"
+      ],
+      [
+        "address",
+        "the place where you live",
+        "адрес",
+        "What is your address?",
+        "мекенжай"
+      ],
+      [
+        "email address",
+        "the address for your online messages",
+        "адрес электронной почты",
+        "Please write your email address.",
+        "электрондық пошта мекенжайы"
+      ],
+      [
+        "number",
+        "a sign or word for an amount",
+        "число; номер",
+        "What is your phone number?",
+        "сан; нөмір"
+      ],
+      [
+        "friend",
+        "someone you know and like",
+        "друг; подруга",
+        "Omar is my friend.",
+        "дос"
+      ],
+      [
+        "classmate",
+        "a person in the same class as you",
+        "одноклассник; одногруппник",
+        "Mira is my classmate.",
+        "сыныптас; топтас"
+      ],
+      [
+        "neighbour",
+        "a person who lives near you",
+        "сосед; соседка",
+        "My neighbour is a teacher.",
+        "көрші"
+      ],
+      [
+        "family",
+        "people related to each other",
+        "семья",
+        "My family lives in Astana.",
+        "отбасы"
+      ],
+      [
+        "mother",
+        "your female parent",
+        "мать; мама",
+        "My mother speaks English.",
+        "ана"
+      ],
+      [
+        "father",
+        "your male parent",
+        "отец; папа",
+        "My father is from Almaty.",
+        "әке"
+      ],
+      [
+        "sister",
+        "a girl or woman with the same parents as you",
+        "сестра",
+        "My sister is a student.",
+        "әпке; сіңлі; қарындас"
+      ],
+      [
+        "brother",
+        "a boy or man with the same parents as you",
+        "брат",
+        "My brother is twenty.",
+        "аға; іні"
+      ],
+      [
+        "parents",
+        "your mother and father",
+        "родители",
+        "My parents live here.",
+        "ата-ана"
+      ],
+      [
+        "husband",
+        "the man someone is married to",
+        "муж",
+        "Her husband is a cook.",
+        "күйеу; жұбай"
+      ],
+      [
+        "wife",
+        "the woman someone is married to",
+        "жена",
+        "His wife is a teacher.",
+        "әйел; жұбай"
+      ],
+      [
+        "child",
+        "a young person",
+        "ребёнок",
+        "They have one child.",
+        "бала"
+      ],
+      [
+        "adult",
+        "a person who is fully grown",
+        "взрослый",
+        "This class is for adults.",
+        "ересек адам"
+      ],
+      [
+        "age",
+        "how many years someone has lived",
+        "возраст",
+        "What is your age?",
+        "жас"
+      ],
+      [
+        "married",
+        "having a husband or wife",
+        "женатый; замужняя",
+        "I am married.",
+        "үйленген; тұрмысқа шыққан"
+      ],
+      [
+        "single",
+        "not married",
+        "неженатый; незамужняя",
+        "My brother is single.",
+        "үйленбеген; тұрмысқа шықпаған"
+      ],
+      [
+        "friendly",
+        "kind and pleasant to other people",
+        "дружелюбный",
+        "Our teacher is friendly.",
+        "ақжарқын; жылы жүзді"
+      ],
+      [
+        "shy",
+        "nervous about meeting or speaking to people",
+        "застенчивый",
+        "I'm shy in a new group.",
+        "ұялшақ"
+      ],
+      [
+        "hello",
+        "a greeting when you meet someone",
+        "здравствуйте; привет",
+        "Hello, my name is Mira.",
+        "сәлем; сәлеметсіз бе"
+      ],
+      [
+        "goodbye",
+        "a word used when leaving",
+        "до свидания",
+        "Goodbye! See you tomorrow.",
+        "сау болыңыз"
+      ],
+      [
+        "How are you?",
+        "ask about someone's health or feelings",
+        "Как дела?",
+        "Hello, Dana. How are you?",
+        "Қалың қалай? / Қалыңыз қалай?"
+      ]
+    ]
+  },
+  {
+    "lessonId": "course-02",
+    "entries": [
+      [
+        "bag",
+        "something you use to carry your things",
+        "сумка",
+        "My bag is small and blue.",
+        "сөмке"
+      ],
+      [
+        "notebook",
+        "a book with pages for writing notes",
+        "тетрадь; блокнот",
+        "My name is on the notebook.",
+        "дәптер; қойын дәптер"
+      ],
+      [
+        "pencil",
+        "a thin tool for writing or drawing",
+        "карандаш",
+        "There is a pencil in my bag.",
+        "қарындаш"
+      ],
+      [
+        "keys",
+        "small metal objects used to open locks",
+        "ключи",
+        "These are my keys.",
+        "кілттер"
+      ],
+      [
+        "phone",
+        "a device for calls and messages",
+        "телефон",
+        "My phone is at home.",
+        "телефон"
+      ],
+      [
+        "chair",
+        "a seat for one person",
+        "стул",
+        "The bag is on a chair.",
+        "орындық"
+      ],
+      [
+        "classroom",
+        "a room where people have lessons",
+        "аудитория; классная комната",
+        "We are in the classroom.",
+        "сынып; аудитория"
+      ],
+      [
+        "small",
+        "not big",
+        "маленький",
+        "I have a small green bag.",
+        "кішкентай"
+      ],
+      [
+        "What is it?",
+        "ask for the name of a thing",
+        "Что это?",
+        "What is it? Is it a notebook?",
+        "Бұл не?"
+      ],
+      [
+        "Is this your…?",
+        "ask if a nearby thing belongs to someone",
+        "Это твой / ваш…?",
+        "Is this your black bag?",
+        "Бұл сенің / сіздің … ма?"
+      ],
+      [
+        "These are my…",
+        "say that several nearby things belong to you",
+        "Это мои…",
+        "These are my books.",
+        "Бұлар — менің …"
+      ],
+      [
+        "Please open your book.",
+        "politely ask someone to open a book",
+        "Пожалуйста, откройте книгу.",
+        "Please open your book at page ten.",
+        "Кітабыңызды ашыңызшы."
+      ],
+      [
+        "book",
+        "pages joined together for reading",
+        "книга",
+        "Please put your book here.",
+        "кітап"
+      ],
+      [
+        "pen",
+        "a tool that writes with ink",
+        "ручка",
+        "This is my black pen.",
+        "қалам"
+      ],
+      [
+        "eraser",
+        "a small object that removes pencil marks",
+        "ластик",
+        "Do you have an eraser?",
+        "өшіргіш"
+      ],
+      [
+        "ruler",
+        "a tool for measuring length",
+        "линейка",
+        "My ruler is in my bag.",
+        "сызғыш"
+      ],
+      [
+        "pencil case",
+        "a small bag for pens and pencils",
+        "пенал",
+        "The pencil case is red.",
+        "қаламсауыт"
+      ],
+      [
+        "wallet",
+        "a small case for money and cards",
+        "бумажник; кошелёк",
+        "My wallet is in my bag.",
+        "әмиян"
+      ],
+      [
+        "purse",
+        "a small container for money; British use",
+        "кошелёк (обычно женский)",
+        "Her purse is blue.",
+        "шағын әмиян"
+      ],
+      [
+        "watch",
+        "a small clock worn on the wrist",
+        "наручные часы",
+        "Is this your watch?",
+        "қолсағат"
+      ],
+      [
+        "umbrella",
+        "an object that keeps rain off you",
+        "зонт",
+        "Take your umbrella today.",
+        "қолшатыр"
+      ],
+      [
+        "laptop",
+        "a computer you can carry",
+        "ноутбук",
+        "My laptop is on the desk.",
+        "ноутбук"
+      ],
+      [
+        "headphones",
+        "a device worn over your ears for listening",
+        "наушники",
+        "These headphones are new.",
+        "құлаққап"
+      ],
+      [
+        "charger",
+        "a device that gives a battery power",
+        "зарядное устройство",
+        "Where is my phone charger?",
+        "қуаттағыш"
+      ],
+      [
+        "glasses",
+        "lenses worn to help you see",
+        "очки",
+        "My glasses are in the case.",
+        "көзілдірік"
+      ],
+      [
+        "bottle",
+        "a container for liquids",
+        "бутылка",
+        "This water bottle is mine.",
+        "бөтелке"
+      ],
+      [
+        "door",
+        "a moving part used to enter a room",
+        "дверь",
+        "Please close the door.",
+        "есік"
+      ],
+      [
+        "table",
+        "furniture with a flat top and legs",
+        "стол",
+        "The keys are on the table.",
+        "үстел"
+      ],
+      [
+        "board",
+        "a surface used for writing in class",
+        "доска",
+        "Look at the board.",
+        "тақта"
+      ],
+      [
+        "page",
+        "one side of a sheet in a book",
+        "страница",
+        "Open your book at page six.",
+        "бет"
+      ],
+      [
+        "colour",
+        "the appearance of red, blue or other shades",
+        "цвет",
+        "What colour is your bag?",
+        "түс"
+      ],
+      [
+        "red",
+        "the colour of a ripe tomato",
+        "красный",
+        "This notebook is red.",
+        "қызыл"
+      ],
+      [
+        "blue",
+        "the colour of a clear daytime sky",
+        "синий; голубой",
+        "I have a blue pencil case.",
+        "көк"
+      ],
+      [
+        "green",
+        "the colour of grass",
+        "зелёный",
+        "My bag is green.",
+        "жасыл"
+      ],
+      [
+        "black",
+        "the darkest colour",
+        "чёрный",
+        "These are black headphones.",
+        "қара"
+      ],
+      [
+        "white",
+        "the colour of milk",
+        "белый",
+        "My phone is white.",
+        "ақ"
+      ],
+      [
+        "big",
+        "large in size",
+        "большой",
+        "This is a big classroom.",
+        "үлкен"
+      ],
+      [
+        "new",
+        "recently made or bought",
+        "новый",
+        "Is this your new laptop?",
+        "жаңа"
+      ],
+      [
+        "old",
+        "not new; used for a long time",
+        "старый",
+        "My old bag is at home.",
+        "ескі"
+      ],
+      [
+        "Whose is this?",
+        "ask who something belongs to",
+        "Чьё это?",
+        "Whose is this? Is it your notebook?",
+        "Бұл кімдікі?"
+      ]
+    ]
+  },
+  {
+    "lessonId": "course-03",
+    "entries": [
+      [
+        "reservation",
+        "an arrangement to keep a room or place for you",
+        "бронь; бронирование",
+        "I have a reservation for two nights.",
+        "алдын ала брондау; бронь"
+      ],
+      [
+        "receptionist",
+        "a person who welcomes guests at a hotel or office",
+        "администратор на стойке регистрации",
+        "The receptionist gives me my room number.",
+        "қонақүйдің қабылдау бөлімінің қызметкері"
+      ],
+      [
+        "room number",
+        "the number that identifies a room",
+        "номер комнаты",
+        "My room number is twelve.",
+        "бөлме нөмірі"
+      ],
+      [
+        "check in",
+        "tell a hotel you have arrived and get your room",
+        "зарегистрироваться в отеле",
+        "We check in at three o'clock.",
+        "қонақүйге тіркелу"
+      ],
+      [
+        "order",
+        "ask for food or a drink in a café",
+        "заказывать",
+        "I want to order a coffee.",
+        "тапсырыс беру"
+      ],
+      [
+        "milk",
+        "a white drink often added to tea or coffee",
+        "молоко",
+        "I'd like tea with milk.",
+        "сүт"
+      ],
+      [
+        "black coffee",
+        "coffee without milk",
+        "чёрный кофе",
+        "A black coffee, please.",
+        "сүтсіз кофе"
+      ],
+      [
+        "pound",
+        "the main unit of money in the UK",
+        "фунт стерлингов",
+        "The tea costs two pounds.",
+        "фунт стерлинг"
+      ],
+      [
+        "I have a reservation.",
+        "tell a hotel that you have booked a room",
+        "У меня забронирован номер.",
+        "Hello. I have a reservation. My name is Sara.",
+        "Мен бөлме брондаған едім."
+      ],
+      [
+        "Can I have…?",
+        "politely ask for something",
+        "Можно мне…?",
+        "Can I have a tea, please?",
+        "Маған … бересіз бе?"
+      ],
+      [
+        "To take away, please.",
+        "say you want to take your food or drink with you",
+        "С собой, пожалуйста.",
+        "A coffee to take away, please.",
+        "Өзіммен алып кетемін."
+      ],
+      [
+        "Can you repeat that?",
+        "ask someone to say the information again",
+        "Можете повторить?",
+        "Sorry, can you repeat that? Is it room twenty?",
+        "Қайталап айтасыз ба?"
+      ],
+      [
+        "hotel",
+        "a place where travellers pay to stay",
+        "отель; гостиница",
+        "Our hotel is near the station.",
+        "қонақүй"
+      ],
+      [
+        "reception",
+        "the place where hotel guests are welcomed",
+        "стойка регистрации",
+        "Please ask at reception.",
+        "қабылдау бөлімі"
+      ],
+      [
+        "passport",
+        "an official document for international travel",
+        "паспорт",
+        "Here is my passport.",
+        "төлқұжат"
+      ],
+      [
+        "guest",
+        "someone staying at a hotel",
+        "гость; постоялец",
+        "The guest needs a room.",
+        "қонақ"
+      ],
+      [
+        "single room",
+        "a hotel room for one person",
+        "одноместный номер",
+        "I'd like a single room.",
+        "бір адамдық бөлме"
+      ],
+      [
+        "double room",
+        "a room for two people with one double bed",
+        "двухместный номер с одной большой кроватью",
+        "We have a double room.",
+        "екі адамға арналған, бір үлкен төсегі бар бөлме"
+      ],
+      [
+        "twin room",
+        "a room with two separate single beds",
+        "номер с двумя отдельными кроватями",
+        "Can we book a twin room?",
+        "екі бөлек төсегі бар бөлме"
+      ],
+      [
+        "night",
+        "the time when it is dark outside",
+        "ночь",
+        "I'm staying for two nights.",
+        "түн"
+      ],
+      [
+        "breakfast",
+        "the first meal of the day",
+        "завтрак",
+        "Is breakfast included?",
+        "таңғы ас"
+      ],
+      [
+        "included",
+        "provided as part of the price",
+        "включённый в стоимость",
+        "Breakfast is included in the price.",
+        "бағасына кіретін"
+      ],
+      [
+        "lift",
+        "a machine carrying people between floors; British use",
+        "лифт",
+        "The lift is next to reception.",
+        "лифт"
+      ],
+      [
+        "floor",
+        "a level in a building",
+        "этаж",
+        "My room is on the second floor.",
+        "қабат"
+      ],
+      [
+        "key card",
+        "a card used to open a hotel room",
+        "карта-ключ",
+        "Here is your key card.",
+        "кілт-карта"
+      ],
+      [
+        "check out",
+        "leave a hotel and complete payment",
+        "выписываться из отеля",
+        "We check out at eleven.",
+        "қонақүйден шығуды рәсімдеу"
+      ],
+      [
+        "café",
+        "a small place selling drinks and light meals",
+        "кафе",
+        "Let's meet at the café.",
+        "кафе"
+      ],
+      [
+        "customer",
+        "someone buying goods or services",
+        "клиент; покупатель",
+        "The customer orders tea.",
+        "тұтынушы; сатып алушы"
+      ],
+      [
+        "barista",
+        "a person who prepares coffee in a café",
+        "бариста",
+        "The barista makes my coffee.",
+        "бариста"
+      ],
+      [
+        "tea",
+        "a drink made with tea leaves",
+        "чай",
+        "A tea with milk, please.",
+        "шай"
+      ],
+      [
+        "coffee",
+        "a drink made from roasted coffee beans",
+        "кофе",
+        "I'd like a coffee.",
+        "кофе"
+      ],
+      [
+        "water",
+        "the clear liquid people drink",
+        "вода",
+        "Can I have some water?",
+        "су"
+      ],
+      [
+        "juice",
+        "a drink made from fruit or vegetables",
+        "сок",
+        "An orange juice, please.",
+        "шырын"
+      ],
+      [
+        "cup",
+        "a small container for a hot drink",
+        "чашка",
+        "This cup is hot.",
+        "кесе; шыныаяқ"
+      ],
+      [
+        "glass",
+        "a container usually used for cold drinks",
+        "стакан",
+        "A glass of water, please.",
+        "стақан"
+      ],
+      [
+        "hot",
+        "having a high temperature",
+        "горячий",
+        "Be careful. The tea is hot.",
+        "ыстық"
+      ],
+      [
+        "cold",
+        "having a low temperature",
+        "холодный",
+        "I'd like a cold drink.",
+        "суық"
+      ],
+      [
+        "bill",
+        "a list of what you must pay for",
+        "счёт",
+        "Can I have the bill, please?",
+        "есепшот"
+      ],
+      [
+        "receipt",
+        "a paper or digital record of payment",
+        "чек",
+        "Can I have a receipt, please?",
+        "түбіртек"
+      ],
+      [
+        "have it here",
+        "eat or drink your order in the café",
+        "есть или пить здесь (в кафе)",
+        "I'll have it here, please.",
+        "осында ішіп-жеу"
+      ]
+    ]
+  },
+  {
+    "lessonId": "course-04",
+    "entries": [
+      [
+        "job",
+        "the work a person does to earn money",
+        "работа; профессия",
+        "Ben likes his job.",
+        "жұмыс; мамандық"
+      ],
+      [
+        "teacher",
+        "a person who helps others learn",
+        "учитель; преподаватель",
+        "My sister is a teacher.",
+        "мұғалім; оқытушы"
+      ],
+      [
+        "nurse",
+        "a person trained to care for people who are ill",
+        "медсестра; медбрат",
+        "Maya is a nurse.",
+        "мейіргер"
+      ],
+      [
+        "cook",
+        "a person who prepares food as a job",
+        "повар",
+        "Eli is a cook in a restaurant.",
+        "аспаз"
+      ],
+      [
+        "waiter",
+        "a man who serves food and drinks in a restaurant",
+        "официант",
+        "The waiter brings our tea.",
+        "даяшы (ер адам)"
+      ],
+      [
+        "office",
+        "a room or building where people do desk work",
+        "офис",
+        "I work in an office.",
+        "кеңсе"
+      ],
+      [
+        "hospital",
+        "a place where people receive medical care",
+        "больница",
+        "She works at a hospital.",
+        "аурухана"
+      ],
+      [
+        "finish work",
+        "stop working at the end of the working day",
+        "заканчивать работу",
+        "I finish work at six.",
+        "жұмысты аяқтау"
+      ],
+      [
+        "What do you do?",
+        "ask about someone's job",
+        "Кем ты работаешь? / Кем вы работаете?",
+        "What do you do? Are you a teacher?",
+        "Кім болып жұмыс істейсің / істейсіз?"
+      ],
+      [
+        "Where do you work?",
+        "ask about someone's workplace",
+        "Где ты работаешь? / Где вы работаете?",
+        "Where do you work? At a school?",
+        "Қайда жұмыс істейсің / істейсіз?"
+      ],
+      [
+        "at night",
+        "during the night",
+        "ночью",
+        "She sometimes works at night.",
+        "түнде"
+      ],
+      [
+        "What time do you start?",
+        "ask when someone's work begins",
+        "Во сколько ты начинаешь работу? / Во сколько вы начинаете работу?",
+        "What time do you start? I start at nine.",
+        "Жұмысты сағат нешеде бастайсың / бастайсыз?"
+      ],
+      [
+        "workplace",
+        "the place where someone works",
+        "место работы",
+        "My workplace is near home.",
+        "жұмыс орны"
+      ],
+      [
+        "school",
+        "a place where children or adults learn",
+        "школа",
+        "Ben works at a school.",
+        "мектеп"
+      ],
+      [
+        "restaurant",
+        "a place where people buy and eat meals",
+        "ресторан",
+        "Eli works in a restaurant.",
+        "мейрамхана"
+      ],
+      [
+        "shop",
+        "a place where people buy things",
+        "магазин",
+        "My aunt works in a shop.",
+        "дүкен"
+      ],
+      [
+        "factory",
+        "a building where goods are made",
+        "фабрика; завод",
+        "My uncle works in a factory.",
+        "зауыт; фабрика"
+      ],
+      [
+        "farm",
+        "land and buildings used for growing food or keeping animals",
+        "ферма; хозяйство",
+        "She works on a farm.",
+        "ферма; шаруашылық"
+      ],
+      [
+        "doctor",
+        "a person trained to treat people who are ill",
+        "врач",
+        "His mother is a doctor.",
+        "дәрігер"
+      ],
+      [
+        "dentist",
+        "a person who treats teeth",
+        "стоматолог",
+        "I work as a dentist.",
+        "тіс дәрігері"
+      ],
+      [
+        "driver",
+        "a person who drives a vehicle",
+        "водитель",
+        "He is a bus driver.",
+        "жүргізуші"
+      ],
+      [
+        "engineer",
+        "a person who designs or builds technical things",
+        "инженер",
+        "My sister is an engineer.",
+        "инженер"
+      ],
+      [
+        "manager",
+        "a person who organises other people's work",
+        "менеджер; руководитель",
+        "Our manager starts at eight.",
+        "менеджер; басшы"
+      ],
+      [
+        "shop assistant",
+        "a person who serves customers in a shop",
+        "продавец-консультант",
+        "The shop assistant is helpful.",
+        "дүкен сатушысы"
+      ],
+      [
+        "police officer",
+        "a person whose job is to protect people and enforce laws",
+        "полицейский",
+        "Her brother is a police officer.",
+        "полиция қызметкері"
+      ],
+      [
+        "farmer",
+        "a person who grows crops or keeps farm animals",
+        "фермер",
+        "The farmer gets up early.",
+        "фермер"
+      ],
+      [
+        "artist",
+        "a person who makes art",
+        "художник",
+        "My friend is an artist.",
+        "суретші"
+      ],
+      [
+        "musician",
+        "a person who plays or writes music",
+        "музыкант",
+        "She works as a musician.",
+        "музыкант"
+      ],
+      [
+        "colleague",
+        "a person you work with",
+        "коллега",
+        "My colleague speaks English.",
+        "әріптес"
+      ],
+      [
+        "boss",
+        "the person in charge at work",
+        "начальник",
+        "My boss is friendly.",
+        "бастық"
+      ],
+      [
+        "uniform",
+        "special clothes worn for a job",
+        "форма",
+        "Do you wear a uniform?",
+        "арнайы жұмыс киімі"
+      ],
+      [
+        "salary",
+        "money paid regularly for a job",
+        "зарплата",
+        "She gets her salary every month.",
+        "жалақы"
+      ],
+      [
+        "full-time",
+        "for the normal full number of working hours",
+        "на полный рабочий день",
+        "I have a full-time job.",
+        "толық жұмыс күні"
+      ],
+      [
+        "part-time",
+        "for fewer hours than a full working week",
+        "на неполный рабочий день",
+        "He works part-time.",
+        "толық емес жұмыс күні"
+      ],
+      [
+        "busy",
+        "having a lot to do",
+        "занятой",
+        "The restaurant is busy today.",
+        "жұмысы көп; бос емес"
+      ],
+      [
+        "start work",
+        "begin doing your job for the day",
+        "начинать работу",
+        "I start work at nine.",
+        "жұмысты бастау"
+      ],
+      [
+        "day off",
+        "a day when you do not work",
+        "выходной день",
+        "Monday is my day off.",
+        "демалыс күні"
+      ],
+      [
+        "weekend",
+        "Saturday and Sunday",
+        "выходные; конец недели",
+        "Do you work at the weekend?",
+        "сенбі мен жексенбі; демалыс күндері"
+      ],
+      [
+        "shift",
+        "a period when a person is scheduled to work",
+        "смена",
+        "My shift starts at six.",
+        "жұмыс ауысымы"
+      ],
+      [
+        "work from home",
+        "do your job without going to the workplace",
+        "работать из дома",
+        "I work from home on Fridays.",
+        "үйден жұмыс істеу"
+      ]
+    ]
+  },
+  {
+    "lessonId": "course-05",
+    "entries": [
+      [
+        "get up",
+        "leave your bed after sleeping",
+        "вставать с постели",
+        "I get up at seven.",
+        "ұйқыдан тұру"
+      ],
+      [
+        "have lunch",
+        "eat the meal in the middle of the day",
+        "обедать",
+        "We have lunch after class.",
+        "түскі ас ішу"
+      ],
+      [
+        "walk home",
+        "go home on foot",
+        "идти домой пешком",
+        "I walk home with my friend.",
+        "үйге жаяу бару"
+      ],
+      [
+        "do homework",
+        "complete work set by a teacher to do outside class",
+        "делать домашнее задание",
+        "Amina does her homework at four.",
+        "үй тапсырмасын орындау"
+      ],
+      [
+        "usually",
+        "on most days or most occasions",
+        "обычно",
+        "I usually get up early.",
+        "әдетте"
+      ],
+      [
+        "in the evening",
+        "during the part of the day after the afternoon",
+        "вечером",
+        "I read in the evening.",
+        "кешке"
+      ],
+      [
+        "after class",
+        "when the lesson has finished",
+        "после занятия",
+        "I meet my sister after class.",
+        "сабақтан кейін"
+      ],
+      [
+        "free",
+        "having time when you do not have to work or study",
+        "свободный; свободна",
+        "I'm free after seven.",
+        "бос; уақыты бар"
+      ],
+      [
+        "What time do you…?",
+        "ask when someone does something",
+        "Во сколько ты / вы…?",
+        "What time do you have lunch?",
+        "Сағат нешеде …?"
+      ],
+      [
+        "Are you free at…?",
+        "ask whether someone has time to meet",
+        "Ты / вы свободны в…?",
+        "Are you free at eight?",
+        "Сағат … боссың ба / боссыз ба?"
+      ],
+      [
+        "Let's meet at…",
+        "suggest a time to meet",
+        "Давай / давайте встретимся в…",
+        "Let's meet at eight.",
+        "Сағат … кездесейік."
+      ],
+      [
+        "on Fridays",
+        "every Friday",
+        "по пятницам",
+        "On Fridays I get up at six.",
+        "жұма күндері"
+      ],
+      [
+        "wake up",
+        "stop sleeping",
+        "просыпаться",
+        "I wake up at half past six.",
+        "ояну"
+      ],
+      [
+        "have breakfast",
+        "eat the first meal of the day",
+        "завтракать",
+        "We have breakfast at seven.",
+        "таңғы ас ішу"
+      ],
+      [
+        "take a shower",
+        "wash your body under running water",
+        "принимать душ",
+        "I take a shower every morning.",
+        "душ қабылдау"
+      ],
+      [
+        "get dressed",
+        "put your clothes on",
+        "одеваться",
+        "I get dressed after my shower.",
+        "киіну"
+      ],
+      [
+        "brush your teeth",
+        "clean your teeth with a toothbrush",
+        "чистить зубы",
+        "Brush your teeth before bed.",
+        "тіс тазалау"
+      ],
+      [
+        "leave home",
+        "go out from where you live",
+        "выходить из дома",
+        "I leave home at eight.",
+        "үйден шығу"
+      ],
+      [
+        "go to class",
+        "travel to or attend your lesson",
+        "идти на занятие",
+        "I go to class by bus.",
+        "сабаққа бару"
+      ],
+      [
+        "have dinner",
+        "eat the main meal, often in the evening",
+        "ужинать",
+        "We have dinner at seven.",
+        "кешкі ас ішу"
+      ],
+      [
+        "get home",
+        "arrive at your home",
+        "приходить домой",
+        "I get home at four.",
+        "үйге келу"
+      ],
+      [
+        "relax",
+        "rest and become less tense",
+        "расслабляться; отдыхать",
+        "I relax after class.",
+        "демалу; бой жазу"
+      ],
+      [
+        "watch TV",
+        "spend time looking at television programmes",
+        "смотреть телевизор",
+        "I watch TV in the evening.",
+        "теледидар көру"
+      ],
+      [
+        "read a book",
+        "look at and understand a written book",
+        "читать книгу",
+        "I read a book before bed.",
+        "кітап оқу"
+      ],
+      [
+        "go to bed",
+        "get into bed to sleep",
+        "ложиться спать",
+        "I go to bed at eleven.",
+        "ұйықтауға жату"
+      ],
+      [
+        "early",
+        "before the usual time",
+        "рано",
+        "I get up early on Mondays.",
+        "ерте"
+      ],
+      [
+        "late",
+        "after the expected or usual time",
+        "поздно; опоздавший",
+        "Don't be late for class.",
+        "кеш; кешіккен"
+      ],
+      [
+        "always",
+        "every time",
+        "всегда",
+        "I always have breakfast.",
+        "әрқашан"
+      ],
+      [
+        "often",
+        "many times",
+        "часто",
+        "We often walk home.",
+        "жиі"
+      ],
+      [
+        "sometimes",
+        "on some occasions but not always",
+        "иногда",
+        "I sometimes study at the library.",
+        "кейде"
+      ],
+      [
+        "never",
+        "not at any time",
+        "никогда",
+        "I never work on Sundays.",
+        "ешқашан"
+      ],
+      [
+        "morning",
+        "the first part of the day before midday",
+        "утро",
+        "My classes are in the morning.",
+        "таң; таңертең"
+      ],
+      [
+        "afternoon",
+        "the time after midday and before evening",
+        "день; вторая половина дня",
+        "I'm free this afternoon.",
+        "түстен кейінгі уақыт"
+      ],
+      [
+        "midnight",
+        "twelve o'clock at night",
+        "полночь",
+        "I don't study after midnight.",
+        "түн ортасы"
+      ],
+      [
+        "noon",
+        "twelve o'clock in the daytime",
+        "полдень",
+        "Let's meet at noon.",
+        "тал түс"
+      ],
+      [
+        "every day",
+        "on each day",
+        "каждый день",
+        "I practise English every day.",
+        "күн сайын"
+      ],
+      [
+        "once a week",
+        "one time in each week",
+        "раз в неделю",
+        "We meet once a week.",
+        "аптасына бір рет"
+      ],
+      [
+        "twice a week",
+        "two times in each week",
+        "два раза в неделю",
+        "I go swimming twice a week.",
+        "аптасына екі рет"
+      ],
+      [
+        "half past seven",
+        "thirty minutes after seven; 7:30",
+        "половина восьмого; 7:30",
+        "Breakfast is at half past seven.",
+        "жеті жарым; 7:30"
+      ],
+      [
+        "quarter past eight",
+        "fifteen minutes after eight; 8:15",
+        "четверть девятого; 8:15",
+        "Class starts at quarter past eight.",
+        "сегізден он бес минут кеткенде; 8:15"
+      ]
+    ]
+  },
+  {
+    "lessonId": "course-06",
+    "entries": [
+      [
+        "today",
+        "on this day",
+        "сегодня",
+        "Today I'm working at home.",
+        "бүгін"
+      ],
+      [
+        "now",
+        "at this moment",
+        "сейчас",
+        "She is reading now.",
+        "қазір"
+      ],
+      [
+        "work at home",
+        "do your job in your home",
+        "работать дома",
+        "I usually work at home on Fridays.",
+        "үйде жұмыс істеу"
+      ],
+      [
+        "make lunch",
+        "prepare the meal for the middle of the day",
+        "готовить обед",
+        "I'm making lunch in the kitchen.",
+        "түскі ас дайындау"
+      ],
+      [
+        "kitchen",
+        "a room where people prepare food",
+        "кухня",
+        "Noor is in the kitchen.",
+        "асүй"
+      ],
+      [
+        "library",
+        "a place where you can read or borrow books",
+        "библиотека",
+        "He is studying at the library.",
+        "кітапхана"
+      ],
+      [
+        "take photos",
+        "use a camera or phone to make pictures",
+        "фотографировать",
+        "My cousin is taking photos.",
+        "суретке түсіру"
+      ],
+      [
+        "sunny",
+        "with a lot of light from the sun",
+        "солнечный; солнечно",
+        "It is sunny in the park.",
+        "күн ашық; шуақты"
+      ],
+      [
+        "What are you doing?",
+        "ask about an action happening now",
+        "Что ты сейчас делаешь? / Что вы сейчас делаете?",
+        "What are you doing? I'm walking in the park.",
+        "Қазір не істеп жатырсың? / Қазір не істеп жатырсыз?"
+      ],
+      [
+        "I'm working…",
+        "describe work you are doing now or temporarily",
+        "Я сейчас работаю…",
+        "I'm working at home today.",
+        "Мен қазір … жұмыс істеп жатырмын."
+      ],
+      [
+        "She isn't sleeping.",
+        "say she is not asleep at the moment",
+        "Она сейчас не спит.",
+        "She isn't sleeping. She's reading.",
+        "Ол қазір ұйықтап жатқан жоқ."
+      ],
+      [
+        "It's raining.",
+        "say that rain is falling now",
+        "Идёт дождь.",
+        "It's raining. Let's stay inside.",
+        "Жаңбыр жауып тұр."
+      ],
+      [
+        "cook",
+        "prepare food using heat",
+        "готовить еду",
+        "I'm cooking dinner now.",
+        "тамақ пісіру"
+      ],
+      [
+        "clean",
+        "remove dirt from something",
+        "убирать; чистить",
+        "She is cleaning the kitchen.",
+        "тазалау; жинау"
+      ],
+      [
+        "wash",
+        "clean something with water",
+        "мыть; стирать",
+        "I'm washing the dishes.",
+        "жуу"
+      ],
+      [
+        "study",
+        "spend time learning",
+        "учиться; изучать",
+        "He is studying at the library.",
+        "оқу; білім алу"
+      ],
+      [
+        "read",
+        "understand written words",
+        "читать",
+        "Noor is reading a message.",
+        "оқу"
+      ],
+      [
+        "write",
+        "make words on paper or a screen",
+        "писать",
+        "I'm writing an email.",
+        "жазу"
+      ],
+      [
+        "listen",
+        "pay attention to a sound",
+        "слушать",
+        "We are listening to music.",
+        "тыңдау"
+      ],
+      [
+        "talk",
+        "speak with someone",
+        "разговаривать",
+        "They are talking in the kitchen.",
+        "сөйлесу"
+      ],
+      [
+        "wait",
+        "stay until something happens",
+        "ждать",
+        "I'm waiting for my cousin.",
+        "күту"
+      ],
+      [
+        "walk",
+        "move on foot",
+        "гулять; идти пешком",
+        "We are walking in the park.",
+        "жаяу жүру; серуендеу"
+      ],
+      [
+        "run",
+        "move faster than walking",
+        "бегать",
+        "I usually run on Sundays.",
+        "жүгіру"
+      ],
+      [
+        "swim",
+        "move through water using your body",
+        "плавать",
+        "We aren't swimming today.",
+        "жүзу"
+      ],
+      [
+        "dance",
+        "move your body to music",
+        "танцевать",
+        "They are dancing at home.",
+        "билеу"
+      ],
+      [
+        "sing",
+        "make music with your voice",
+        "петь",
+        "My sister is singing now.",
+        "ән айту"
+      ],
+      [
+        "sleep",
+        "rest with your eyes closed",
+        "спать",
+        "The baby is sleeping.",
+        "ұйықтау"
+      ],
+      [
+        "wear",
+        "have clothes or accessories on your body",
+        "носить (одежду)",
+        "She is wearing a blue coat.",
+        "киіп жүру"
+      ],
+      [
+        "rain",
+        "water falling from clouds",
+        "дождь; идти (о дожде)",
+        "It's raining outside.",
+        "жаңбыр; жаңбыр жауу"
+      ],
+      [
+        "snow",
+        "soft white frozen water falling from clouds",
+        "снег; идти (о снеге)",
+        "Look! It's snowing.",
+        "қар; қар жауу"
+      ],
+      [
+        "cloudy",
+        "with many clouds in the sky",
+        "облачно; облачный",
+        "It is cloudy today.",
+        "бұлтты"
+      ],
+      [
+        "windy",
+        "with a lot of moving air",
+        "ветрено; ветреный",
+        "It's windy in the park.",
+        "желді"
+      ],
+      [
+        "warm",
+        "pleasantly hot but not too hot",
+        "тёплый; тепло",
+        "It is warm this afternoon.",
+        "жылы"
+      ],
+      [
+        "cool",
+        "a little cold",
+        "прохладный; прохладно",
+        "It is cool this morning.",
+        "салқын"
+      ],
+      [
+        "weather",
+        "conditions such as sun, rain and wind",
+        "погода",
+        "What is the weather like today?",
+        "ауа райы"
+      ],
+      [
+        "at the moment",
+        "right now",
+        "в данный момент",
+        "I'm studying at the moment.",
+        "дәл қазір"
+      ],
+      [
+        "right now",
+        "at this exact time",
+        "прямо сейчас",
+        "Are you working right now?",
+        "тап қазір"
+      ],
+      [
+        "this week",
+        "during the current week",
+        "на этой неделе",
+        "I'm working at home this week.",
+        "осы аптада"
+      ],
+      [
+        "cousin",
+        "a child of your aunt or uncle",
+        "двоюродный брат; двоюродная сестра",
+        "I'm walking with my cousin.",
+        "немере туыс; бөле"
+      ],
+      [
+        "park",
+        "a public place with grass and trees",
+        "парк",
+        "Let's walk in the park.",
+        "саябақ"
+      ]
+    ]
+  },
+  {
+    "lessonId": "course-07",
+    "entries": [
+      [
+        "invite",
+        "ask someone to come to an event or place",
+        "приглашать",
+        "I want to invite Tom to the concert.",
+        "шақыру"
+      ],
+      [
+        "concert",
+        "an event where people perform music",
+        "концерт",
+        "The concert starts at seven.",
+        "концерт"
+      ],
+      [
+        "live music",
+        "music performed for people at that time",
+        "живая музыка",
+        "Do you like live music?",
+        "жанды музыка"
+      ],
+      [
+        "reading group",
+        "people who meet to read or talk about books",
+        "читательский клуб",
+        "Our reading group meets on Saturday.",
+        "оқырмандар клубы"
+      ],
+      [
+        "event",
+        "a planned activity such as a concert",
+        "мероприятие",
+        "Is there another event on Saturday?",
+        "іс-шара"
+      ],
+      [
+        "free",
+        "costing no money",
+        "бесплатный",
+        "There is a free concert on Saturday.",
+        "тегін"
+      ],
+      [
+        "outside",
+        "not inside a building",
+        "снаружи; на улице",
+        "Let's meet outside the library.",
+        "сыртта"
+      ],
+      [
+        "quarter to ten",
+        "fifteen minutes before ten; 9:45",
+        "без четверти десять; 9:45",
+        "We meet at quarter to ten.",
+        "онға он бес минут қалғанда; 9:45"
+      ],
+      [
+        "Do you like…?",
+        "ask if someone enjoys something",
+        "Тебе / вам нравится…?",
+        "Do you like reading?",
+        "Саған / сізге … ұнай ма?"
+      ],
+      [
+        "Would you like to come?",
+        "politely invite someone to join you",
+        "Хочешь прийти? / Хотите прийти?",
+        "There's a concert on Friday. Would you like to come?",
+        "Келгің келе ме? / Келгіңіз келе ме?"
+      ],
+      [
+        "When is it?",
+        "ask the day or time of an event",
+        "Когда это будет?",
+        "A free concert? When is it?",
+        "Ол қашан болады?"
+      ],
+      [
+        "Let's go together.",
+        "suggest going to the same place with someone",
+        "Давай / давайте пойдём вместе.",
+        "I like music too. Let's go together.",
+        "Бірге барайық."
+      ],
+      [
+        "hobby",
+        "an activity you enjoy in your free time",
+        "хобби; увлечение",
+        "Reading is my favourite hobby.",
+        "хобби; әуестік"
+      ],
+      [
+        "free time",
+        "time when you do not work or study",
+        "свободное время",
+        "What do you do in your free time?",
+        "бос уақыт"
+      ],
+      [
+        "music",
+        "sounds arranged for people to enjoy",
+        "музыка",
+        "I listen to music every day.",
+        "музыка"
+      ],
+      [
+        "film",
+        "a story shown in moving pictures",
+        "фильм",
+        "Let's watch a film tonight.",
+        "фильм"
+      ],
+      [
+        "cinema",
+        "a place with a big screen for films",
+        "кинотеатр",
+        "Let's go to the cinema.",
+        "кинотеатр"
+      ],
+      [
+        "theatre",
+        "a place where people watch plays",
+        "театр",
+        "There's a new play at the theatre.",
+        "театр"
+      ],
+      [
+        "exhibition",
+        "a public show of art or other objects",
+        "выставка",
+        "The exhibition opens on Saturday.",
+        "көрме"
+      ],
+      [
+        "ticket",
+        "a document allowing you to enter or travel",
+        "билет",
+        "How much is a concert ticket?",
+        "билет"
+      ],
+      [
+        "band",
+        "a group of musicians who play together",
+        "музыкальная группа",
+        "My favourite band plays tonight.",
+        "музыкалық топ"
+      ],
+      [
+        "singer",
+        "a person who sings",
+        "певец; певица",
+        "That singer has a lovely voice.",
+        "әнші"
+      ],
+      [
+        "song",
+        "a piece of music with words",
+        "песня",
+        "I love this song.",
+        "ән"
+      ],
+      [
+        "sport",
+        "a physical game or activity",
+        "спорт",
+        "What sport do you like?",
+        "спорт"
+      ],
+      [
+        "football",
+        "a game played by kicking a ball into a goal",
+        "футбол",
+        "We play football on Sundays.",
+        "футбол"
+      ],
+      [
+        "swimming",
+        "moving through water as an activity",
+        "плавание",
+        "Swimming is my favourite sport.",
+        "жүзу"
+      ],
+      [
+        "cycling",
+        "riding a bicycle",
+        "езда на велосипеде",
+        "Do you like cycling?",
+        "велосипед тебу"
+      ],
+      [
+        "painting",
+        "making a picture with paint",
+        "рисование красками",
+        "I enjoy painting in my free time.",
+        "бояумен сурет салу"
+      ],
+      [
+        "photography",
+        "the activity of taking photographs",
+        "фотография (занятие)",
+        "Photography is my new hobby.",
+        "фотосурет түсіру"
+      ],
+      [
+        "dancing",
+        "moving to music as an activity",
+        "танцы",
+        "Would you like to go dancing?",
+        "би билеу"
+      ],
+      [
+        "reading",
+        "the activity of understanding written words",
+        "чтение",
+        "Tom likes reading before bed.",
+        "кітап оқу"
+      ],
+      [
+        "favourite",
+        "liked more than all the others",
+        "любимый",
+        "What's your favourite film?",
+        "сүйікті"
+      ],
+      [
+        "interesting",
+        "making you want to know more",
+        "интересный",
+        "The reading group sounds interesting.",
+        "қызықты"
+      ],
+      [
+        "boring",
+        "not interesting or enjoyable",
+        "скучный",
+        "This film is boring.",
+        "қызықсыз"
+      ],
+      [
+        "fun",
+        "enjoyable and entertaining",
+        "весёлый; приятный",
+        "The concert was fun.",
+        "көңілді; қызықты"
+      ],
+      [
+        "busy",
+        "not free because you have things to do",
+        "занятой",
+        "Sorry, I'm busy on Friday.",
+        "бос емес"
+      ],
+      [
+        "available",
+        "free to do something at a particular time",
+        "свободный; располагающий временем",
+        "Are you available on Saturday?",
+        "уақыты бар; бос"
+      ],
+      [
+        "until",
+        "up to a particular time",
+        "до (момента времени)",
+        "I work until seven.",
+        "… дейін"
+      ],
+      [
+        "Sounds good.",
+        "say that you like a suggestion",
+        "Звучит хорошо. / Отлично.",
+        "A concert on Saturday? Sounds good.",
+        "Жақсы екен. / Келістік."
+      ],
+      [
+        "Sorry, I can't.",
+        "politely decline an invitation",
+        "Извини(те), я не могу.",
+        "Sorry, I can't. I work tonight.",
+        "Кешір, бара алмаймын. / Кешіріңіз, бара алмаймын."
+      ]
+    ]
+  },
+  {
+    "lessonId": "course-08",
+    "entries": [
+      [
+        "station",
+        "a place where trains or buses stop for passengers",
+        "станция; вокзал",
+        "Ali is at the station.",
+        "станция; вокзал"
+      ],
+      [
+        "turn left",
+        "change direction to the left",
+        "повернуть налево",
+        "Turn left at the bank.",
+        "солға бұрылу"
+      ],
+      [
+        "turn right",
+        "change direction to the right",
+        "повернуть направо",
+        "Turn right after the park.",
+        "оңға бұрылу"
+      ],
+      [
+        "go straight on",
+        "continue ahead without turning",
+        "идти прямо",
+        "Go straight on to the bank.",
+        "тура жүру"
+      ],
+      [
+        "next to",
+        "at the side of something and very near it",
+        "рядом с",
+        "The shop is next to the café.",
+        "жанында; қасында"
+      ],
+      [
+        "opposite",
+        "on the other side of the street or space",
+        "напротив",
+        "The museum is opposite the bookshop.",
+        "қарсы бетте; қарама-қарсы"
+      ],
+      [
+        "medium",
+        "the size between small and large",
+        "средний размер",
+        "This T-shirt is medium.",
+        "орташа өлшем"
+      ],
+      [
+        "sold out",
+        "not available because all have been sold",
+        "распродано; нет в продаже",
+        "Sorry, medium is sold out.",
+        "сатылып біткен; таусылған"
+      ],
+      [
+        "How do I get to…?",
+        "ask someone to explain the way to a place",
+        "Как пройти / добраться до…?",
+        "How do I get to the museum?",
+        "… қалай баруға болады?"
+      ],
+      [
+        "Do you have it in…?",
+        "ask for another size or colour",
+        "Есть ли у вас это…?",
+        "Do you have it in medium?",
+        "Мұның … өлшемі / түсі бар ма?"
+      ],
+      [
+        "Can I try it on?",
+        "ask to wear an item briefly before buying it",
+        "Можно примерить?",
+        "I like this T-shirt. Can I try it on?",
+        "Киіп көрсем бола ма?"
+      ],
+      [
+        "Can I help?",
+        "offer help to a customer",
+        "Могу я помочь?",
+        "Can I help? Yes, a blue T-shirt, please.",
+        "Көмектесейін бе?"
+      ],
+      [
+        "map",
+        "a picture showing roads and places",
+        "карта",
+        "Can you show me on the map?",
+        "карта"
+      ],
+      [
+        "street",
+        "a road in a town with buildings along it",
+        "улица",
+        "The shop is on this street.",
+        "көше"
+      ],
+      [
+        "road",
+        "a route that vehicles travel along",
+        "дорога",
+        "Go along this road.",
+        "жол"
+      ],
+      [
+        "corner",
+        "the place where two streets meet",
+        "угол",
+        "Turn right at the corner.",
+        "бұрыш"
+      ],
+      [
+        "traffic lights",
+        "lights controlling traffic on a road",
+        "светофор",
+        "Turn left at the traffic lights.",
+        "бағдаршам"
+      ],
+      [
+        "crossing",
+        "a marked place for crossing a road",
+        "пешеходный переход",
+        "Use the crossing near the bank.",
+        "жаяу жүргіншілер өткелі"
+      ],
+      [
+        "bridge",
+        "a structure for crossing a river or road",
+        "мост",
+        "Walk over the bridge.",
+        "көпір"
+      ],
+      [
+        "bank",
+        "a place for keeping and getting money",
+        "банк",
+        "The bank is next to the café.",
+        "банк"
+      ],
+      [
+        "post office",
+        "a place for sending letters and parcels",
+        "почта; почтовое отделение",
+        "Where is the post office?",
+        "пошта бөлімшесі"
+      ],
+      [
+        "pharmacy",
+        "a shop selling medicines",
+        "аптека",
+        "There is a pharmacy on the left.",
+        "дәріхана"
+      ],
+      [
+        "supermarket",
+        "a large shop selling food and other goods",
+        "супермаркет",
+        "The supermarket is opposite the station.",
+        "супермаркет"
+      ],
+      [
+        "bookshop",
+        "a shop that sells books",
+        "книжный магазин",
+        "The museum is opposite the bookshop.",
+        "кітап дүкені"
+      ],
+      [
+        "clothes shop",
+        "a shop selling things to wear",
+        "магазин одежды",
+        "The clothes shop is near the bank.",
+        "киім дүкені"
+      ],
+      [
+        "entrance",
+        "a door or way into a place",
+        "вход",
+        "The entrance is on the right.",
+        "кіреберіс"
+      ],
+      [
+        "exit",
+        "a door or way out of a place",
+        "выход",
+        "The exit is behind you.",
+        "шығатын есік"
+      ],
+      [
+        "near",
+        "not far away",
+        "рядом; недалеко",
+        "Is the station near here?",
+        "жақын"
+      ],
+      [
+        "far",
+        "a long distance away",
+        "далеко",
+        "The museum is not far.",
+        "алыс"
+      ],
+      [
+        "between",
+        "in the space separating two things",
+        "между",
+        "The shop is between the bank and the café.",
+        "арасында"
+      ],
+      [
+        "behind",
+        "at the back of something",
+        "позади; за",
+        "The car park is behind the shop.",
+        "артында"
+      ],
+      [
+        "in front of",
+        "near the front part of something",
+        "перед",
+        "Meet me in front of the museum.",
+        "алдында"
+      ],
+      [
+        "T-shirt",
+        "a casual top with short sleeves",
+        "футболка",
+        "I'd like a blue T-shirt.",
+        "футболка"
+      ],
+      [
+        "shirt",
+        "a top with a collar and usually buttons",
+        "рубашка",
+        "This shirt is too small.",
+        "жейде"
+      ],
+      [
+        "trousers",
+        "clothes covering both legs separately",
+        "брюки",
+        "Do you have these trousers in black?",
+        "шалбар"
+      ],
+      [
+        "shoes",
+        "things worn on the feet outside",
+        "туфли; обувь",
+        "These shoes are comfortable.",
+        "аяқкиім"
+      ],
+      [
+        "large",
+        "bigger than medium",
+        "большой размер",
+        "Do you have it in large?",
+        "үлкен өлшем"
+      ],
+      [
+        "size",
+        "how big or small something is",
+        "размер",
+        "What size do you need?",
+        "өлшем"
+      ],
+      [
+        "changing room",
+        "a place in a shop to try on clothes",
+        "примерочная",
+        "Where is the changing room?",
+        "киім өлшейтін бөлме"
+      ],
+      [
+        "How much is it?",
+        "ask the price of one thing",
+        "Сколько это стоит?",
+        "I like this T-shirt. How much is it?",
+        "Бұл қанша тұрады?"
+      ]
+    ]
+  },
+  {
+    "lessonId": "course-09",
+    "entries": [
+      [
+        "yesterday",
+        "the day before today",
+        "вчера",
+        "Yesterday I visited my grandmother.",
+        "кеше"
+      ],
+      [
+        "visited",
+        "went to see a person or place; past of visit",
+        "навестил(а); посетил(а)",
+        "Amir visited his grandmother on Saturday.",
+        "барды; қонаққа барды"
+      ],
+      [
+        "went",
+        "travelled or moved to a place; past of go",
+        "пошёл / пошла; поехал(а)",
+        "I went to the station.",
+        "барды; кетті"
+      ],
+      [
+        "took a bus",
+        "travelled by bus; past of take a bus",
+        "поехал(а) на автобусе",
+        "He took a bus to the town centre.",
+        "автобуспен барды"
+      ],
+      [
+        "met",
+        "saw someone by arrangement or chance; past of meet",
+        "встретил(а)",
+        "I met a friend at one.",
+        "кездесті"
+      ],
+      [
+        "had lunch",
+        "ate the midday meal; past of have lunch",
+        "пообедал(а)",
+        "We had lunch near the station.",
+        "түскі ас ішті"
+      ],
+      [
+        "left",
+        "went away from a place; past of leave",
+        "уехал(а); отправился / отправилась",
+        "My train left at eight thirty.",
+        "кетіп қалды; жөнелді"
+      ],
+      [
+        "then",
+        "after that; next",
+        "затем; потом",
+        "We had lunch. Then we walked home.",
+        "содан кейін"
+      ],
+      [
+        "Did you go…?",
+        "ask about a finished past action",
+        "Ты ходил(а) / ездил(а)…? / Вы ходили / ездили…?",
+        "Did you go to the coast?",
+        "Сен … бардың ба? / Сіз … бардыңыз ба?"
+      ],
+      [
+        "Where were you?",
+        "ask where someone was in the past",
+        "Где ты был(а)? / Где вы были?",
+        "Where were you yesterday morning?",
+        "Сен қайда болдың? / Сіз қайда болдыңыз?"
+      ],
+      [
+        "I didn't…",
+        "begin a sentence about something you did not do",
+        "Я не… (о действии в прошлом)",
+        "I didn't go to the coast.",
+        "Мен … істемедім. (өткен шақ)"
+      ],
+      [
+        "after all",
+        "used when the final situation is different from what you expected",
+        "всё-таки; в итоге",
+        "It was a good day after all.",
+        "ақырында; дегенмен"
+      ],
+      [
+        "last night",
+        "the night before today",
+        "прошлой ночью; вчера вечером",
+        "I watched a film last night.",
+        "кеше түнде; кеше кешке"
+      ],
+      [
+        "last weekend",
+        "the Saturday and Sunday before this week",
+        "в прошлые выходные",
+        "We visited Astana last weekend.",
+        "өткен демалыс күндері"
+      ],
+      [
+        "ago",
+        "before now, after a length of time",
+        "назад (о времени)",
+        "I called her two hours ago.",
+        "бұрын"
+      ],
+      [
+        "after that",
+        "following the previous event",
+        "после этого",
+        "We had lunch. After that, we walked home.",
+        "содан кейін"
+      ],
+      [
+        "finally",
+        "after all the other events",
+        "наконец; в конце",
+        "Finally, we got home at six.",
+        "ақырында"
+      ],
+      [
+        "was",
+        "past form of be for I, he, she and it",
+        "был; была; было",
+        "It was a good day.",
+        "еді; болды (I, he, she, it есімдіктерімен)"
+      ],
+      [
+        "were",
+        "past form of be for you, we and they",
+        "были; был / была (с you в значении «ты»)",
+        "We were at the station.",
+        "еді; болды (you, we, they есімдіктерімен)"
+      ],
+      [
+        "had",
+        "past form of have",
+        "имел(а); было; ел(а) в сочетаниях",
+        "I had a good Saturday.",
+        "болды; бар еді"
+      ],
+      [
+        "saw",
+        "past form of see",
+        "увидел(а)",
+        "I saw my friend yesterday.",
+        "көрді"
+      ],
+      [
+        "ate",
+        "past form of eat",
+        "ел(а); поел(а)",
+        "We ate lunch by the river.",
+        "жеді; тамақтанды"
+      ],
+      [
+        "drank",
+        "past form of drink",
+        "пил(а); выпил(а)",
+        "I drank tea at the café.",
+        "ішті"
+      ],
+      [
+        "bought",
+        "past form of buy",
+        "купил(а)",
+        "I bought a new notebook.",
+        "сатып алды"
+      ],
+      [
+        "came",
+        "past form of come",
+        "пришёл; пришла",
+        "My sister came home at five.",
+        "келді"
+      ],
+      [
+        "got",
+        "past form of get",
+        "получил(а); добрался / добралась",
+        "We got home late.",
+        "алды; жетті"
+      ],
+      [
+        "made",
+        "past form of make",
+        "сделал(а); приготовил(а)",
+        "My grandmother made lunch.",
+        "жасады; дайындады"
+      ],
+      [
+        "called",
+        "phoned someone; past of call",
+        "позвонил(а)",
+        "I called my cousin.",
+        "қоңырау шалды"
+      ],
+      [
+        "watched",
+        "looked at something for some time; past of watch",
+        "смотрел(а)",
+        "We watched a film at home.",
+        "қарады; тамашалады"
+      ],
+      [
+        "walked",
+        "went on foot; past of walk",
+        "шёл / шла; гулял(а)",
+        "They walked by the river.",
+        "жаяу жүрді; серуендеді"
+      ],
+      [
+        "played",
+        "took part in a game; past of play",
+        "играл(а)",
+        "We played football yesterday.",
+        "ойнады"
+      ],
+      [
+        "missed",
+        "arrived too late for transport; past of miss",
+        "опоздал(а) на транспорт",
+        "I missed my train.",
+        "көлікке үлгермеді"
+      ],
+      [
+        "train",
+        "a vehicle that travels on rails",
+        "поезд",
+        "My train left at eight thirty.",
+        "пойыз"
+      ],
+      [
+        "journey",
+        "travel from one place to another",
+        "поездка; путь",
+        "The journey took two hours.",
+        "сапар; жол"
+      ],
+      [
+        "river",
+        "a large natural flow of water",
+        "река",
+        "We walked by the river.",
+        "өзен"
+      ],
+      [
+        "coast",
+        "the land next to the sea",
+        "побережье",
+        "We didn't go to the coast.",
+        "теңіз жағалауы"
+      ],
+      [
+        "town centre",
+        "the central part of a town",
+        "центр города",
+        "We met in the town centre.",
+        "қала орталығы"
+      ],
+      [
+        "grandmother",
+        "the mother of your mother or father",
+        "бабушка",
+        "I visited my grandmother.",
+        "әже"
+      ],
+      [
+        "tired",
+        "needing rest or sleep",
+        "уставший",
+        "I was tired after the journey.",
+        "шаршаған"
+      ],
+      [
+        "happy",
+        "feeling pleased or glad",
+        "счастливый; довольный",
+        "We were happy to see her.",
+        "бақытты; қуанышты"
+      ]
+    ]
+  },
+  {
+    "lessonId": "course-10",
+    "entries": [
+      [
+        "room",
+        "a space inside a building with walls and a door",
+        "комната; помещение",
+        "There are five chairs in the room.",
+        "бөлме"
+      ],
+      [
+        "desk",
+        "a table used for writing or working",
+        "письменный стол",
+        "There is a book on the desk.",
+        "жазу үстелі"
+      ],
+      [
+        "window",
+        "glass in a wall that lets in light",
+        "окно",
+        "The window is open now.",
+        "терезе"
+      ],
+      [
+        "lamp",
+        "a thing that gives electric light",
+        "лампа",
+        "The lamp is on the desk.",
+        "шам"
+      ],
+      [
+        "under",
+        "in a lower position than something",
+        "под",
+        "The red bag is under the table.",
+        "астында"
+      ],
+      [
+        "borrowed",
+        "took something to use and return; past of borrow",
+        "взял(а) на время",
+        "Jo borrowed a book.",
+        "уақытша алды; қарызға алды"
+      ],
+      [
+        "still",
+        "continuing to be in the same state or place",
+        "всё ещё; по-прежнему",
+        "The bag is still under the table.",
+        "әлі де; бұрынғыдай"
+      ],
+      [
+        "battery",
+        "an object that supplies electricity to a device",
+        "батарейка; аккумулятор",
+        "Maybe the clock needs a new battery.",
+        "батарейка; аккумулятор"
+      ],
+      [
+        "There was…",
+        "say one thing was in a place in the past",
+        "Был / была…; находился / находилась…",
+        "There was a chair near the door.",
+        "… болды / тұрған еді. (жекеше)"
+      ],
+      [
+        "There were…",
+        "say several things were in a place in the past",
+        "Были…; находились…",
+        "There were two books on the desk.",
+        "… болды / тұрған еді. (көпше)"
+      ],
+      [
+        "What changed?",
+        "ask what is different now",
+        "Что изменилось?",
+        "There are fewer chairs now. What changed?",
+        "Не өзгерді?"
+      ],
+      [
+        "Maybe…",
+        "show that something is possible but not certain",
+        "Возможно…; может быть…",
+        "Maybe the battery is old.",
+        "Мүмкін…"
+      ],
+      [
+        "house",
+        "a building where people live",
+        "дом",
+        "Their house has three bedrooms.",
+        "үй"
+      ],
+      [
+        "flat",
+        "rooms for living in, usually on one floor",
+        "квартира",
+        "My flat is near the university.",
+        "пәтер"
+      ],
+      [
+        "living room",
+        "a room for relaxing together",
+        "гостиная",
+        "The sofa is in the living room.",
+        "қонақ бөлме"
+      ],
+      [
+        "bedroom",
+        "a room for sleeping",
+        "спальня",
+        "There is a bed in my bedroom.",
+        "жатын бөлме"
+      ],
+      [
+        "bathroom",
+        "a room with a bath or shower",
+        "ванная комната",
+        "The bathroom is next to the bedroom.",
+        "жуынатын бөлме"
+      ],
+      [
+        "kitchen",
+        "a room for preparing food",
+        "кухня",
+        "The kitchen is small and bright.",
+        "асүй"
+      ],
+      [
+        "hall",
+        "the area just inside a home's entrance",
+        "прихожая; коридор",
+        "My bag is in the hall.",
+        "кіреберіс; дәліз"
+      ],
+      [
+        "stairs",
+        "steps leading to a different floor",
+        "лестница",
+        "The stairs are near the entrance.",
+        "баспалдақ"
+      ],
+      [
+        "bed",
+        "furniture used for sleeping",
+        "кровать",
+        "The bed is next to the window.",
+        "кереует"
+      ],
+      [
+        "sofa",
+        "a comfortable seat for several people",
+        "диван",
+        "There are two cushions on the sofa.",
+        "диван"
+      ],
+      [
+        "armchair",
+        "a comfortable chair with arm supports",
+        "кресло",
+        "The armchair is near the lamp.",
+        "кресло"
+      ],
+      [
+        "shelf",
+        "a flat board for holding things",
+        "полка",
+        "There are books on the shelf.",
+        "сөре"
+      ],
+      [
+        "wardrobe",
+        "a tall cupboard for clothes",
+        "шкаф для одежды",
+        "My coat is in the wardrobe.",
+        "киім шкафы"
+      ],
+      [
+        "carpet",
+        "a soft covering for a floor",
+        "ковёр",
+        "There is a carpet under the table.",
+        "кілем"
+      ],
+      [
+        "curtains",
+        "cloth coverings for windows",
+        "шторы",
+        "The curtains are blue.",
+        "перделер"
+      ],
+      [
+        "mirror",
+        "glass in which you can see yourself",
+        "зеркало",
+        "There is a mirror in the hall.",
+        "айна"
+      ],
+      [
+        "picture",
+        "a drawing, painting or photograph",
+        "картина; изображение",
+        "The picture is above the sofa.",
+        "сурет"
+      ],
+      [
+        "wall",
+        "a vertical side of a room",
+        "стена",
+        "There is a clock on the wall.",
+        "қабырға"
+      ],
+      [
+        "ceiling",
+        "the inside top of a room",
+        "потолок",
+        "The ceiling is white.",
+        "төбе"
+      ],
+      [
+        "floor",
+        "the surface you stand on inside a room",
+        "пол",
+        "The bag is on the floor.",
+        "еден"
+      ],
+      [
+        "fridge",
+        "a machine that keeps food cold",
+        "холодильник",
+        "The milk is in the fridge.",
+        "тоңазытқыш"
+      ],
+      [
+        "cooker",
+        "a machine used for cooking food",
+        "плита",
+        "The cooker is next to the fridge.",
+        "асүй плитасы"
+      ],
+      [
+        "sink",
+        "a bowl with taps for washing things",
+        "раковина",
+        "The cups are in the sink.",
+        "қолжуғыш; ыдыс жуатын шұңғылша"
+      ],
+      [
+        "clock",
+        "a thing that shows the time",
+        "часы (настенные, настольные)",
+        "The clock has stopped.",
+        "сағат"
+      ],
+      [
+        "on",
+        "touching the top surface of something",
+        "на",
+        "The lamp is on the desk.",
+        "үстінде"
+      ],
+      [
+        "in",
+        "inside something",
+        "в",
+        "The keys are in the bag.",
+        "ішінде"
+      ],
+      [
+        "above",
+        "in a higher position than something",
+        "над",
+        "The picture is above the bed.",
+        "жоғарыда; үстіңгі жағында"
+      ],
+      [
+        "below",
+        "in a lower position than something",
+        "ниже; под",
+        "The shelf is below the window.",
+        "төменде; астыңғы жағында"
+      ]
+    ]
+  },
+  {
+    "lessonId": "course-11",
+    "entries": [
+      [
+        "shopping list",
+        "a list of things you want to buy",
+        "список покупок",
+        "Write milk on the shopping list.",
+        "сатып алатын заттар тізімі"
+      ],
+      [
+        "bread",
+        "a food made from flour, water and usually yeast",
+        "хлеб",
+        "We have some bread for the picnic.",
+        "нан"
+      ],
+      [
+        "rice",
+        "small grains cooked and eaten as food",
+        "рис",
+        "There is some rice in the cupboard.",
+        "күріш"
+      ],
+      [
+        "sugar",
+        "a sweet substance used in food and drinks",
+        "сахар",
+        "We don't need any sugar.",
+        "қант"
+      ],
+      [
+        "bottle",
+        "a container for water or other liquids",
+        "бутылка",
+        "Please buy a bottle of water.",
+        "бөтелке"
+      ],
+      [
+        "cupboard",
+        "a piece of furniture with doors for storing things",
+        "шкаф; кухонный шкафчик",
+        "The sugar is in the cupboard.",
+        "шкаф; асүй шкафы"
+      ],
+      [
+        "each",
+        "every one considered separately",
+        "каждый; за штуку",
+        "The apples are one pound each.",
+        "әрқайсысы; бір данасы"
+      ],
+      [
+        "expensive",
+        "costing a lot of money",
+        "дорогой (о цене)",
+        "This cheese is too expensive.",
+        "қымбат"
+      ],
+      [
+        "How many…?",
+        "ask for the number of countable things",
+        "Сколько…? (с исчисляемыми существительными)",
+        "How many apples do we need?",
+        "Қанша…? (саналатын заттар)"
+      ],
+      [
+        "How much…?",
+        "ask for an amount or a price",
+        "Сколько…? (о количестве или цене)",
+        "How much rice do we need?",
+        "Қанша…? (мөлшер немесе баға)"
+      ],
+      [
+        "We need some…",
+        "say what you need to get or buy",
+        "Нам нужно немного / несколько…",
+        "We need some bananas.",
+        "Бізге біраз / бірнеше … керек."
+      ],
+      [
+        "We don't have any…",
+        "say there is none of something",
+        "У нас совсем нет…",
+        "We don't have any milk.",
+        "Бізде … мүлде жоқ."
+      ],
+      [
+        "apple",
+        "a round fruit, often red or green",
+        "яблоко",
+        "Please buy three apples.",
+        "алма"
+      ],
+      [
+        "banana",
+        "a long curved yellow fruit",
+        "банан",
+        "We need some bananas.",
+        "банан"
+      ],
+      [
+        "orange",
+        "a round citrus fruit",
+        "апельсин",
+        "Would you like an orange?",
+        "апельсин"
+      ],
+      [
+        "potato",
+        "a vegetable that grows under the ground",
+        "картофель",
+        "We have a bag of potatoes.",
+        "картоп"
+      ],
+      [
+        "tomato",
+        "a soft red fruit used in salads",
+        "помидор",
+        "Put two tomatoes on the list.",
+        "қызанақ"
+      ],
+      [
+        "onion",
+        "a vegetable with a strong smell and layers",
+        "лук",
+        "We need an onion for the soup.",
+        "пияз"
+      ],
+      [
+        "carrot",
+        "a long orange root vegetable",
+        "морковь",
+        "I'd like a kilo of carrots.",
+        "сәбіз"
+      ],
+      [
+        "egg",
+        "food in a shell produced by a bird",
+        "яйцо",
+        "We need six eggs.",
+        "жұмыртқа"
+      ],
+      [
+        "cheese",
+        "a solid food made from milk",
+        "сыр",
+        "Do we have any cheese?",
+        "ірімшік"
+      ],
+      [
+        "butter",
+        "a soft yellow food made from cream",
+        "сливочное масло",
+        "Put some butter on the bread.",
+        "сары май"
+      ],
+      [
+        "yogurt",
+        "a thick food made from milk",
+        "йогурт",
+        "I'd like a plain yogurt.",
+        "йогурт"
+      ],
+      [
+        "fish",
+        "an animal living in water, eaten as food",
+        "рыба",
+        "We have fish for dinner.",
+        "балық"
+      ],
+      [
+        "meat",
+        "the flesh of animals eaten as food",
+        "мясо",
+        "I don't eat meat.",
+        "ет"
+      ],
+      [
+        "chicken",
+        "meat from a chicken",
+        "курятина",
+        "We need chicken for the picnic.",
+        "тауық еті"
+      ],
+      [
+        "pasta",
+        "food made from flour and water in many shapes",
+        "макароны; паста",
+        "Do we have any pasta?",
+        "макарон"
+      ],
+      [
+        "juice",
+        "a drink made from fruit or vegetables",
+        "сок",
+        "Buy some orange juice, please.",
+        "шырын"
+      ],
+      [
+        "packet",
+        "a small package of food or other goods",
+        "пачка; пакет",
+        "I'd like a packet of rice.",
+        "қаптама; бума"
+      ],
+      [
+        "bag",
+        "a container made from paper, cloth or plastic",
+        "пакет; мешок",
+        "There is a full bag of sugar.",
+        "қап; пакет"
+      ],
+      [
+        "loaf",
+        "bread made as one large piece",
+        "буханка",
+        "We need a loaf of bread.",
+        "бір бөлке нан"
+      ],
+      [
+        "kilogram",
+        "a unit of weight equal to a thousand grams",
+        "килограмм",
+        "A kilogram of apples, please.",
+        "килограмм"
+      ],
+      [
+        "litre",
+        "a unit for measuring liquids",
+        "литр",
+        "We need a litre of milk.",
+        "литр"
+      ],
+      [
+        "gram",
+        "a small unit of weight",
+        "грамм",
+        "I'd like two hundred grams of cheese.",
+        "грамм"
+      ],
+      [
+        "price",
+        "the money needed to buy something",
+        "цена",
+        "What is the price of this rice?",
+        "баға"
+      ],
+      [
+        "cheap",
+        "costing little money",
+        "дешёвый; недорогой",
+        "These apples are cheap.",
+        "арзан"
+      ],
+      [
+        "full",
+        "containing as much as possible",
+        "полный",
+        "The bottle is full.",
+        "толы"
+      ],
+      [
+        "empty",
+        "containing nothing",
+        "пустой",
+        "The milk bottle is empty.",
+        "бос"
+      ],
+      [
+        "basket",
+        "a container for carrying shopping",
+        "корзина",
+        "Put the apples in the basket.",
+        "себет"
+      ],
+      [
+        "trolley",
+        "a wheeled basket used in a supermarket",
+        "тележка для покупок",
+        "We need a trolley for our shopping.",
+        "дүкен арбасы"
+      ]
+    ]
+  },
+  {
+    "lessonId": "course-12",
+    "entries": [
+      [
+        "day out",
+        "a day spent away from home for enjoyment",
+        "однодневная прогулка; поездка на день",
+        "Let's plan a day out on Saturday.",
+        "бір күндік серуен; бір күндік сапар"
+      ],
+      [
+        "plan",
+        "an idea about what you will do",
+        "план",
+        "Our plan is to visit the park first.",
+        "жоспар"
+      ],
+      [
+        "museum",
+        "a place where people see interesting objects or art",
+        "музей",
+        "We are going to visit the museum.",
+        "мұражай"
+      ],
+      [
+        "boat trip",
+        "a short journey in a boat for enjoyment",
+        "прогулка на лодке / катере",
+        "The boat trip starts at two.",
+        "қайықпен серуендеу"
+      ],
+      [
+        "available",
+        "possible to get or use",
+        "доступный; имеющийся",
+        "The boat trip is still available.",
+        "қолжетімді; бар"
+      ],
+      [
+        "closed",
+        "not open for people to enter",
+        "закрытый; закрыто",
+        "The museum is closed today.",
+        "жабық"
+      ],
+      [
+        "first",
+        "before other things happen",
+        "сначала",
+        "First we are going to walk in the park.",
+        "алдымен"
+      ],
+      [
+        "in the afternoon",
+        "during the time after midday and before evening",
+        "днём; во второй половине дня",
+        "We are going to visit the museum in the afternoon.",
+        "түстен кейін"
+      ],
+      [
+        "We're going to…",
+        "describe something you plan to do together",
+        "Мы собираемся…",
+        "We're going to visit the city.",
+        "Біз … деп жоспарлап отырмыз."
+      ],
+      [
+        "What are you going to do?",
+        "ask about someone's plan",
+        "Что ты собираешься делать? / Что вы собираетесь делать?",
+        "What are you going to do on Saturday?",
+        "Сен не істемекшісің? / Сіз не істемекшісіз?"
+      ],
+      [
+        "It opens at…",
+        "give the time a place starts allowing visitors",
+        "Это открывается в…",
+        "It opens at ten in the morning.",
+        "Ол сағат … ашылады."
+      ],
+      [
+        "We can't go because…",
+        "give a reason why a visit is not possible",
+        "Мы не можем пойти, потому что…",
+        "We can't go because the museum is closed.",
+        "Біз бара алмаймыз, өйткені…"
+      ],
+      [
+        "tomorrow",
+        "the day after today",
+        "завтра",
+        "We're going to travel tomorrow.",
+        "ертең"
+      ],
+      [
+        "next week",
+        "the week after this one",
+        "на следующей неделе",
+        "Let's visit the museum next week.",
+        "келесі аптада"
+      ],
+      [
+        "Saturday",
+        "the day after Friday",
+        "суббота",
+        "Our day out is on Saturday.",
+        "сенбі"
+      ],
+      [
+        "Sunday",
+        "the day after Saturday",
+        "воскресенье",
+        "The museum is open on Sunday.",
+        "жексенбі"
+      ],
+      [
+        "morning",
+        "the part of the day before midday",
+        "утро",
+        "Let's travel in the morning.",
+        "таң; таңертең"
+      ],
+      [
+        "evening",
+        "the time after afternoon and before night",
+        "вечер",
+        "We are going to return in the evening.",
+        "кеш"
+      ],
+      [
+        "meeting point",
+        "the place where people agree to meet",
+        "место встречи",
+        "The station is our meeting point.",
+        "кездесу орны"
+      ],
+      [
+        "timetable",
+        "a list of times for journeys or events",
+        "расписание",
+        "Check the train timetable.",
+        "кесте"
+      ],
+      [
+        "opening hours",
+        "the times when a place is open",
+        "часы работы",
+        "What are the museum's opening hours?",
+        "жұмыс уақыты"
+      ],
+      [
+        "closing time",
+        "the time a place stops admitting or serving people",
+        "время закрытия",
+        "What is the closing time?",
+        "жабылатын уақыт"
+      ],
+      [
+        "book",
+        "arrange to have a ticket, room or activity",
+        "бронировать",
+        "Let's book the boat trip.",
+        "брондау"
+      ],
+      [
+        "booking",
+        "an arrangement made in advance",
+        "бронь; бронирование",
+        "Our booking is for two o'clock.",
+        "бронь; алдын ала тапсырыс"
+      ],
+      [
+        "ticket",
+        "a document allowing you to travel or enter",
+        "билет",
+        "Buy your ticket at the station.",
+        "билет"
+      ],
+      [
+        "return ticket",
+        "a ticket for going and coming back",
+        "билет туда и обратно",
+        "Two return tickets, please.",
+        "барып-қайту билеті"
+      ],
+      [
+        "single ticket",
+        "a ticket for travel in one direction",
+        "билет в одну сторону",
+        "I'd like a single ticket to Oxford.",
+        "бір бағытқа билет"
+      ],
+      [
+        "bus",
+        "a large road vehicle carrying passengers",
+        "автобус",
+        "The bus leaves at ten.",
+        "автобус"
+      ],
+      [
+        "train",
+        "a vehicle that travels on rails",
+        "поезд",
+        "We're going to take the train.",
+        "пойыз"
+      ],
+      [
+        "on foot",
+        "by walking",
+        "пешком",
+        "The park is ten minutes away on foot.",
+        "жаяу"
+      ],
+      [
+        "by bus",
+        "using a bus to travel",
+        "на автобусе",
+        "We're going to travel by bus.",
+        "автобуспен"
+      ],
+      [
+        "arrive",
+        "reach a place",
+        "прибывать",
+        "We arrive in the city at ten.",
+        "келу; жету"
+      ],
+      [
+        "leave",
+        "go away from a place",
+        "уезжать; отправляться",
+        "We leave the city at four.",
+        "кету; жөнелу"
+      ],
+      [
+        "bring",
+        "take something with you to a place",
+        "приносить; брать с собой",
+        "Please bring some water.",
+        "алып келу"
+      ],
+      [
+        "backpack",
+        "a bag carried on your back",
+        "рюкзак",
+        "Put your lunch in your backpack.",
+        "арқа сөмкесі; рюкзак"
+      ],
+      [
+        "picnic",
+        "a meal eaten outdoors",
+        "пикник",
+        "Let's have a picnic in the park.",
+        "табиғат аясындағы ас; пикник"
+      ],
+      [
+        "weather forecast",
+        "information about expected weather",
+        "прогноз погоды",
+        "Check the weather forecast first.",
+        "ауа райы болжамы"
+      ],
+      [
+        "change",
+        "make something different",
+        "менять",
+        "We need to change our plan.",
+        "өзгерту"
+      ],
+      [
+        "because",
+        "give the reason for something",
+        "потому что",
+        "We can't go because it's closed.",
+        "өйткені"
+      ],
+      [
+        "instead",
+        "in place of another thing or action",
+        "вместо этого",
+        "Let's go to the park instead.",
+        "оның орнына"
+      ]
+    ]
+  },
+  {
+    "lessonId": "course-13",
+    "entries": [
+      [
+        "practise",
+        "do something regularly to improve it; British spelling",
+        "практиковаться; тренировать навык",
+        "I practise English every day.",
+        "жаттығу; дағдыны жетілдіру"
+      ],
+      [
+        "clearly",
+        "in a way that is easy to understand",
+        "чётко; понятно",
+        "I want to speak more clearly.",
+        "анық; түсінікті түрде"
+      ],
+      [
+        "dialogue",
+        "a conversation between two people",
+        "диалог",
+        "Listen to the short dialogue.",
+        "диалог; сұхбат"
+      ],
+      [
+        "phrase",
+        "a small group of words used together",
+        "фраза; выражение",
+        "Choose three useful phrases.",
+        "сөз тіркесі; сөйлемше"
+      ],
+      [
+        "aloud",
+        "in a voice that can be heard",
+        "вслух",
+        "Repeat the phrase aloud.",
+        "дауыстап"
+      ],
+      [
+        "repeat",
+        "say or do something again",
+        "повторять",
+        "Listen, then repeat the sentence.",
+        "қайталау"
+      ],
+      [
+        "word list",
+        "words written together for study or reference",
+        "список слов",
+        "I use a word list to review vocabulary.",
+        "сөздер тізімі"
+      ],
+      [
+        "every evening",
+        "on each evening",
+        "каждый вечер",
+        "I listen to a dialogue every evening.",
+        "күн сайын кешке"
+      ],
+      [
+        "I want to learn…",
+        "say what you would like to learn",
+        "Я хочу выучить… / научиться…",
+        "I want to learn five new phrases.",
+        "Мен … үйренгім келеді."
+      ],
+      [
+        "I need to practise…",
+        "say what skill needs more practice",
+        "Мне нужно потренировать… (навык)",
+        "I need to practise listening.",
+        "Маған … дағдысын жетілдіру керек."
+      ],
+      [
+        "for five minutes",
+        "during a period of five minutes",
+        "в течение пяти минут",
+        "Read aloud for five minutes.",
+        "бес минут бойы"
+      ],
+      [
+        "Can we practise together?",
+        "ask someone to learn through practice with you",
+        "Можем мы потренироваться вместе?",
+        "Can we practise together after class?",
+        "Бірге жаттыға аламыз ба?"
+      ],
+      [
+        "word",
+        "a unit of language with a meaning",
+        "слово",
+        "Write one new word in your notebook.",
+        "сөз"
+      ],
+      [
+        "sentence",
+        "words forming a complete statement or question",
+        "предложение",
+        "Make a sentence with this word.",
+        "сөйлем"
+      ],
+      [
+        "question",
+        "words used to ask for information",
+        "вопрос",
+        "Read the question carefully.",
+        "сұрақ"
+      ],
+      [
+        "answer",
+        "what you say or write in reply",
+        "ответ",
+        "Check your answer with your partner.",
+        "жауап"
+      ],
+      [
+        "pronunciation",
+        "the way words are spoken",
+        "произношение",
+        "Listen to the pronunciation.",
+        "сөздің айтылуы; дыбысталуы"
+      ],
+      [
+        "vocabulary",
+        "the words you know or are learning",
+        "словарный запас; лексика",
+        "Review your new vocabulary every week.",
+        "сөздік қор; лексика"
+      ],
+      [
+        "grammar",
+        "the rules for making sentences",
+        "грамматика",
+        "This grammar rule is useful.",
+        "грамматика"
+      ],
+      [
+        "meaning",
+        "what a word or sentence expresses",
+        "значение",
+        "What is the meaning of this word?",
+        "мағына"
+      ],
+      [
+        "mistake",
+        "something that is not correct",
+        "ошибка",
+        "It's OK to make a mistake.",
+        "қате"
+      ],
+      [
+        "feedback",
+        "comments that help you improve",
+        "обратная связь",
+        "Read the feedback after the activity.",
+        "кері байланыс"
+      ],
+      [
+        "correction",
+        "a change that makes something correct",
+        "исправление",
+        "Write the correction in your notebook.",
+        "түзету"
+      ],
+      [
+        "goal",
+        "something you want to achieve",
+        "цель",
+        "My goal is to speak more clearly.",
+        "мақсат"
+      ],
+      [
+        "progress",
+        "improvement over time",
+        "прогресс; продвижение",
+        "Look at your progress this month.",
+        "ілгерілеу; жетістік"
+      ],
+      [
+        "practice",
+        "regular activity done to improve a skill; noun",
+        "практика; тренировка",
+        "Five minutes of practice can help.",
+        "жаттығу; тәжірибе"
+      ],
+      [
+        "lesson",
+        "a period of teaching and learning",
+        "урок; занятие",
+        "Our English lesson starts at nine.",
+        "сабақ"
+      ],
+      [
+        "recording",
+        "sound saved so you can hear it again",
+        "аудиозапись",
+        "Play the recording again.",
+        "аудиожазба"
+      ],
+      [
+        "message",
+        "information sent or left for someone",
+        "сообщение",
+        "Listen to the short message.",
+        "хабарлама"
+      ],
+      [
+        "notes",
+        "short pieces of writing to help you remember",
+        "заметки; записи",
+        "Make notes while you listen.",
+        "жазбалар; қысқаша конспект"
+      ],
+      [
+        "listening",
+        "paying attention to spoken words or sounds",
+        "аудирование; слушание",
+        "I need more listening practice.",
+        "тыңдалым"
+      ],
+      [
+        "speaking",
+        "using your voice to communicate",
+        "говорение",
+        "We practise speaking in pairs.",
+        "айтылым; сөйлеу"
+      ],
+      [
+        "reading",
+        "understanding written words",
+        "чтение",
+        "Reading short texts helps me learn.",
+        "оқылым"
+      ],
+      [
+        "writing",
+        "communicating with written words",
+        "письмо (навык)",
+        "We practise writing short messages.",
+        "жазылым"
+      ],
+      [
+        "understand",
+        "know the meaning of something",
+        "понимать",
+        "I understand the question now.",
+        "түсіну"
+      ],
+      [
+        "remember",
+        "keep or bring something into your mind",
+        "помнить; вспоминать",
+        "Try to remember the phrase.",
+        "есте сақтау; еске түсіру"
+      ],
+      [
+        "forget",
+        "not remember something",
+        "забывать",
+        "I sometimes forget new words.",
+        "ұмыту"
+      ],
+      [
+        "check",
+        "look at something to see if it is correct",
+        "проверять",
+        "Check your spelling before you save.",
+        "тексеру"
+      ],
+      [
+        "improve",
+        "become better or make something better",
+        "улучшать; улучшаться",
+        "I want to improve my English.",
+        "жақсарту; жетілдіру"
+      ],
+      [
+        "app",
+        "a program used on a phone or computer",
+        "приложение",
+        "I use an app to practise listening.",
+        "қосымша"
+      ]
+    ]
+  },
+  {
+    "lessonId": "course-14",
+    "entries": [
+      [
+        "experience",
+        "something you have done or that has happened to you",
+        "опыт; событие из жизни",
+        "Tell me about a new experience.",
+        "тәжірибе; бастан кешкен оқиға"
+      ],
+      [
+        "been to",
+        "visited a place and returned",
+        "бывал(а) в; побывал(а) в",
+        "Tara has been to Georgia.",
+        "барып көрген; болып қайтқан"
+      ],
+      [
+        "ever",
+        "at any time in your life up to now, used in questions here",
+        "когда-либо",
+        "Have you ever tried skiing?",
+        "өмірінде бір рет болса да; бұрын-соңды"
+      ],
+      [
+        "never",
+        "not at any time",
+        "никогда",
+        "I have never tried snowboarding.",
+        "ешқашан"
+      ],
+      [
+        "tried",
+        "did something to see what it was like; past of try",
+        "попробовал(а)",
+        "We tried some new food in Tbilisi.",
+        "көрді; байқап көрді"
+      ],
+      [
+        "stayed",
+        "spent time in a place as a visitor; past of stay",
+        "останавливался / останавливалась",
+        "We stayed in Tbilisi.",
+        "аялдады; уақытша тұрды"
+      ],
+      [
+        "skiing",
+        "moving over snow on long narrow skis",
+        "катание на лыжах",
+        "I tried skiing last winter.",
+        "шаңғы тебу"
+      ],
+      [
+        "last year",
+        "in the year before this one",
+        "в прошлом году",
+        "She went to Georgia last year.",
+        "өткен жылы"
+      ],
+      [
+        "Have you ever…?",
+        "ask if someone has had an experience in their life",
+        "Ты / вы когда-нибудь…?",
+        "Have you ever been to Italy?",
+        "Сен бұрын-соңды … көрдің бе? / Сіз бұрын-соңды … көрдіңіз бе?"
+      ],
+      [
+        "I've never tried…",
+        "say you have not had a particular experience",
+        "Я никогда не пробовал(а)…",
+        "I've never tried snowboarding.",
+        "Мен ешқашан … көрген емеспін."
+      ],
+      [
+        "When did you go?",
+        "ask when a finished visit happened",
+        "Когда ты ездил(а)? / Когда вы ездили?",
+        "You have been to Rome! When did you go?",
+        "Сен қашан бардың? / Сіз қашан бардыңыз?"
+      ],
+      [
+        "What was it like?",
+        "ask someone to describe an experience",
+        "Как это было? Какие впечатления?",
+        "You tried skiing. What was it like?",
+        "Қалай болды? Қандай әсер алдың / алдыңыз?"
+      ],
+      [
+        "travel",
+        "go from one place to another",
+        "путешествовать",
+        "I love to travel with my family.",
+        "саяхаттау"
+      ],
+      [
+        "abroad",
+        "in or to another country",
+        "за границей; за границу",
+        "Have you ever travelled abroad?",
+        "шетелде; шетелге"
+      ],
+      [
+        "trip",
+        "a journey and usually a return",
+        "поездка",
+        "How was your trip to Georgia?",
+        "сапар"
+      ],
+      [
+        "holiday",
+        "time spent away from work or study for enjoyment",
+        "отпуск; каникулы",
+        "We went to Italy on holiday.",
+        "демалыс; демалыс сапары"
+      ],
+      [
+        "flight",
+        "a journey by plane",
+        "авиарейс; перелёт",
+        "It was my first flight.",
+        "әуе рейсі; ұшақпен сапар"
+      ],
+      [
+        "airport",
+        "a place where planes arrive and leave",
+        "аэропорт",
+        "We arrived at the airport early.",
+        "әуежай"
+      ],
+      [
+        "plane",
+        "a flying vehicle with wings",
+        "самолёт",
+        "Have you ever travelled by plane?",
+        "ұшақ"
+      ],
+      [
+        "beach",
+        "an area of sand or stones next to the sea",
+        "пляж",
+        "We spent a day at the beach.",
+        "жағажай"
+      ],
+      [
+        "mountain",
+        "a very high area of land",
+        "гора",
+        "Have you ever climbed a mountain?",
+        "тау"
+      ],
+      [
+        "sea",
+        "a large area of salt water",
+        "море",
+        "I swam in the sea last summer.",
+        "теңіз"
+      ],
+      [
+        "lake",
+        "a large area of water surrounded by land",
+        "озеро",
+        "We visited a beautiful lake.",
+        "көл"
+      ],
+      [
+        "forest",
+        "a large area covered with trees",
+        "лес",
+        "We walked through the forest.",
+        "орман"
+      ],
+      [
+        "village",
+        "a place to live smaller than a town",
+        "деревня; село",
+        "My grandparents live in a village.",
+        "ауыл"
+      ],
+      [
+        "capital",
+        "the city where a country's government is based",
+        "столица",
+        "Tbilisi is the capital of Georgia.",
+        "астана"
+      ],
+      [
+        "sightseeing",
+        "visiting interesting places as a tourist",
+        "осмотр достопримечательностей",
+        "We went sightseeing in Rome.",
+        "көрікті жерлерді аралау"
+      ],
+      [
+        "souvenir",
+        "something bought to remember a place or event",
+        "сувенир",
+        "I bought a souvenir for my sister.",
+        "кәдесый"
+      ],
+      [
+        "local food",
+        "food typical of a particular place",
+        "местная еда",
+        "We tried the local food.",
+        "жергілікті тағам"
+      ],
+      [
+        "snowboarding",
+        "moving over snow on one wide board",
+        "катание на сноуборде",
+        "I've never tried snowboarding.",
+        "сноуборд тебу"
+      ],
+      [
+        "camping",
+        "staying outdoors in a tent",
+        "отдых с палаткой",
+        "Have you ever been camping?",
+        "шатыр тігіп демалу"
+      ],
+      [
+        "hiking",
+        "walking long distances in nature",
+        "пеший туризм; походы",
+        "We went hiking last summer.",
+        "жаяу жорық"
+      ],
+      [
+        "climbing",
+        "going up rocks or mountains",
+        "скалолазание; восхождение",
+        "I'd like to try climbing.",
+        "өрмелеу; тауға шығу"
+      ],
+      [
+        "rode",
+        "past form of ride",
+        "ехал(а) верхом; катался / каталась",
+        "I rode a horse last year.",
+        "мінді; мініп жүрді"
+      ],
+      [
+        "flown",
+        "past participle of fly",
+        "летал(а) в конструкции have flown",
+        "I've never flown in a small plane.",
+        "ұшып көрген (have flown тіркесінде)"
+      ],
+      [
+        "seen",
+        "past participle of see",
+        "видел(а) в конструкции have seen",
+        "Have you seen the sea?",
+        "көрген (have seen тіркесінде)"
+      ],
+      [
+        "eaten",
+        "past participle of eat",
+        "ел(а) в конструкции have eaten",
+        "I've eaten Italian food.",
+        "жеген (have eaten тіркесінде)"
+      ],
+      [
+        "beautiful",
+        "very pleasant to look at",
+        "красивый",
+        "The mountains were beautiful.",
+        "әдемі; сұлу"
+      ],
+      [
+        "exciting",
+        "making you feel happy and interested",
+        "захватывающий",
+        "The boat trip was exciting.",
+        "қызықты; әсерлі"
+      ],
+      [
+        "unusual",
+        "different from what is normal or familiar",
+        "необычный",
+        "We tried an unusual dish.",
+        "ерекше; әдеттен тыс"
+      ]
+    ]
+  },
+  {
+    "lessonId": "course-15",
+    "entries": [
+      [
+        "menu",
+        "a list of food and drinks you can order",
+        "меню",
+        "Can I see the menu, please?",
+        "мәзір"
+      ],
+      [
+        "cheese sandwich",
+        "bread with cheese between the slices",
+        "сэндвич с сыром",
+        "I'd like a cheese sandwich.",
+        "ірімшік қосылған сэндвич"
+      ],
+      [
+        "vegetable soup",
+        "a liquid food made with vegetables",
+        "овощной суп",
+        "The café has vegetable soup today.",
+        "көкөніс сорпасы"
+      ],
+      [
+        "vegetarian",
+        "containing no meat or fish, when describing food",
+        "вегетарианский",
+        "Is there a vegetarian option?",
+        "ет пен балық қосылмаған; вегетариандық"
+      ],
+      [
+        "bus stop",
+        "a place where you wait to get on a bus",
+        "автобусная остановка",
+        "Jo walks to the bus stop.",
+        "автобус аялдамасы"
+      ],
+      [
+        "leaves",
+        "departs from a place",
+        "отправляется",
+        "The next bus leaves at two thirty.",
+        "жөнеледі; жүреді"
+      ],
+      [
+        "cancelled",
+        "not going to happen as planned",
+        "отменённый; отменён",
+        "The two o'clock bus is cancelled.",
+        "тоқтатылған; болмайтын болды"
+      ],
+      [
+        "quarter past three",
+        "fifteen minutes after three; 3:15",
+        "четверть четвёртого; 3:15",
+        "The bus leaves at quarter past three.",
+        "үштен он бес минут кеткенде; 3:15"
+      ],
+      [
+        "Could I have…?",
+        "politely ask for food or a drink",
+        "Можно мне…?",
+        "Could I have soup and water, please?",
+        "Маған … бересіз бе?"
+      ],
+      [
+        "Is there a vegetarian option?",
+        "ask if a meal without meat or fish is available",
+        "Есть ли вегетарианский вариант?",
+        "Is there a vegetarian option? Yes, vegetable soup.",
+        "Ет пен балықсыз тағам бар ма?"
+      ],
+      [
+        "What time does it leave?",
+        "ask when a bus or train departs",
+        "Во сколько он отправляется?",
+        "The airport bus? What time does it leave?",
+        "Ол сағат нешеде жөнеледі?"
+      ],
+      [
+        "The plan has changed.",
+        "say that you need to do something differently now",
+        "План изменился.",
+        "The bus is cancelled. The plan has changed.",
+        "Жоспар өзгерді."
+      ],
+      [
+        "sandwich",
+        "two slices of bread with food between them",
+        "сэндвич; бутерброд",
+        "I'd like a sandwich, please.",
+        "сэндвич; бутерброд"
+      ],
+      [
+        "salad",
+        "a dish of vegetables, often served cold",
+        "салат",
+        "A small salad, please.",
+        "салат"
+      ],
+      [
+        "pasta",
+        "food made from flour and water",
+        "макароны; паста",
+        "Is the pasta vegetarian?",
+        "макарон"
+      ],
+      [
+        "rice",
+        "small grains cooked as food",
+        "рис",
+        "Can I have rice with vegetables?",
+        "күріш"
+      ],
+      [
+        "chicken",
+        "meat from a chicken",
+        "курятина",
+        "Do you have a chicken sandwich?",
+        "тауық еті"
+      ],
+      [
+        "beef",
+        "meat from a cow",
+        "говядина",
+        "This soup contains beef.",
+        "сиыр еті"
+      ],
+      [
+        "fish",
+        "an animal from water, eaten as food",
+        "рыба",
+        "I'd like the fish, please.",
+        "балық"
+      ],
+      [
+        "vegetables",
+        "plants or parts of plants eaten as food",
+        "овощи",
+        "Can I have some vegetables?",
+        "көкөністер"
+      ],
+      [
+        "still water",
+        "drinking water without bubbles",
+        "негазированная вода",
+        "Still water, please.",
+        "газсыз су"
+      ],
+      [
+        "sparkling water",
+        "drinking water with bubbles",
+        "газированная вода",
+        "Do you have sparkling water?",
+        "газдалған су"
+      ],
+      [
+        "allergy",
+        "a reaction to a food or other substance",
+        "аллергия",
+        "I have a nut allergy.",
+        "аллергия"
+      ],
+      [
+        "nuts",
+        "hard-shelled foods such as walnuts and hazelnuts",
+        "орехи",
+        "Does this contain nuts?",
+        "жаңғақтар"
+      ],
+      [
+        "bill",
+        "a list showing what you must pay",
+        "счёт",
+        "Could I have the bill, please?",
+        "есепшот"
+      ],
+      [
+        "cash",
+        "money in coins or banknotes",
+        "наличные",
+        "Can I pay in cash?",
+        "қолма-қол ақша"
+      ],
+      [
+        "card",
+        "a bank card used to pay",
+        "банковская карта",
+        "Can I pay by card?",
+        "банк картасы"
+      ],
+      [
+        "change",
+        "money returned when you pay more than the price",
+        "сдача",
+        "Here is your change.",
+        "қайтарым ақша"
+      ],
+      [
+        "passenger",
+        "a person travelling in a vehicle",
+        "пассажир",
+        "Passengers are waiting at stop four.",
+        "жолаушы"
+      ],
+      [
+        "driver",
+        "a person driving a vehicle",
+        "водитель",
+        "Ask the driver about the next stop.",
+        "жүргізуші"
+      ],
+      [
+        "platform",
+        "the area beside railway tracks for boarding trains",
+        "платформа; перрон",
+        "Which platform does the train leave from?",
+        "платформа; перрон"
+      ],
+      [
+        "departure",
+        "the act or time of leaving",
+        "отправление",
+        "Check the departure time.",
+        "жөнелу"
+      ],
+      [
+        "arrival",
+        "the act or time of reaching a place",
+        "прибытие",
+        "The arrival time is three fifteen.",
+        "келу; жету уақыты"
+      ],
+      [
+        "delayed",
+        "happening later than planned",
+        "задержанный; задерживается",
+        "The airport bus is delayed.",
+        "кешіктірілген; кешігіп жатыр"
+      ],
+      [
+        "next",
+        "coming immediately after the present one",
+        "следующий",
+        "What time is the next bus?",
+        "келесі"
+      ],
+      [
+        "last bus",
+        "the final bus service of the day",
+        "последний автобус",
+        "Don't miss the last bus.",
+        "соңғы автобус"
+      ],
+      [
+        "destination",
+        "the place you are travelling to",
+        "пункт назначения",
+        "What is your destination?",
+        "баратын жер"
+      ],
+      [
+        "single fare",
+        "the price for a one-way journey",
+        "стоимость проезда в одну сторону",
+        "How much is the single fare?",
+        "бір бағыттағы жолақы"
+      ],
+      [
+        "get on",
+        "enter a bus, train or plane",
+        "садиться в транспорт",
+        "Get on the bus at stop four.",
+        "көлікке отыру"
+      ],
+      [
+        "get off",
+        "leave a bus, train or plane",
+        "выходить из транспорта",
+        "Get off at the next stop.",
+        "көліктен түсу"
+      ]
+    ]
+  }
+]

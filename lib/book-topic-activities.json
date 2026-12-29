@@ -1,0 +1,1921 @@
+[
+  {
+    "id": "book-topic-1a-v1",
+    "kind": "decision",
+    "stage": "practice",
+    "title": "1A · Welcome to the class",
+    "instruction": "Read the situation and choose the best answer for each question.",
+    "source": "Aida and Ben meet in English class on Monday. Aida is student 12; Ben is student 15.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [
+      {
+        "id": "q0-0",
+        "text": "is"
+      },
+      {
+        "id": "q0-1",
+        "text": "are"
+      },
+      {
+        "id": "q0-2",
+        "text": "am"
+      },
+      {
+        "id": "q1-0",
+        "text": "They am students."
+      },
+      {
+        "id": "q1-1",
+        "text": "We are students."
+      },
+      {
+        "id": "q1-2",
+        "text": "We is students."
+      }
+    ],
+    "prompts": [
+      {
+        "text": "Complete Aida’s introduction: I ___ Aida.",
+        "choices": [
+          {
+            "id": "q0-0",
+            "text": "is"
+          },
+          {
+            "id": "q0-1",
+            "text": "are"
+          },
+          {
+            "id": "q0-2",
+            "text": "am"
+          }
+        ],
+        "accepted": [
+          "q0-2"
+        ],
+        "reason": "Use am with I: I am Aida."
+      },
+      {
+        "text": "Aida and Ben introduce themselves together. Choose the sentence.",
+        "choices": [
+          {
+            "id": "q1-0",
+            "text": "They am students."
+          },
+          {
+            "id": "q1-1",
+            "text": "We are students."
+          },
+          {
+            "id": "q1-2",
+            "text": "We is students."
+          }
+        ],
+        "accepted": [
+          "q1-1"
+        ],
+        "reason": "Use we for the speakers together and are for a plural subject."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-1b-v1",
+    "kind": "short",
+    "stage": "practice",
+    "title": "1B · One world",
+    "instruction": "Read the situation. Type the missing word or short answer.",
+    "source": "Mika is from Japan. Leo is from Brazil. Leo is 24, and Mika is 21.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [],
+    "prompts": [
+      {
+        "text": "Is Leo from Japan? Complete: No, he ___.",
+        "accepted": [
+          "is not",
+          "isn’t",
+          "isn't"
+        ],
+        "reason": "Leo is from Brazil. Use is not/isn’t with he."
+      },
+      {
+        "text": "How old is Leo? Write the number.",
+        "accepted": [
+          "24"
+        ],
+        "reason": "Leo is 24; Mika is 21."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-1c-v1",
+    "kind": "match",
+    "stage": "practice",
+    "title": "1C · What’s your email?",
+    "instruction": "Match each clue with one answer. Use each answer once.",
+    "source": "Nora writes her email on the board. Omar asks the teacher to repeat the spelling.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [
+      {
+        "id": "1",
+        "text": "Can you repeat that, please?"
+      },
+      {
+        "id": "0",
+        "text": "my"
+      }
+    ],
+    "prompts": [
+      {
+        "text": "Nora says: This is ___ email address.",
+        "accepted": [
+          "0"
+        ],
+        "reason": "The speaker uses my for her own email address."
+      },
+      {
+        "text": "You do not hear the spelling. Choose the classroom request.",
+        "accepted": [
+          "1"
+        ],
+        "reason": "Ask for repetition when you do not hear or understand."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-2a-v1",
+    "kind": "short",
+    "stage": "practice",
+    "title": "2A · Are you tidy or untidy?",
+    "instruction": "Read the situation. Type the missing word or short answer.",
+    "source": "A desk has one diary on it. Two dictionaries are under the desk, and a charger is in a bag.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [],
+    "prompts": [
+      {
+        "text": "Complete the plural: one dictionary, two ___.",
+        "accepted": [
+          "dictionaries"
+        ],
+        "reason": "Change consonant + y to -ies."
+      },
+      {
+        "text": "Where is the charger? Complete: ___ the bag.",
+        "accepted": [
+          "in",
+          "In"
+        ],
+        "reason": "The charger is inside the bag."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-2b-v1",
+    "kind": "decision",
+    "stage": "practice",
+    "title": "2B · Made in America",
+    "instruction": "Read the situation and choose the best answer for each question.",
+    "source": "A shop sells a red American bag and two small blue notebooks. The bag is very expensive.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [
+      {
+        "id": "q0-0",
+        "text": "a bag American red"
+      },
+      {
+        "id": "q0-1",
+        "text": "a red American bag"
+      },
+      {
+        "id": "q0-2",
+        "text": "an American bag red"
+      },
+      {
+        "id": "q1-0",
+        "text": "two small blue notebooks"
+      },
+      {
+        "id": "q1-1",
+        "text": "two notebooks small blue"
+      },
+      {
+        "id": "q1-2",
+        "text": "two small blues notebooks"
+      }
+    ],
+    "prompts": [
+      {
+        "text": "Choose the correct description.",
+        "choices": [
+          {
+            "id": "q0-0",
+            "text": "a bag American red"
+          },
+          {
+            "id": "q0-1",
+            "text": "a red American bag"
+          },
+          {
+            "id": "q0-2",
+            "text": "an American bag red"
+          }
+        ],
+        "accepted": [
+          "q0-1"
+        ],
+        "reason": "Adjectives come before the noun; red describes its colour."
+      },
+      {
+        "text": "Which phrase describes the notebooks?",
+        "choices": [
+          {
+            "id": "q1-0",
+            "text": "two small blue notebooks"
+          },
+          {
+            "id": "q1-1",
+            "text": "two notebooks small blue"
+          },
+          {
+            "id": "q1-2",
+            "text": "two small blues notebooks"
+          }
+        ],
+        "accepted": [
+          "q1-0"
+        ],
+        "reason": "Adjectives come before nouns and do not take a plural -s."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-2c-v1",
+    "kind": "repair",
+    "stage": "practice",
+    "title": "2C · Slow down!",
+    "instruction": "Correct the marked part. Type only the replacement requested.",
+    "source": "Ben is tired and worried before a test. Aida suggests a short break and asks him to speak slowly.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [],
+    "prompts": [
+      {
+        "text": "Correct: Let’s TO TAKE a break. Replace TO TAKE.",
+        "accepted": [
+          "take"
+        ],
+        "reason": "Use let’s + base verb, without to."
+      },
+      {
+        "text": "Correct: SPEAKS slowly, please. Replace SPEAKS.",
+        "accepted": [
+          "Speak"
+        ],
+        "reason": "Use the base verb for an instruction."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-pe1-v1",
+    "kind": "sequence",
+    "stage": "practice",
+    "title": "PE1 · Checking in",
+    "instruction": "Put the steps in a sensible order. Use each step once.",
+    "source": "A guest named Dana Green has a reservation. The receptionist checks her name, gives her a key and says the lift is on the right.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [
+      {
+        "id": "1",
+        "text": "Confirm your room number and take the key."
+      },
+      {
+        "id": "2",
+        "text": "Ask where the lift is and go to your room."
+      },
+      {
+        "id": "0",
+        "text": "Say your name and explain that you have a reservation."
+      }
+    ],
+    "prompts": [
+      {
+        "text": "First",
+        "accepted": [
+          "0"
+        ],
+        "reason": "The receptionist needs your booking details first."
+      },
+      {
+        "text": "Next",
+        "accepted": [
+          "1"
+        ],
+        "reason": "Confirm the details before going to the room."
+      },
+      {
+        "text": "Last",
+        "accepted": [
+          "2"
+        ],
+        "reason": "Ask for directions after checking in."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-pe2-v1",
+    "kind": "decision",
+    "stage": "practice",
+    "title": "PE2 · Buying a coffee",
+    "instruction": "Read the situation and choose the best answer for each question.",
+    "source": "A coffee costs £2.40 and tea costs £1.80. The café closes at 6:30. You want tea to take away.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [
+      {
+        "id": "q0-0",
+        "text": "A tea to take away, please."
+      },
+      {
+        "id": "q0-1",
+        "text": "A coffee to have here, please."
+      },
+      {
+        "id": "q0-2",
+        "text": "Two teas to have here, please."
+      },
+      {
+        "id": "q1-0",
+        "text": "Half past five."
+      },
+      {
+        "id": "q1-1",
+        "text": "A quarter to six."
+      },
+      {
+        "id": "q1-2",
+        "text": "Half past six."
+      }
+    ],
+    "prompts": [
+      {
+        "text": "Which order matches your plan?",
+        "choices": [
+          {
+            "id": "q0-0",
+            "text": "A tea to take away, please."
+          },
+          {
+            "id": "q0-1",
+            "text": "A coffee to have here, please."
+          },
+          {
+            "id": "q0-2",
+            "text": "Two teas to have here, please."
+          }
+        ],
+        "accepted": [
+          "q0-0"
+        ],
+        "reason": "Choose tea and say to take away."
+      },
+      {
+        "text": "What time does the café close?",
+        "choices": [
+          {
+            "id": "q1-0",
+            "text": "Half past five."
+          },
+          {
+            "id": "q1-1",
+            "text": "A quarter to six."
+          },
+          {
+            "id": "q1-2",
+            "text": "Half past six."
+          }
+        ],
+        "accepted": [
+          "q1-2"
+        ],
+        "reason": "6:30 is half past six."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-3a-v1",
+    "kind": "repair",
+    "stage": "practice",
+    "title": "3A · Britain: the good and the bad",
+    "instruction": "Correct the marked part. Type only the replacement requested.",
+    "source": "Lina lives in Bristol. She cooks dinner at home, but she does not drive to work. She walks.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [],
+    "prompts": [
+      {
+        "text": "Correct: She COOK dinner at home. Replace COOK.",
+        "accepted": [
+          "cooks"
+        ],
+        "reason": "Add -s to a present-simple verb after she."
+      },
+      {
+        "text": "Correct: She doesn’t DRIVES to work. Replace DRIVES.",
+        "accepted": [
+          "drive"
+        ],
+        "reason": "Use the base verb after doesn’t."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-3b-v1",
+    "kind": "match",
+    "stage": "practice",
+    "title": "3B · 9 to 5",
+    "instruction": "Match each clue with one answer. Use each answer once.",
+    "source": "Amir is a chef at a hotel. He starts work at nine and finishes at five. His sister is a nurse.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [
+      {
+        "id": "1",
+        "text": "Does your sister work at night?"
+      },
+      {
+        "id": "0",
+        "text": "Where do you work?"
+      }
+    ],
+    "prompts": [
+      {
+        "text": "Ask about Amir’s workplace.",
+        "accepted": [
+          "0"
+        ],
+        "reason": "Use where to ask about a workplace."
+      },
+      {
+        "text": "Ask whether his sister works at night.",
+        "accepted": [
+          "1"
+        ],
+        "reason": "Use does + subject + base verb for a third-person question."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-3c-v1",
+    "kind": "short",
+    "stage": "practice",
+    "title": "3C · Love me, love my dog",
+    "instruction": "Read the situation. Type the missing word or short answer.",
+    "source": "Maya has a dog called Pepper. She walks Pepper in the park every morning. You want to learn about their routine.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [],
+    "prompts": [
+      {
+        "text": "Complete: ___ do you walk your dog? In the park.",
+        "accepted": [
+          "Where"
+        ],
+        "reason": "Where asks about place."
+      },
+      {
+        "text": "Put these words in order: your dog / does / what / eat",
+        "accepted": [
+          "What does your dog eat?",
+          "What does your dog eat"
+        ],
+        "reason": "Question word + does + subject + base verb."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-4a-v1",
+    "kind": "decision",
+    "stage": "practice",
+    "title": "4A · Family photos",
+    "instruction": "Read the situation and choose the best answer for each question.",
+    "source": "In a family photo, Sara is beside her brother Dan. Dan holds his daughter’s red hat. Sara holds her mother’s bag.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [
+      {
+        "id": "q0-0",
+        "text": "His mother’s hat."
+      },
+      {
+        "id": "q0-1",
+        "text": "His daughter’s hat."
+      },
+      {
+        "id": "q0-2",
+        "text": "His sister’s hat."
+      },
+      {
+        "id": "q1-0",
+        "text": "her mother’s bag"
+      },
+      {
+        "id": "q1-1",
+        "text": "her mothers bag"
+      },
+      {
+        "id": "q1-2",
+        "text": "her mother bag"
+      }
+    ],
+    "prompts": [
+      {
+        "text": "Whose hat does Dan hold?",
+        "choices": [
+          {
+            "id": "q0-0",
+            "text": "His mother’s hat."
+          },
+          {
+            "id": "q0-1",
+            "text": "His daughter’s hat."
+          },
+          {
+            "id": "q0-2",
+            "text": "His sister’s hat."
+          }
+        ],
+        "accepted": [
+          "q0-1"
+        ],
+        "reason": "The text says Dan holds his daughter’s red hat."
+      },
+      {
+        "text": "Sara’s mother owns the bag. Choose the correct phrase.",
+        "choices": [
+          {
+            "id": "q1-0",
+            "text": "her mother’s bag"
+          },
+          {
+            "id": "q1-1",
+            "text": "her mothers bag"
+          },
+          {
+            "id": "q1-2",
+            "text": "her mother bag"
+          }
+        ],
+        "accepted": [
+          "q1-0"
+        ],
+        "reason": "One person’s possession takes ’s."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-4b-v1",
+    "kind": "short",
+    "stage": "practice",
+    "title": "4B · From morning to night",
+    "instruction": "Read the situation. Type the missing word or short answer.",
+    "source": "On weekdays, Aida gets up at seven. She has breakfast in the kitchen and goes to university at eight.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [],
+    "prompts": [
+      {
+        "text": "Complete: She gets up ___ seven.",
+        "accepted": [
+          "at"
+        ],
+        "reason": "Use at with a clock time."
+      },
+      {
+        "text": "Complete: She goes ___ university.",
+        "accepted": [
+          "to"
+        ],
+        "reason": "Use to for movement towards a place."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-4c-v1",
+    "kind": "match",
+    "stage": "practice",
+    "title": "4C · Blue Zones",
+    "instruction": "Match each clue with one answer. Use each answer once.",
+    "source": "In a fictional town, Jo walks every day. She eats with her family on Sundays and never drives to the local shop.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [
+      {
+        "id": "1",
+        "text": "Jo never drives to the local shop."
+      },
+      {
+        "id": "0",
+        "text": "Every day."
+      }
+    ],
+    "prompts": [
+      {
+        "text": "How often does Jo walk?",
+        "accepted": [
+          "0"
+        ],
+        "reason": "The text gives this exact frequency."
+      },
+      {
+        "text": "Which sentence keeps never in the usual position?",
+        "accepted": [
+          "1"
+        ],
+        "reason": "Put never before a main verb such as drives."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-5a-v1",
+    "kind": "decision",
+    "stage": "practice",
+    "title": "5A · Vote for me!",
+    "instruction": "Read the situation and choose the best answer for each question.",
+    "source": "Two students want to lead the music club. Ali can play the guitar and organise events. Jo cannot play an instrument, but she can design posters.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [
+      {
+        "id": "q0-0",
+        "text": "Jo can design posters."
+      },
+      {
+        "id": "q0-1",
+        "text": "Jo can play the guitar."
+      },
+      {
+        "id": "q0-2",
+        "text": "Ali cannot organise events."
+      },
+      {
+        "id": "q1-0",
+        "text": "Does Ali can play the guitar?"
+      },
+      {
+        "id": "q1-1",
+        "text": "Can Ali plays the guitar?"
+      },
+      {
+        "id": "q1-2",
+        "text": "Can Ali play the guitar?"
+      }
+    ],
+    "prompts": [
+      {
+        "text": "Which statement is supported?",
+        "choices": [
+          {
+            "id": "q0-0",
+            "text": "Jo can design posters."
+          },
+          {
+            "id": "q0-1",
+            "text": "Jo can play the guitar."
+          },
+          {
+            "id": "q0-2",
+            "text": "Ali cannot organise events."
+          }
+        ],
+        "accepted": [
+          "q0-0"
+        ],
+        "reason": "Jo’s useful ability is designing posters."
+      },
+      {
+        "text": "Choose a correct ability question.",
+        "choices": [
+          {
+            "id": "q1-0",
+            "text": "Does Ali can play the guitar?"
+          },
+          {
+            "id": "q1-1",
+            "text": "Can Ali plays the guitar?"
+          },
+          {
+            "id": "q1-2",
+            "text": "Can Ali play the guitar?"
+          }
+        ],
+        "accepted": [
+          "q1-2"
+        ],
+        "reason": "Use can + subject + base verb."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-5b-v1",
+    "kind": "repair",
+    "stage": "practice",
+    "title": "5B · A quiet life?",
+    "instruction": "Correct the marked part. Type only the replacement requested.",
+    "source": "It is late at night. The neighbours are having a party. A dog is barking and two people are singing.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [],
+    "prompts": [
+      {
+        "text": "Correct: The dog IS BARK now. Replace IS BARK.",
+        "accepted": [
+          "is barking"
+        ],
+        "reason": "Present continuous uses be + verb-ing."
+      },
+      {
+        "text": "Correct: Two people IS singing. Replace IS.",
+        "accepted": [
+          "are"
+        ],
+        "reason": "Use are with a plural subject."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-5c-v1",
+    "kind": "decision",
+    "stage": "practice",
+    "title": "5C · A city for all seasons",
+    "instruction": "Read the situation and choose the best answer for each question.",
+    "source": "Ella usually wears a coat in winter. Today it is warm, so she is wearing a light shirt.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [
+      {
+        "id": "q0-0",
+        "text": "Ella usually wears a coat."
+      },
+      {
+        "id": "q0-1",
+        "text": "Ella usually is wear a coat."
+      },
+      {
+        "id": "q0-2",
+        "text": "Ella usually wearing a coat."
+      },
+      {
+        "id": "q1-0",
+        "text": "She wear a light shirt today."
+      },
+      {
+        "id": "q1-1",
+        "text": "She wearing a light shirt."
+      },
+      {
+        "id": "q1-2",
+        "text": "She is wearing a light shirt."
+      }
+    ],
+    "prompts": [
+      {
+        "text": "Choose the usual winter routine.",
+        "choices": [
+          {
+            "id": "q0-0",
+            "text": "Ella usually wears a coat."
+          },
+          {
+            "id": "q0-1",
+            "text": "Ella usually is wear a coat."
+          },
+          {
+            "id": "q0-2",
+            "text": "Ella usually wearing a coat."
+          }
+        ],
+        "accepted": [
+          "q0-0"
+        ],
+        "reason": "Use present simple with a regular routine."
+      },
+      {
+        "text": "Choose the action happening today.",
+        "choices": [
+          {
+            "id": "q1-0",
+            "text": "She wear a light shirt today."
+          },
+          {
+            "id": "q1-1",
+            "text": "She wearing a light shirt."
+          },
+          {
+            "id": "q1-2",
+            "text": "She is wearing a light shirt."
+          }
+        ],
+        "accepted": [
+          "q1-2"
+        ],
+        "reason": "Use present continuous for the current situation."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-6a-v1",
+    "kind": "short",
+    "stage": "practice",
+    "title": "6A · A North African story",
+    "instruction": "Read the situation. Type the missing word or short answer.",
+    "source": "In an original desert story, a traveller meets two children. He gives the children water. They help the traveller find the village.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [],
+    "prompts": [
+      {
+        "text": "Replace the children: He gives ___ water.",
+        "accepted": [
+          "them"
+        ],
+        "reason": "Use them as an object pronoun for the children."
+      },
+      {
+        "text": "Replace the traveller: They help ___.",
+        "accepted": [
+          "him"
+        ],
+        "reason": "Use him as the object pronoun for the male traveller."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-6b-v1",
+    "kind": "match",
+    "stage": "practice",
+    "title": "6B · The third Friday in June",
+    "instruction": "Match each clue with one answer. Use each answer once.",
+    "source": "The club concert is on the third Friday in June. Aida likes singing. Ben likes listening, but he does not like dancing.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [
+      {
+        "id": "1",
+        "text": "the third Friday in June"
+      },
+      {
+        "id": "0",
+        "text": "listening"
+      }
+    ],
+    "prompts": [
+      {
+        "text": "Choose Ben’s preferred activity.",
+        "accepted": [
+          "0"
+        ],
+        "reason": "The text says Ben likes listening."
+      },
+      {
+        "text": "Write the date phrase in words: the 3rd Friday in June.",
+        "accepted": [
+          "1"
+        ],
+        "reason": "Use the ordinal number third for 3rd."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-6c-v1",
+    "kind": "repair",
+    "stage": "practice",
+    "title": "6C · Making music",
+    "instruction": "Correct the marked part. Type only the replacement requested.",
+    "source": "Aida is a singer. She plays the piano and likes jazz. Her friend wants to ask about her music.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [],
+    "prompts": [
+      {
+        "text": "Correct: ARE you like jazz? Replace ARE.",
+        "accepted": [
+          "Do"
+        ],
+        "reason": "Use do with the main verb like."
+      },
+      {
+        "text": "Correct: DO you a singer? Replace DO.",
+        "accepted": [
+          "Are"
+        ],
+        "reason": "A singer is a noun phrase: ask with be."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-pe3-v1",
+    "kind": "decision",
+    "stage": "practice",
+    "title": "PE3 · Buying clothes",
+    "instruction": "Read the situation and choose the best answer for each question.",
+    "source": "You want a medium blue jacket. The assistant has small and medium jackets. The changing rooms are downstairs.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [
+      {
+        "id": "q0-0",
+        "text": "Where is the bus stop?"
+      },
+      {
+        "id": "q0-1",
+        "text": "Do you have this in medium?"
+      },
+      {
+        "id": "q0-2",
+        "text": "Do you have this in small?"
+      },
+      {
+        "id": "q1-0",
+        "text": "Can I try it on?"
+      },
+      {
+        "id": "q1-1",
+        "text": "Can I take it away as a drink?"
+      },
+      {
+        "id": "q1-2",
+        "text": "What time does the train leave?"
+      }
+    ],
+    "prompts": [
+      {
+        "text": "Ask for the correct size.",
+        "choices": [
+          {
+            "id": "q0-0",
+            "text": "Where is the bus stop?"
+          },
+          {
+            "id": "q0-1",
+            "text": "Do you have this in medium?"
+          },
+          {
+            "id": "q0-2",
+            "text": "Do you have this in small?"
+          }
+        ],
+        "accepted": [
+          "q0-1"
+        ],
+        "reason": "Ask for medium, the size you need."
+      },
+      {
+        "text": "You want to check the fit. What do you ask?",
+        "choices": [
+          {
+            "id": "q1-0",
+            "text": "Can I try it on?"
+          },
+          {
+            "id": "q1-1",
+            "text": "Can I take it away as a drink?"
+          },
+          {
+            "id": "q1-2",
+            "text": "What time does the train leave?"
+          }
+        ],
+        "accepted": [
+          "q1-0"
+        ],
+        "reason": "Try it on means put it on to check the fit."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-pe4-v1",
+    "kind": "sequence",
+    "stage": "practice",
+    "title": "PE4 · Asking the way",
+    "instruction": "Put the steps in a sensible order. Use each step once.",
+    "source": "From the station, go straight on. Turn left at the bridge. The museum is opposite the bank.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [
+      {
+        "id": "1",
+        "text": "Turn left at the bridge."
+      },
+      {
+        "id": "2",
+        "text": "Look for the museum opposite the bank."
+      },
+      {
+        "id": "0",
+        "text": "Leave the station and go straight on."
+      }
+    ],
+    "prompts": [
+      {
+        "text": "First",
+        "accepted": [
+          "0"
+        ],
+        "reason": "Start from the station."
+      },
+      {
+        "text": "Next",
+        "accepted": [
+          "1"
+        ],
+        "reason": "The bridge is the turning point."
+      },
+      {
+        "text": "Last",
+        "accepted": [
+          "2"
+        ],
+        "reason": "The final landmark tells you the destination."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-7a-v1",
+    "kind": "short",
+    "stage": "practice",
+    "title": "7A · Selfies",
+    "instruction": "Read the situation. Type the missing word or short answer.",
+    "source": "A selfie shows Aida and her brother at a museum last Saturday. Aida is a student now; her grandfather was a photographer.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [],
+    "prompts": [
+      {
+        "text": "Complete: We ___ at the museum last Saturday.",
+        "accepted": [
+          "were"
+        ],
+        "reason": "Use were with we in the past."
+      },
+      {
+        "text": "Complete the word for a person: photograph → ___.",
+        "accepted": [
+          "photographer"
+        ],
+        "reason": "A photographer is a person who takes photographs."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-7b-v1",
+    "kind": "repair",
+    "stage": "practice",
+    "title": "7B · Wrong name, wrong place",
+    "instruction": "Correct the marked part. Type only the replacement requested.",
+    "source": "Maya wanted to visit York, but she booked a room in a different town. She checked the address and phoned the hotel yesterday.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [],
+    "prompts": [
+      {
+        "text": "Correct: She PHONE the hotel yesterday. Replace PHONE.",
+        "accepted": [
+          "phoned"
+        ],
+        "reason": "Add -d to phone for a completed past action."
+      },
+      {
+        "text": "Correct: Did she BOOKED a room? Replace BOOKED.",
+        "accepted": [
+          "book"
+        ],
+        "reason": "After did, use the base form."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-7c-v1",
+    "kind": "match",
+    "stage": "practice",
+    "title": "7C · Happy New Year?",
+    "instruction": "Match each clue with one answer. Use each answer once.",
+    "source": "Last New Year, Sam went to a friend’s house. They had dinner at eight. Sam got home at one.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [
+      {
+        "id": "1",
+        "text": "They had dinner."
+      },
+      {
+        "id": "0",
+        "text": "went"
+      }
+    ],
+    "prompts": [
+      {
+        "text": "Choose the past form of go.",
+        "accepted": [
+          "0"
+        ],
+        "reason": "Go has the irregular past form went."
+      },
+      {
+        "text": "What did Sam and his friends do at eight?",
+        "accepted": [
+          "1"
+        ],
+        "reason": "The text says they had dinner at eight."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-8a-v1",
+    "kind": "decision",
+    "stage": "practice",
+    "title": "8A · A murder mystery",
+    "instruction": "Read the situation and choose the best answer for each question.",
+    "source": "In a fictional detective game, the lights went out at nine. The gardener heard a shout outside. The cook stayed in the kitchen.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [
+      {
+        "id": "q0-0",
+        "text": "What did you heard?"
+      },
+      {
+        "id": "q0-1",
+        "text": "What do you heard?"
+      },
+      {
+        "id": "q0-2",
+        "text": "What did you hear?"
+      },
+      {
+        "id": "q1-0",
+        "text": "A visitor."
+      },
+      {
+        "id": "q1-1",
+        "text": "The cook."
+      },
+      {
+        "id": "q1-2",
+        "text": "The gardener."
+      }
+    ],
+    "prompts": [
+      {
+        "text": "Which question checks the gardener’s evidence?",
+        "choices": [
+          {
+            "id": "q0-0",
+            "text": "What did you heard?"
+          },
+          {
+            "id": "q0-1",
+            "text": "What do you heard?"
+          },
+          {
+            "id": "q0-2",
+            "text": "What did you hear?"
+          }
+        ],
+        "accepted": [
+          "q0-2"
+        ],
+        "reason": "After did, use the base form hear."
+      },
+      {
+        "text": "Who stayed in the kitchen?",
+        "choices": [
+          {
+            "id": "q1-0",
+            "text": "A visitor."
+          },
+          {
+            "id": "q1-1",
+            "text": "The cook."
+          },
+          {
+            "id": "q1-2",
+            "text": "The gardener."
+          }
+        ],
+        "accepted": [
+          "q1-1"
+        ],
+        "reason": "The cook stayed in the kitchen; the gardener heard a shout."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-8b-v1",
+    "kind": "short",
+    "stage": "practice",
+    "title": "8B · A house with a history",
+    "instruction": "Read the situation. Type the missing word or short answer.",
+    "source": "An old house has a kitchen, two bedrooms and a study. There are some books in the study, but there are no chairs.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [],
+    "prompts": [
+      {
+        "text": "Complete: There ___ two bedrooms.",
+        "accepted": [
+          "are"
+        ],
+        "reason": "Use are with a plural noun."
+      },
+      {
+        "text": "Complete the question: Are there ___ chairs in the study?",
+        "accepted": [
+          "any"
+        ],
+        "reason": "Use any in this neutral question about plural things."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-8c-v1",
+    "kind": "repair",
+    "stage": "practice",
+    "title": "8C · Room 333",
+    "instruction": "Correct the marked part. Type only the replacement requested.",
+    "source": "Yesterday Room 333 had two chairs by the window and a bag under the bed. Today the room is empty.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [],
+    "prompts": [
+      {
+        "text": "Correct: There WAS two chairs yesterday. Replace WAS.",
+        "accepted": [
+          "were"
+        ],
+        "reason": "Use were with the plural two chairs."
+      },
+      {
+        "text": "Correct: There WERE a bag under the bed. Replace WERE.",
+        "accepted": [
+          "was"
+        ],
+        "reason": "Use was with one bag."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-9a-v1",
+    "kind": "match",
+    "stage": "practice",
+    "title": "9A · #mydinnerlastnight",
+    "instruction": "Match each clue with one answer. Use each answer once.",
+    "source": "Jo posts a photo of dinner: an egg, some rice and two carrots. There is no bread.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [
+      {
+        "id": "1",
+        "text": "an egg"
+      },
+      {
+        "id": "0",
+        "text": "rice"
+      }
+    ],
+    "prompts": [
+      {
+        "text": "Which food is uncountable here?",
+        "accepted": [
+          "0"
+        ],
+        "reason": "Rice is treated as uncountable in this meal description."
+      },
+      {
+        "text": "Choose the correct egg phrase.",
+        "accepted": [
+          "1"
+        ],
+        "reason": "Use an before the vowel sound in egg."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-9b-v1",
+    "kind": "short",
+    "stage": "practice",
+    "title": "9B · White gold",
+    "instruction": "Read the situation. Type the missing word or short answer.",
+    "source": "The shopping list has two bottles of milk, a packet of rice and six apples. There is very little sugar at home.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [],
+    "prompts": [
+      {
+        "text": "Complete: How ___ milk do we need?",
+        "accepted": [
+          "much"
+        ],
+        "reason": "Milk is uncountable: use how much."
+      },
+      {
+        "text": "Complete: How ___ apples do we need?",
+        "accepted": [
+          "many"
+        ],
+        "reason": "Apples are countable plural: use how many."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-9c-v1",
+    "kind": "decision",
+    "stage": "practice",
+    "title": "9C · Facts and figures",
+    "instruction": "Read the situation and choose the best answer for each question.",
+    "source": "Town A has 12,000 people. Town B has 25,000. A bus ticket in A costs £2; in B it costs £3.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [
+      {
+        "id": "q0-0",
+        "text": "Town B is big than Town A."
+      },
+      {
+        "id": "q0-1",
+        "text": "Town B is bigger than Town A."
+      },
+      {
+        "id": "q0-2",
+        "text": "Town A is bigger than Town B."
+      },
+      {
+        "id": "q1-0",
+        "text": "A ticket in A is cheaper than a ticket in B."
+      },
+      {
+        "id": "q1-1",
+        "text": "A ticket in B is cheaper than a ticket in A."
+      },
+      {
+        "id": "q1-2",
+        "text": "The tickets cost the same."
+      }
+    ],
+    "prompts": [
+      {
+        "text": "Compare the populations.",
+        "choices": [
+          {
+            "id": "q0-0",
+            "text": "Town B is big than Town A."
+          },
+          {
+            "id": "q0-1",
+            "text": "Town B is bigger than Town A."
+          },
+          {
+            "id": "q0-2",
+            "text": "Town A is bigger than Town B."
+          }
+        ],
+        "accepted": [
+          "q0-1"
+        ],
+        "reason": "25,000 is more than 12,000; use bigger than."
+      },
+      {
+        "text": "Compare the tickets.",
+        "choices": [
+          {
+            "id": "q1-0",
+            "text": "A ticket in A is cheaper than a ticket in B."
+          },
+          {
+            "id": "q1-1",
+            "text": "A ticket in B is cheaper than a ticket in A."
+          },
+          {
+            "id": "q1-2",
+            "text": "The tickets cost the same."
+          }
+        ],
+        "accepted": [
+          "q1-0"
+        ],
+        "reason": "£2 is less than £3."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-10a-v1",
+    "kind": "short",
+    "stage": "practice",
+    "title": "10A · The most dangerous place…",
+    "instruction": "Read the situation. Type the missing word or short answer.",
+    "source": "In a fictional adventure park, the green trail is easy, the blue trail is difficult and the red trail is the most difficult. Visitors must choose carefully.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [],
+    "prompts": [
+      {
+        "text": "Complete: The red trail is the ___ difficult.",
+        "accepted": [
+          "most"
+        ],
+        "reason": "Use the most before a longer adjective such as difficult."
+      },
+      {
+        "text": "Which trail is the easiest?",
+        "accepted": [
+          "the green trail",
+          "green trail",
+          "green"
+        ],
+        "reason": "The green trail is described as easy and the others as more difficult."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-10b-v1",
+    "kind": "sequence",
+    "stage": "practice",
+    "title": "10B · Five continents in a day",
+    "instruction": "Put the steps in a sensible order. Use each step once.",
+    "source": "Lina and Jo plan a day in a city. They are going to visit the museum in the morning and rent bikes after lunch.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [
+      {
+        "id": "1",
+        "text": "Rent bikes."
+      },
+      {
+        "id": "0",
+        "text": "Visit the museum."
+      }
+    ],
+    "prompts": [
+      {
+        "text": "Morning",
+        "accepted": [
+          "0"
+        ],
+        "reason": "The museum is their morning plan."
+      },
+      {
+        "text": "After lunch",
+        "accepted": [
+          "1"
+        ],
+        "reason": "They are going to rent bikes after lunch."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-10c-v1",
+    "kind": "decision",
+    "stage": "practice",
+    "title": "10C · The fortune teller",
+    "instruction": "Read the situation and choose the best answer for each question.",
+    "source": "At a school fair, a pretend fortune teller makes predictions from picture cards. One card shows dark clouds. Another shows a very full bus stop.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [
+      {
+        "id": "q0-0",
+        "text": "It is going to rain."
+      },
+      {
+        "id": "q0-1",
+        "text": "It is going rain."
+      },
+      {
+        "id": "q0-2",
+        "text": "It going to rain."
+      },
+      {
+        "id": "q1-0",
+        "text": "The bus is definitely empty."
+      },
+      {
+        "id": "q1-1",
+        "text": "There are no passengers anywhere."
+      },
+      {
+        "id": "q1-2",
+        "text": "The bus is going to be crowded."
+      }
+    ],
+    "prompts": [
+      {
+        "text": "Predict from the dark clouds.",
+        "choices": [
+          {
+            "id": "q0-0",
+            "text": "It is going to rain."
+          },
+          {
+            "id": "q0-1",
+            "text": "It is going rain."
+          },
+          {
+            "id": "q0-2",
+            "text": "It going to rain."
+          }
+        ],
+        "accepted": [
+          "q0-0"
+        ],
+        "reason": "Use be going to + base verb for a prediction from evidence."
+      },
+      {
+        "text": "Predict from many people waiting for a bus.",
+        "choices": [
+          {
+            "id": "q1-0",
+            "text": "The bus is definitely empty."
+          },
+          {
+            "id": "q1-1",
+            "text": "There are no passengers anywhere."
+          },
+          {
+            "id": "q1-2",
+            "text": "The bus is going to be crowded."
+          }
+        ],
+        "accepted": [
+          "q1-2"
+        ],
+        "reason": "Many people waiting are evidence for a crowded bus; a prediction is not a guarantee."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-11a-v1",
+    "kind": "repair",
+    "stage": "practice",
+    "title": "11A · Culture shock",
+    "instruction": "Correct the marked part. Type only the replacement requested.",
+    "source": "A visitor asks for help in a new city. The assistant speaks slowly and politely. The visitor understands her well.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [],
+    "prompts": [
+      {
+        "text": "Correct: She speaks POLITE. Replace POLITE.",
+        "accepted": [
+          "politely"
+        ],
+        "reason": "Use an adverb to describe how she speaks."
+      },
+      {
+        "text": "Correct: The visitor understands her GOOD. Replace GOOD.",
+        "accepted": [
+          "well"
+        ],
+        "reason": "Well is the usual adverb related to good."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-11b-v1",
+    "kind": "short",
+    "stage": "practice",
+    "title": "11B · Experiences or things?",
+    "instruction": "Read the situation. Type the missing word or short answer.",
+    "source": "Sam wants to learn pottery, and Aida hopes to visit a new city. They prefer an experience to another object.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [],
+    "prompts": [
+      {
+        "text": "Complete: Sam wants ___ learn pottery.",
+        "accepted": [
+          "to"
+        ],
+        "reason": "Use want + to + base verb."
+      },
+      {
+        "text": "Complete: Aida hopes to ___ a new city.",
+        "accepted": [
+          "visit"
+        ],
+        "reason": "After to, use the base verb visit."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-11c-v1",
+    "kind": "decision",
+    "stage": "practice",
+    "title": "11C · How smart is your phone?",
+    "instruction": "Read the situation and choose the best answer for each question.",
+    "source": "Maya uses the internet to practise English. She goes to university on weekdays and keeps her phone in her bag during class.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [
+      {
+        "id": "q0-0",
+        "text": "use an internet"
+      },
+      {
+        "id": "q0-1",
+        "text": "use internet a"
+      },
+      {
+        "id": "q0-2",
+        "text": "use the internet"
+      },
+      {
+        "id": "q1-0",
+        "text": "go to an university"
+      },
+      {
+        "id": "q1-1",
+        "text": "go to university"
+      },
+      {
+        "id": "q1-2",
+        "text": "go to the university a"
+      }
+    ],
+    "prompts": [
+      {
+        "text": "Choose the usual expression.",
+        "choices": [
+          {
+            "id": "q0-0",
+            "text": "use an internet"
+          },
+          {
+            "id": "q0-1",
+            "text": "use internet a"
+          },
+          {
+            "id": "q0-2",
+            "text": "use the internet"
+          }
+        ],
+        "accepted": [
+          "q0-2"
+        ],
+        "reason": "In this expression, use the internet."
+      },
+      {
+        "text": "Choose the usual student-routine expression.",
+        "choices": [
+          {
+            "id": "q1-0",
+            "text": "go to an university"
+          },
+          {
+            "id": "q1-1",
+            "text": "go to university"
+          },
+          {
+            "id": "q1-2",
+            "text": "go to the university a"
+          }
+        ],
+        "accepted": [
+          "q1-1"
+        ],
+        "reason": "For the usual activity of being a student, say go to university."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-12a-v1",
+    "kind": "repair",
+    "stage": "practice",
+    "title": "12A · I’ve seen it ten times!",
+    "instruction": "Correct the marked part. Type only the replacement requested.",
+    "source": "Mira loves a film. She has seen it ten times, but her brother has never seen it.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [],
+    "prompts": [
+      {
+        "text": "Correct: She has SAW it ten times. Replace SAW.",
+        "accepted": [
+          "seen"
+        ],
+        "reason": "Present perfect uses have/has + past participle: seen."
+      },
+      {
+        "text": "Correct: Her brother HAVE never seen it. Replace HAVE.",
+        "accepted": [
+          "has"
+        ],
+        "reason": "Use has with her brother."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-12b-v1",
+    "kind": "match",
+    "stage": "practice",
+    "title": "12B · He’s been everywhere!",
+    "instruction": "Match each clue with one answer. Use each answer once.",
+    "source": "Ali has visited several cities. He went to Almaty last summer and bought a postcard there.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [
+      {
+        "id": "1",
+        "text": "He went to Almaty last summer."
+      },
+      {
+        "id": "0",
+        "text": "Ali has visited several cities."
+      }
+    ],
+    "prompts": [
+      {
+        "text": "Choose the life-experience sentence without a finished time.",
+        "accepted": [
+          "0"
+        ],
+        "reason": "Present perfect describes his experience without a finished past time."
+      },
+      {
+        "text": "Choose the sentence with a finished past time.",
+        "accepted": [
+          "1"
+        ],
+        "reason": "Last summer is a finished past time, so use past simple."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-12c-v1",
+    "kind": "decision",
+    "stage": "practice",
+    "title": "12C · The English File interview",
+    "instruction": "Read the situation and choose the best answer for each question.",
+    "source": "You interview a new classmate about daily life, yesterday and life experiences. Ask clear questions before writing a short profile.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [
+      {
+        "id": "q0-0",
+        "text": "What you did yesterday?"
+      },
+      {
+        "id": "q0-1",
+        "text": "What did you do yesterday?"
+      },
+      {
+        "id": "q0-2",
+        "text": "What did you did yesterday?"
+      },
+      {
+        "id": "q1-0",
+        "text": "Have you ever visited Astana?"
+      },
+      {
+        "id": "q1-1",
+        "text": "Did you ever visited Astana?"
+      },
+      {
+        "id": "q1-2",
+        "text": "Have you ever visit Astana?"
+      }
+    ],
+    "prompts": [
+      {
+        "text": "Ask about yesterday.",
+        "choices": [
+          {
+            "id": "q0-0",
+            "text": "What you did yesterday?"
+          },
+          {
+            "id": "q0-1",
+            "text": "What did you do yesterday?"
+          },
+          {
+            "id": "q0-2",
+            "text": "What did you did yesterday?"
+          }
+        ],
+        "accepted": [
+          "q0-1"
+        ],
+        "reason": "Use question word + did + subject + base verb."
+      },
+      {
+        "text": "Ask about a life experience.",
+        "choices": [
+          {
+            "id": "q1-0",
+            "text": "Have you ever visited Astana?"
+          },
+          {
+            "id": "q1-1",
+            "text": "Did you ever visited Astana?"
+          },
+          {
+            "id": "q1-2",
+            "text": "Have you ever visit Astana?"
+          }
+        ],
+        "accepted": [
+          "q1-0"
+        ],
+        "reason": "Use have + subject + ever + past participle."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-pe5-v1",
+    "kind": "sequence",
+    "stage": "practice",
+    "title": "PE5 · Ordering a meal",
+    "instruction": "Put the steps in a sensible order. Use each step once.",
+    "source": "You want vegetable soup and still water. After lunch, you want the bill and would like to pay by card.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [
+      {
+        "id": "1",
+        "text": "Ask for the bill after your meal."
+      },
+      {
+        "id": "2",
+        "text": "Ask whether you can pay by card."
+      },
+      {
+        "id": "0",
+        "text": "Order vegetable soup and still water politely."
+      }
+    ],
+    "prompts": [
+      {
+        "text": "First",
+        "accepted": [
+          "0"
+        ],
+        "reason": "Tell the server what you want to eat and drink."
+      },
+      {
+        "text": "Next",
+        "accepted": [
+          "1"
+        ],
+        "reason": "The bill comes after you finish your meal."
+      },
+      {
+        "text": "Last",
+        "accepted": [
+          "2"
+        ],
+        "reason": "Check the payment method before paying."
+      }
+    ]
+  },
+  {
+    "id": "book-topic-pe6-v1",
+    "kind": "decision",
+    "stage": "practice",
+    "title": "PE6 · Getting to the airport",
+    "instruction": "Read the situation and choose the best answer for each question.",
+    "source": "The airport coach leaves at 14:30 from stop 4. The city bus leaves at 14:10 from stop 2 and does not go to the airport.",
+    "hint": "Use the situation and the language focus above. Check the meaning before choosing.",
+    "choices": [
+      {
+        "id": "q0-0",
+        "text": "The 14:30 coach from stop 4."
+      },
+      {
+        "id": "q0-1",
+        "text": "The 14:10 city bus from stop 2."
+      },
+      {
+        "id": "q0-2",
+        "text": "Any service from stop 2."
+      },
+      {
+        "id": "q1-0",
+        "text": "What time the coach leaves?"
+      },
+      {
+        "id": "q1-1",
+        "text": "What time does the coach leaves?"
+      },
+      {
+        "id": "q1-2",
+        "text": "What time does the coach leave?"
+      }
+    ],
+    "prompts": [
+      {
+        "text": "Which service should an airport passenger choose?",
+        "choices": [
+          {
+            "id": "q0-0",
+            "text": "The 14:30 coach from stop 4."
+          },
+          {
+            "id": "q0-1",
+            "text": "The 14:10 city bus from stop 2."
+          },
+          {
+            "id": "q0-2",
+            "text": "Any service from stop 2."
+          }
+        ],
+        "accepted": [
+          "q0-0"
+        ],
+        "reason": "The coach is the service that goes to the airport."
+      },
+      {
+        "text": "What should you ask to check the departure time?",
+        "choices": [
+          {
+            "id": "q1-0",
+            "text": "What time the coach leaves?"
+          },
+          {
+            "id": "q1-1",
+            "text": "What time does the coach leaves?"
+          },
+          {
+            "id": "q1-2",
+            "text": "What time does the coach leave?"
+          }
+        ],
+        "accepted": [
+          "q1-2"
+        ],
+        "reason": "Use what time + does + subject + base verb."
+      }
+    ]
+  }
+]

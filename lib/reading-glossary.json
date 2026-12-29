@@ -1,0 +1,452 @@
+[
+  {
+    "lessonId": "course-01",
+    "term": "organiser",
+    "meaning": "a person who plans an event",
+    "ru": "организатор",
+    "kk": "ұйымдастырушы",
+    "example": "Omar is the club organiser.",
+    "storyTitle": "The New Student with Four Names",
+    "storyTask": "reading-adventure-01-v1-1"
+  },
+  {
+    "lessonId": "course-01",
+    "term": "visitor",
+    "meaning": "a person coming to a place",
+    "ru": "посетитель",
+    "kk": "келуші",
+    "example": "It says ‘Visitor’.",
+    "storyTitle": "The New Student with Four Names",
+    "storyTask": "reading-adventure-01-v1-1"
+  },
+  {
+    "lessonId": "course-01",
+    "term": "introduce",
+    "meaning": "to tell people someone’s name",
+    "ru": "представлять; знакомить",
+    "kk": "таныстыру",
+    "example": "Dana introduces everyone again.",
+    "storyTitle": "The New Student with Four Names",
+    "storyTask": "reading-adventure-01-v1-1"
+  },
+  {
+    "lessonId": "course-02",
+    "term": "label",
+    "meaning": "a small piece of paper or cloth giving information",
+    "ru": "ярлык; этикетка",
+    "kk": "затбелгі",
+    "example": "Jo reads the scarf’s label.",
+    "storyTitle": "The Case of the Travelling Backpack",
+    "storyTask": "reading-adventure-02-v1-1"
+  },
+  {
+    "lessonId": "course-02",
+    "term": "scarf",
+    "meaning": "clothing worn around the neck",
+    "ru": "шарф",
+    "kk": "мойынорағыш",
+    "example": "Jo reads the scarf’s label.",
+    "storyTitle": "The Case of the Travelling Backpack",
+    "storyTask": "reading-adventure-02-v1-1"
+  },
+  {
+    "lessonId": "course-02",
+    "term": "assistant",
+    "meaning": "a person who helps customers",
+    "ru": "сотрудник бюро находок (в этом тексте)",
+    "kk": "табылған заттар бюросының қызметкері (осы мәтінде)",
+    "example": "The assistant shakes her head.",
+    "storyTitle": "The Case of the Travelling Backpack",
+    "storyTask": "reading-adventure-02-v1-1"
+  },
+  {
+    "lessonId": "course-03",
+    "term": "souvenir",
+    "meaning": "something kept to remember a place",
+    "ru": "сувенир",
+    "kk": "кәдесый",
+    "example": "Perhaps a photograph is the best souvenir after all.",
+    "storyTitle": "The Hotel That Needed a Freezer",
+    "storyTask": "reading-adventure-03-v1-1"
+  },
+  {
+    "lessonId": "course-03",
+    "term": "reception",
+    "meaning": "the place where hotel guests arrive",
+    "ru": "стойка регистрации",
+    "kk": "қабылдау орны",
+    "example": "At reception she asks, ‘Can I have a warm room, please?’ The receptionist smiles.",
+    "storyTitle": "The Hotel That Needed a Freezer",
+    "storyTask": "reading-adventure-03-v1-1"
+  },
+  {
+    "lessonId": "course-03",
+    "term": "comfortable",
+    "meaning": "feeling physically relaxed",
+    "ru": "удобный; чувствующий себя комфортно",
+    "kk": "жайлы",
+    "example": "That night she sleeps in the special bag and feels comfortable.",
+    "storyTitle": "The Hotel That Needed a Freezer",
+    "storyTask": "reading-adventure-03-v1-1"
+  },
+  {
+    "lessonId": "course-04",
+    "term": "colleague",
+    "meaning": "a person you work with",
+    "ru": "коллега",
+    "kk": "әріптес",
+    "example": "Her colleague Omar answers visitors’ questions.",
+    "storyTitle": "A Penguin with a Timetable",
+    "storyTask": "reading-adventure-04-v1-1"
+  },
+  {
+    "lessonId": "course-04",
+    "term": "curious",
+    "meaning": "wanting to know more",
+    "ru": "любопытный",
+    "kk": "білуге құмар",
+    "example": "Lina adds one more rule: keep important papers away from curious penguins.",
+    "storyTitle": "A Penguin with a Timetable",
+    "storyTask": "reading-adventure-04-v1-1"
+  },
+  {
+    "lessonId": "course-04",
+    "term": "gate",
+    "meaning": "a door in a fence",
+    "ru": "ворота; калитка",
+    "kk": "қақпа",
+    "example": "One morning, a penguin called Pip stands beside the gate with a piece of paper.",
+    "storyTitle": "A Penguin with a Timetable",
+    "storyTask": "reading-adventure-04-v1-1"
+  },
+  {
+    "lessonId": "course-05",
+    "term": "roof",
+    "meaning": "the top covering of a building",
+    "ru": "крыша",
+    "kk": "шатыр",
+    "example": "It even has a dry seat under the roof.",
+    "storyTitle": "The Bicycle and the Monday Routine",
+    "storyTask": "reading-adventure-05-v2-1"
+  },
+  {
+    "lessonId": "course-05",
+    "term": "seat",
+    "meaning": "the part of a bicycle you sit on",
+    "ru": "сиденье велосипеда",
+    "kk": "велосипед орындығы",
+    "example": "It even has a dry seat under the roof.",
+    "storyTitle": "The Bicycle and the Monday Routine",
+    "storyTask": "reading-adventure-05-v2-1"
+  },
+  {
+    "lessonId": "course-05",
+    "term": "probably",
+    "meaning": "used when something is likely but not certain",
+    "ru": "вероятно",
+    "kk": "бәлкім",
+    "example": "‘It is probably still at college,’ Ben says.",
+    "storyTitle": "The Bicycle and the Monday Routine",
+    "storyTask": "reading-adventure-05-v2-1"
+  },
+  {
+    "lessonId": "course-06",
+    "term": "jumper",
+    "meaning": "a warm piece of clothing for the upper body",
+    "ru": "джемпер; свитер",
+    "kk": "жемпір",
+    "example": "Ella is wearing a thick jumper and holding hot chocolate.",
+    "storyTitle": "Two Summers in One Call",
+    "storyTask": "reading-adventure-06-v1-vocabulary"
+  },
+  {
+    "lessonId": "course-06",
+    "term": "season",
+    "meaning": "a part of the year such as summer or winter",
+    "ru": "время года",
+    "kk": "жыл мезгілі",
+    "example": "Noor normally talks about her sunny walks; today she is learning something about seasons.",
+    "storyTitle": "Two Summers in One Call",
+    "storyTask": "reading-adventure-06-v1-vocabulary"
+  },
+  {
+    "lessonId": "course-06",
+    "term": "cousin",
+    "meaning": "the child of your aunt or uncle",
+    "ru": "двоюродный брат или сестра",
+    "kk": "немере аға-іні немесе әпке-сіңлі",
+    "example": "Noor and her cousin Ella have a video call every Sunday.",
+    "storyTitle": "Two Summers in One Call",
+    "storyTask": "reading-adventure-06-v1-vocabulary"
+  },
+  {
+    "lessonId": "course-07",
+    "term": "stage",
+    "meaning": "a place where people perform",
+    "ru": "сцена",
+    "kk": "сахна",
+    "example": "Finally he sees the stage: there is Ada, one ukulele and a very small microphone.",
+    "storyTitle": "The Smallest Band on Campus",
+    "storyTask": "reading-adventure-07-v1-1"
+  },
+  {
+    "lessonId": "course-07",
+    "term": "audience",
+    "meaning": "the people listening to a performance",
+    "ru": "публика; аудитория",
+    "kk": "көрермендер",
+    "example": "Their band is small, but its first audience is very loud.",
+    "storyTitle": "The Smallest Band on Campus",
+    "storyTask": "reading-adventure-07-v1-1"
+  },
+  {
+    "lessonId": "course-07",
+    "term": "invitation",
+    "meaning": "a message asking someone to come",
+    "ru": "приглашение",
+    "kk": "шақыру",
+    "example": "First Ada sends him an invitation to a free campus concert.",
+    "storyTitle": "The Smallest Band on Campus",
+    "storyTask": "reading-adventure-07-v1-1"
+  },
+  {
+    "lessonId": "course-08",
+    "term": "exit",
+    "meaning": "a way out of a building",
+    "ru": "выход",
+    "kk": "шығу есігі",
+    "example": "They take the north exit and arrive on time.",
+    "storyTitle": "The Underground Shopping Trip",
+    "storyTask": "reading-adventure-08-v2-1"
+  },
+  {
+    "lessonId": "course-08",
+    "term": "underground",
+    "meaning": "the railway system in London, also called the Tube",
+    "ru": "лондонское метро",
+    "kk": "Лондон метросы",
+    "example": "He wants to travel on the Underground.",
+    "storyTitle": "The Underground Shopping Trip",
+    "storyTask": "reading-adventure-08-v2-1"
+  },
+  {
+    "lessonId": "course-08",
+    "term": "point",
+    "meaning": "to show where something is with your finger",
+    "ru": "указывать пальцем",
+    "kk": "саусағымен көрсету",
+    "example": "A few minutes later, Ali points outside.",
+    "storyTitle": "The Underground Shopping Trip",
+    "storyTask": "reading-adventure-08-v2-1"
+  },
+  {
+    "lessonId": "course-09",
+    "term": "crew",
+    "meaning": "the people working on a spacecraft",
+    "ru": "экипаж",
+    "kk": "экипаж",
+    "example": "‘The crew were Neil Armstrong, Buzz Aldrin and Michael Collins,’ he begins.",
+    "storyTitle": "The Astronaut Who Stayed Upstairs",
+    "storyTask": "reading-adventure-09-v1-1"
+  },
+  {
+    "lessonId": "course-09",
+    "term": "surface",
+    "meaning": "the outside layer of something",
+    "ru": "поверхность",
+    "kk": "беткі қабат",
+    "example": "They collected material from the surface.",
+    "storyTitle": "The Astronaut Who Stayed Upstairs",
+    "storyTask": "reading-adventure-09-v1-1"
+  },
+  {
+    "lessonId": "course-09",
+    "term": "essential",
+    "meaning": "very important and necessary",
+    "ru": "крайне важный; необходимый",
+    "kk": "аса маңызды; қажетті",
+    "example": "Now he has a more interesting one: sometimes the person who stays behind still has an essential job.",
+    "storyTitle": "The Astronaut Who Stayed Upstairs",
+    "storyTask": "reading-adventure-09-v1-1"
+  },
+  {
+    "lessonId": "course-10",
+    "term": "fold",
+    "meaning": "to bend something so it takes less space",
+    "ru": "складывать; сгибать",
+    "kk": "бүктеу",
+    "example": "Now the armchair is gone, and the table folds against the wall.",
+    "storyTitle": "The House with a Missing Bedroom",
+    "storyTask": "reading-adventure-10-v1-1"
+  },
+  {
+    "lessonId": "course-10",
+    "term": "cupboard",
+    "meaning": "furniture with doors for storing things",
+    "ru": "шкаф",
+    "kk": "шкаф",
+    "example": "Before Maya moved in, there were two large cupboards in the house.",
+    "storyTitle": "The House with a Missing Bedroom",
+    "storyTask": "reading-adventure-10-v1-1"
+  },
+  {
+    "lessonId": "course-10",
+    "term": "guest",
+    "meaning": "someone visiting or staying in your home",
+    "ru": "гость",
+    "kk": "қонақ",
+    "example": "‘Where do guests sleep?’ her cousin asks.",
+    "storyTitle": "The House with a Missing Bedroom",
+    "storyTask": "reading-adventure-10-v1-1"
+  },
+  {
+    "lessonId": "course-11",
+    "term": "volunteer",
+    "meaning": "a person who helps without being paid",
+    "ru": "волонтёр; доброволец",
+    "kk": "ерікті",
+    "example": "At the food bank, a volunteer thanks them.",
+    "storyTitle": "Twenty Apples and One Very Small Car",
+    "storyTask": "reading-adventure-11-v1-1"
+  },
+  {
+    "lessonId": "course-11",
+    "term": "grain",
+    "meaning": "one small piece of rice or a similar food",
+    "ru": "зерно; зёрнышко",
+    "kk": "дән",
+    "example": "‘Three bags, not three grains!’ Jo replies.",
+    "storyTitle": "Twenty Apples and One Very Small Car",
+    "storyTask": "reading-adventure-11-v1-1"
+  },
+  {
+    "lessonId": "course-11",
+    "term": "kit",
+    "meaning": "clothes and equipment used for a sport",
+    "ru": "спортивная форма и снаряжение",
+    "kk": "спорттық киім мен жабдық",
+    "example": "It is very small, and his football kit fills the back seat.",
+    "storyTitle": "Twenty Apples and One Very Small Car",
+    "storyTask": "reading-adventure-11-v1-1"
+  },
+  {
+    "lessonId": "course-12",
+    "term": "geyser",
+    "meaning": "a natural feature that sends hot water into the air",
+    "ru": "гейзер",
+    "kk": "гейзер",
+    "example": "A geyser sends hot water into the air.",
+    "storyTitle": "The Most Punctual Geyser?",
+    "storyTask": "reading-adventure-12-v1-1"
+  },
+  {
+    "lessonId": "course-12",
+    "term": "eruption",
+    "meaning": "a sudden release of hot water, rock or gas",
+    "ru": "извержение; выброс",
+    "kk": "атқылау",
+    "example": "First they are going to ask at the visitor centre about the next predicted eruption.",
+    "storyTitle": "The Most Punctual Geyser?",
+    "storyTask": "reading-adventure-12-v1-1"
+  },
+  {
+    "lessonId": "course-12",
+    "term": "prediction",
+    "meaning": "an idea about what may happen",
+    "ru": "прогноз; предсказание",
+    "kk": "болжам",
+    "example": "Do not confuse a prediction with a promise.",
+    "storyTitle": "The Most Punctual Geyser?",
+    "storyTask": "reading-adventure-12-v1-1"
+  },
+  {
+    "lessonId": "course-13",
+    "term": "flashcard",
+    "meaning": "a study card with a question or word and an answer",
+    "ru": "учебная карточка",
+    "kk": "оқу карточкасы",
+    "example": "She writes ‘milk’ on a flashcard and puts it beside the fridge.",
+    "storyTitle": "The Flashcard in the Fridge",
+    "storyTask": "reading-adventure-13-v1-categories"
+  },
+  {
+    "lessonId": "course-13",
+    "term": "review",
+    "meaning": "to study something again",
+    "ru": "повторять изученное",
+    "kk": "қайталау",
+    "example": "Later she reviews it again.",
+    "storyTitle": "The Flashcard in the Fridge",
+    "storyTask": "reading-adventure-13-v1-categories"
+  },
+  {
+    "lessonId": "course-13",
+    "term": "gap",
+    "meaning": "a period of time between things",
+    "ru": "промежуток; интервал",
+    "kk": "аралық",
+    "example": "She needs to leave a gap between reviews, not stare at the same answer all evening.",
+    "storyTitle": "The Flashcard in the Fridge",
+    "storyTask": "reading-adventure-13-v1-categories"
+  },
+  {
+    "lessonId": "course-14",
+    "term": "trader",
+    "meaning": "a person who buys and sells goods",
+    "ru": "торговец",
+    "kk": "саудагер",
+    "example": "Dan has never visited the city, but he has read about traders who carried goods and shared ideas.",
+    "storyTitle": "A Postcard from the Silk Road",
+    "storyTask": "reading-adventure-14-v1-1"
+  },
+  {
+    "lessonId": "course-14",
+    "term": "postcard",
+    "meaning": "a card with a picture that people send",
+    "ru": "открытка",
+    "kk": "ашықхат",
+    "example": "Tara brings a postcard to travel club.",
+    "storyTitle": "A Postcard from the Silk Road",
+    "storyTask": "reading-adventure-14-v1-1"
+  },
+  {
+    "lessonId": "course-14",
+    "term": "guide",
+    "meaning": "a person who gives visitors information",
+    "ru": "гид; экскурсовод",
+    "kk": "гид; жолбасшы",
+    "example": "She has seen old buildings and has spoken to a local guide.",
+    "storyTitle": "A Postcard from the Silk Road",
+    "storyTask": "reading-adventure-14-v1-1"
+  },
+  {
+    "lessonId": "course-15",
+    "term": "stall",
+    "meaning": "a small place where someone sells things",
+    "ru": "торговый прилавок; киоск",
+    "kk": "сауда дүңгіршегі",
+    "example": "They return to the stall.",
+    "storyTitle": "The Mystery of the Extra Sandwich",
+    "storyTask": "reading-adventure-15-v1-1"
+  },
+  {
+    "lessonId": "course-15",
+    "term": "exchange",
+    "meaning": "to give one thing and receive another",
+    "ru": "обменивать",
+    "kk": "алмастыру",
+    "example": "They exchange bags and reach stop four with two minutes to spare.",
+    "storyTitle": "The Mystery of the Extra Sandwich",
+    "storyTask": "reading-adventure-15-v1-1"
+  },
+  {
+    "lessonId": "course-15",
+    "term": "still water",
+    "meaning": "water without bubbles",
+    "ru": "негазированная вода",
+    "kk": "газсыз су",
+    "example": "Jo asks, ‘Could I have soup and still water, please?’ Sam orders a sandwich and tea.",
+    "storyTitle": "The Mystery of the Extra Sandwich",
+    "storyTask": "reading-adventure-15-v1-1"
+  }
+]

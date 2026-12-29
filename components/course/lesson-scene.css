@@ -1,0 +1,31 @@
+.lesson-scene{--ls-accent:#6854b9;--ls-soft:#e6ddff;--ls-ink:#3b386c;display:grid;grid-template-columns:minmax(0,1fr);position:relative;padding:0;margin:0 0 26px;overflow:hidden;border:1px solid #d1cbea;border-radius:22px;background:var(--ls-soft);isolation:isolate}
+.course-app.er-studio .lesson-scene{padding:0}
+.ls-theme-blue{--ls-accent:#197ea8;--ls-soft:#cceefa;--ls-ink:#23576f}.ls-theme-peach{--ls-accent:#ad6834;--ls-soft:#ffe2bc;--ls-ink:#795331}.ls-theme-mint{--ls-accent:#208674;--ls-soft:#caf0df;--ls-ink:#285e54}
+.ls-anime-window{grid-area:1/1;width:100%;height:clamp(460px,48vw,620px);position:relative;overflow:hidden;background:var(--ls-soft)}
+/* Keep full-resolution artwork still; no enlarged sprite tiles or scale animation. */
+.ls-anime-illustration{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.ls-anime-window:after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(0deg,#17233b26,transparent 50%)}
+.ls-description{grid-area:1/1;align-self:end;justify-self:start;position:relative;z-index:1;min-width:0;width:min(420px,calc(100% - 48px));margin:24px;padding:20px 22px;border:1px solid #ffffffd9;border-radius:18px;background:#fffffff2;box-shadow:0 8px 28px #17233b17;backdrop-filter:blur(10px);animation:ls-bubble-glow 6s ease-in-out infinite}
+.ls-description:before{content:'';position:absolute;left:30px;top:-11px;width:22px;height:22px;background:#fffffff2;rotate:45deg;border-radius:3px}
+.ls-eyebrow{position:relative;display:flex;align-items:center;gap:7px;font-size:.8125rem;letter-spacing:.04em;text-transform:uppercase;color:var(--ls-accent);font-weight:700}
+.ls-description .ls-quote{position:relative;font-size:clamp(22px,2vw,28px);line-height:1.35;font-weight:600;color:var(--ls-ink);margin:10px 0}
+.ls-description .ls-cue{font-size:.9375rem;line-height:1.55;margin:0;color:#455b6c}
+.ls-motion{position:absolute;right:18px;top:18px;display:inline-flex;align-items:center;justify-content:center;gap:7px;z-index:3;min-height:44px;max-width:calc(100% - 36px);background:#fffffff5;border:1px solid #ffffff;border-radius:24px;padding:9px 14px;color:var(--ls-ink);font-size:.875rem!important;line-height:1.4;cursor:pointer;box-shadow:0 3px 14px #17233b12}
+.ls-motion:hover{background:#fff;box-shadow:0 4px 18px #17233b24}.ls-motion:focus-visible{outline:3px solid #d7a03a;outline-offset:3px}
+@keyframes ls-bubble-glow{0%,100%{box-shadow:0 8px 28px #17233b17}50%{box-shadow:0 8px 30px #6854b933}}
+.lesson-scene[data-playing=false] *{animation-play-state:paused!important}
+@media(max-width:900px){.ls-description{width:min(400px,calc(100% - 40px));margin:20px;padding:18px 20px}}
+@media(max-width:600px){.lesson-scene{display:flex;flex-direction:column;border-radius:18px}.ls-anime-window{order:0;height:auto;aspect-ratio:3/2}.ls-anime-illustration{object-position:center}.ls-anime-window:after{display:none}.ls-description{order:1;width:100%;margin:0;padding:20px 20px 16px;background:#ffffffed;border:0;border-radius:0;box-shadow:none;backdrop-filter:none;animation:none}.ls-description:before{display:none}.ls-description .ls-quote{font-size:22px}.ls-motion{position:static;order:2;align-self:flex-end;margin:0 20px 20px}}
+@media(prefers-reduced-motion:reduce){.lesson-scene *{animation:none!important;transition:none!important}}
+@media print{.ls-motion{display:none}.lesson-scene{break-inside:avoid}.ls-anime-illustration{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+.course-app.er-studio .lesson-scene .ls-quote{font-size:clamp(22px,2vw,28px);line-height:1.35}
+@media(max-width:600px){.course-app.er-studio .lesson-scene .ls-quote{font-size:22px}}
+
+/* The complete scene must remain visible on desktop, tablet and phone. */
+.course-app.er-studio .lesson-scene{display:flex;flex-direction:column}
+.course-app.er-studio .ls-anime-window{order:0;height:auto;aspect-ratio:3/2;width:100%}
+.course-app.er-studio .ls-anime-illustration{object-fit:contain;object-position:center}
+.course-app.er-studio .ls-description{order:1;width:100%;max-width:none;margin:0;padding:22px 24px;background:#fffffff2;border:0;border-radius:0;backdrop-filter:none}
+.course-app.er-studio .ls-description:before,.course-app.er-studio .ls-anime-window:after{display:none}
+.course-app.er-studio .ls-motion{position:static;order:2;align-self:flex-end;margin:0 22px 20px}
+@media(max-width:600px){.course-app.er-studio .ls-description{padding:20px}.course-app.er-studio .ls-motion{margin:0 20px 20px}}

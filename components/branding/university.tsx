@@ -1,0 +1,9 @@
+import React from 'react';
+import {GraduationCap,BookOpen,PenLine} from 'lucide-react';
+export function UniversityHeader(){
+ return <section className="university-header" lang="en" aria-label="University and department"><div className="university-symbol" aria-hidden="true"><GraduationCap size={32}/><span>✦</span></div><div className="university-title"><p>Kazakh National Women’s Teacher Training University</p><span>Department of Practical Foreign Language</span></div><a href="#course-authors" className="university-authors-link">Authors<PenLine size={16}/></a></section>
+}
+const authors=[{surname:'KEKILBAYEVA',name:'ZHAZIRA YEMBERGENOVNA',photo:'/authors/zhazira-kekilbayeva-clear.png',portraitClass:'author-photo-zhazira',role:'Senior Lecturer'},{surname:'KOSANOVA',name:'AIGUL ABILKHANOVNA',photo:'/authors/aigul-kosanova-classic.png',portraitClass:'author-photo-aigul',role:'Lecturer'}];
+export function AuthorCredits(){
+ return <section className="author-credits" id="course-authors" lang="en" aria-labelledby="authors-title"><div className="author-section-heading"><span className="author-heading-icon" aria-hidden="true"><BookOpen size={24}/></span><div><span className="author-eyebrow">English Room</span><h2 id="authors-title">Authors</h2></div><span className="author-spark" aria-hidden="true">✦</span></div><div className="author-grid">{authors.map(a=><article className="author-card author-card-with-photo" key={a.surname}><div className="author-photo-frame"><img className={`author-photo ${a.portraitClass}`} src={a.photo} alt={`${a.name} ${a.surname}`} loading="lazy" decoding="async" width={1200} height={1500}/></div><div className="author-card-caption"><h3>{a.surname}<br/>{a.name}</h3><p className="author-credentials">Master of Pedagogical Sciences, {a.role}</p></div></article>)}</div></section>
+}
