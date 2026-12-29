@@ -37,3 +37,5 @@ jobs:
         run: npx tsc --noEmit
       - name: Build without production credentials
         run: npm run build
+      - name: Exercise student accounts and Writing against a temporary database
+        run: node scripts/check-student-flow.mjs

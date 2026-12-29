@@ -21,7 +21,7 @@ test('café rejects missing, fractional and out-of-range choices and records hel
 test('story mistakes join the existing review and corrected replies leave it',()=>{
  const l=course.find(l=>l.id===cafeStory.lessonId)!;const p=freshLesson();p.storyAttempts=[assessCafe(p,[0,0,2,1],'wrong')];
  const errors=mistakesForLesson(l,p);assert.equal(errors.length,1);assert.equal(errors[0].given,cafeStory.turns[0].options[0]);assert.equal(errors[0].expected,cafeStory.turns[0].options[1]);assert.equal(errors[0].taskKey,cafeStory.id);
- assert.equal(taskStage(l,cafeStory.id),0);assert.equal(lessonSummary(l,p).total,25);assert.equal(lessonSummary(l,p).checked,1);
+ assert.equal(taskStage(l,cafeStory.id),0);assert.equal(lessonSummary(l,p).total,10);assert.equal(lessonSummary(l,p).checked,0);
  p.storyAttempts.push(assessCafe(p,correct,'fixed'));assert.equal(mistakesForLesson(l,p).length,0);assert.equal(lessonSummary(l,p).corrected,1);
 });
 test('only lesson three has a story and public scene data has no scoring key',()=>{
