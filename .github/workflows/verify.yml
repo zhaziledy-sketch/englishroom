@@ -1,0 +1,39 @@
+name: English Room checks
+
+on:
+  push:
+    branches: [main, develop, 'feature/**', 'fix/**', 'chore/**', 'release/**']
+  pull_request:
+    branches: [main, develop]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: english-room-checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: Tests, types and build
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      NEXT_TELEMETRY_DISABLED: '1'
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          cache: npm
+      - name: Install locked dependencies and restore course media
+        run: npm ci
+      - name: Run course and persistence tests
+        run: node --experimental-strip-types --test tests/*.test.ts
+      - name: Check TypeScript
+        run: npx tsc --noEmit
+      - name: Build without production credentials
+        run: npm run build
