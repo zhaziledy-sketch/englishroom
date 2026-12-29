@@ -1,14 +1,27 @@
-# Vercel migration status
+# Deploy English Room on Vercel
 
-The repository contains the application source and its course media, not a live database or a Vercel deployment.
+This version runs on Next.js with a Turso database, private Vercel Blob storage and cookie-based accounts. The existing ChatGPT Site and its data are separate. No student accounts, submissions or recordings have been copied into this repository.
 
-Before publishing a complete working version on Vercel:
+## First deployment
 
-1. Prepare a supported Next.js server build in a separate migration branch. The current build is configured for Vinext and Cloudflare Workers.
-2. Replace platform-provided sign-in with verified server-side authentication and explicit teacher/student roles. Do not trust client-supplied `oai-authenticated-*` headers outside ChatGPT Sites.
-3. Adapt the D1 database calls to the selected database and apply the SQL schema. Keep student data outside Git.
-4. Connect private object storage for Speaking, keeping owner checks, MIME validation and audio range playback.
-5. Configure the Writing API key as a server-side secret. Never expose it in browser code.
-6. Test Writing saves and feedback, Speaking recordings, five-attempt budgets, portfolio export, tests and certificates in a test deployment before moving real users.
+1. Import this repository into Vercel. Choose Next.js, root `./`, and keep the repository build settings. Deploy the `main` branch.
+2. Open the created project's Storage tab. Connect a new Turso database through the Marketplace integration. Make `TURSO_DATABASE_URL` and `TURSO_AUTH_TOKEN` available to the production environment.
+3. Create and connect a **private** Vercel Blob store. Configure `BLOB_READ_WRITE_TOKEN` for production, or the supported store ID and Vercel OIDC credentials. Public stores are not suitable for learner recordings.
+4. In Settings → Environment Variables, add `TEACHER_USERNAME` (for example `teacher`) and `TEACHER_SETUP_CODE`, a private random code at least 24 characters long. Keep the code in a password manager. Do not commit it or share it with learners.
+5. Optionally add `OPENAI_API_KEY` for AI Writing feedback. This is a server-only variable.
+6. Redeploy after connecting storage and setting variables. The build applies the numbered SQL migrations once and verifies their checksums.
+7. Open `/login`, choose Teacher setup, and register the reserved teacher username using the private code. Learners use Create student account and select their own usernames and passwords.
 
-No live student information or secrets are included. The example teacher address and Site project ID are placeholders. Configure them privately for a new deployment.
+An initial deployment without a database can build successfully, but account actions stay disabled until configuration and redeployment. A SQLite file is supported for local development only; production requires durable remote storage.
+
+## Verify before inviting learners
+
+Use two temporary accounts to verify separate progress and Writing saves. Record and replay Speaking on a phone, including after signing out and back in. Check portfolio export, checkpoint tests, five-attempt limits and certificates. Real Vercel database and Blob operations require these services to be connected; local tests alone cannot verify their credentials or availability.
+
+The maximum saved Speaking recording is 4 MiB to leave room for multipart overhead within the server upload limit. Existing course vocabulary audio and images are restored automatically from the checked media bundle.
+
+## Local development
+
+Copy `.env.example` to `.env.local`, set your own development credentials, run `npm ci`, `npm run db:migrate`, then `npm run dev`. You may use a `file:` database URL locally. Never commit `.env.local`, database files, student work or private recordings.
+
+Run `node --experimental-strip-types --test tests/*.test.ts`, `npx tsc --noEmit`, and `npm run build` before deploying changes.

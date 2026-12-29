@@ -1,5 +1,5 @@
 export type SpeakingRecording={id:string;taskId:string;role:string;mime:string;size:number;created:number;duration:number};
-export const MAX_RECORDING_BYTES=5*1024*1024;
+export const MAX_RECORDING_BYTES=4*1024*1024;
 export const MAX_RECORDINGS=20;
 export const UUID=/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
 export function audioMime(mime:string){const raw=mime.toLowerCase().split(';')[0].trim();const value=({'audio/x-m4a':'audio/mp4','audio/m4a':'audio/mp4','audio/mp3':'audio/mpeg','audio/wave':'audio/wav'} as Record<string,string>)[raw]??raw;return ['audio/webm','audio/ogg','audio/mp4','audio/mpeg','audio/wav','audio/x-wav'].includes(value)?value:null;}

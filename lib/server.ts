@@ -1,16 +1,14 @@
 import { initialLesson } from '@/lib/seed';
 import { teacherIdentity } from './authorization';
 import { course, classroomLesson } from './course';
-import { env } from 'cloudflare:workers';
+import {getDatabase} from './runtime/database';
 import { getChatGPTUser } from '@/app/chatgpt-auth';
 import { studentLesson, roles } from './lesson';
-export function db(){if(!env.DB)throw new Error("The database is not connected yet.");return env.DB;}
+export function db(){return getDatabase();}
 export function fail(message:string,status=400):never {throw Object.assign(new Error(message),{status});}
-export function isTeacherUser(u:{email:string;userId:string}){return teacherIdentity(u,import.meta.env.DEV);}
+export function isTeacherUser(u:{email:string;userId:string;role?:string}){return teacherIdentity(u);}
 export async function owner(){const u=await getChatGPTUser();if(u){if(!isTeacherUser(u))fail("Your role does not have access to the teacher workspace.",403);return u.userId;}
- // Compile-time development branch, excluded from the production build.
- if(import.meta.env.DEV)return 'local-preview-teacher';
- return fail("Sign in with ChatGPT to open the teacher workspace.",401);
+ return fail("Sign in to English Room to open the teacher workspace.",401);
 }
 export async function hash(s:string){return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s)))).map(x=>x.toString(16).padStart(2,'0')).join('');}
 export function token(){return Array.from(crypto.getRandomValues(new Uint8Array(24))).map(x=>x.toString(16).padStart(2,'0')).join('');}

@@ -50,3 +50,6 @@ yarn-error.log*
 
 # Course media restored from the versioned bundle.
 /public/
+
+!.env.example
+/local-data/
