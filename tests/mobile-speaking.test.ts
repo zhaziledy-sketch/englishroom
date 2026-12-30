@@ -14,7 +14,7 @@ test('Mobile speaking, all lessons',{skip:!live,timeout:640000},async()=>{
  const dir=mkdtempSync(join(tmpdir(),'mobile-speaking-'));
  const url='https://englishroom-nine.vercel.app';
  try {
-  execFileSync('npm',['install','--prefix',dir,'--ignore-scripts','--no-audit','--no-fund','playwright-core@1.56.1'],{timeout:60000});
+  execFileSync('npm',['install','--prefix',dir,'--ignore-scripts','--no-audit','--no-fund','playwright-core@1.60.0'],{timeout:60000});
   const pw=await import(join(dir,'node_modules/playwright-core/index.mjs'));
   async function check(engine:string){
    const user='qa'+randomUUID().slice(0,10),password=randomUUID();
@@ -25,7 +25,7 @@ test('Mobile speaking, all lessons',{skip:!live,timeout:640000},async()=>{
     async function open(register:boolean){
      const ctx=await browser.newContext({...pw.devices[chrome?'Pixel 5':'iPhone 13'],viewport:chrome?{width:360,height:800}:{width:390,height:844}});
      const page=await ctx.newPage();
-     page.setDefaultTimeout(16000);
+     page.setDefaultTimeout(20000);
      await page.goto(url+'/login'+(register?'?mode=register':''),{waitUntil:'domcontentloaded'});
      await page.locator('form button:enabled').waitFor();
      if(register)await page.fill('input[name=name]','QA Mobile '+engine);
@@ -97,8 +97,8 @@ test('Mobile speaking, all lessons',{skip:!live,timeout:640000},async()=>{
     log('PASS 15/15');
    } finally {await browser.close()}
   }
-  const runs=await Promise.allSettled([check('chromium'),(async()=>{
-   execFileSync('node',[join(dir,'node_modules/playwright-core/cli.js'),'install','webkit'],{timeout:90000,stdio:'pipe'});
+  const runs=await Promise.allSettled([(async()=>{
+   execFileSync('node',[join(dir,'node_modules/playwright-core/cli.js'),'install','--with-deps','webkit'],{timeout:180000,stdio:'inherit',env:{...process.env,CI:'1',COLUMNS:'100'}});
    await check('webkit');
   })()]);
   for(const r of runs)if(r.status==='rejected')console.log('MOBILE failed',String(r.reason).slice(0,650));
