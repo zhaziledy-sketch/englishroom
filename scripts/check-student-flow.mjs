@@ -35,6 +35,16 @@ try{
  const result=await request('/api/learn',200,cookie,save);
  await request('/api/learn',409,cookie,{...save,text:'Outdated tab'});
  await request('/api/learn',409,cookie,{...save,revision:result.data.progress.revision,text:'Wrong base'});
+ const clip=new Uint8Array(512*1024);
+ clip.set(Buffer.from('RIFF'));clip.set(Buffer.from('WAVE'),8);clip.fill(117,44);
+ const id=crypto.randomUUID(), form=new FormData();
+ for(const [key,value] of Object.entries({lesson:lessonId,task:'conversation',role:'solo',id,duration:'5'}))form.set(key,value);
+ form.set('audio',new Blob([clip],{type:'audio/wav'}),'answer.wav');
+ const post=()=>fetch(origin+'/api/speaking',{method:'POST',headers:{cookie,origin},body:form});
+ const response=await post();
+ assert.equal(response.status,200);
+ assert.equal((await (await post()).json()).recordings.length,1);
+ const play=(session,range)=>fetch(origin+'/api/speaking?lesson='+lessonId+'&id='+id,{headers:{cookie:session,...(range?{range}:{})}});
  await request('/api/auth',200,cookie,{action:'logout'});
  await request('/api/learn',401,cookie);
  const login=await request('/api/auth',200,'',{...student,action:'login'});
@@ -44,6 +54,15 @@ try{
  assert.equal(p.bookWritingVersions?.length??0,0);
  const other=await request('/api/auth',200,'',{username:'qa-other',password:crypto.randomUUID(),action:'register',name:'Second student'});
  assert.equal((await request('/api/learn',200,other.cookie)).data.progress.lessons[lessonId],undefined);
+ assert.equal((await play(cookie)).status,401);
+ assert.equal((await play(other.cookie)).status,404);
+ const full=await play(login.cookie);
+ assert.equal(full.status,200);
+ assert.deepEqual(new Uint8Array(await full.arrayBuffer()),clip);
+ const partial=await play(login.cookie,'bytes=196600-196623');
+ assert.equal(partial.status,206);
+ assert.deepEqual(new Uint8Array(await partial.arrayBuffer()),clip.slice(196600,196624));
+ console.log('Verified private audio restore, range playback, duplicate saves and isolation.');
  console.log('Passed registration, 15 lessons, autosave, conflict handling, logout, recovery and account isolation.');
 }finally{
  server.kill('SIGTERM');

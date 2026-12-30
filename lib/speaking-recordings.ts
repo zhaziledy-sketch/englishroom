@@ -1,4 +1,4 @@
-export type SpeakingRecording={id:string;taskId:string;role:string;mime:string;size:number;created:number;duration:number};
+export type SpeakingRecording={storage?:"course"|"blob";id:string;taskId:string;role:string;mime:string;size:number;created:number;duration:number};
 export const MAX_RECORDING_BYTES=4*1024*1024;
 export const MAX_RECORDINGS=20;
 export const UUID=/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
