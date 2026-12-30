@@ -44,9 +44,8 @@ test('Speaking in Chrome on the published course',{skip:!live,timeout:150000},as
   await stop.click();
   const audio=box.locator('audio').first();
   await audio.waitFor();
-  const send=page.waitForResponse((r:any)=>r.url()===url+'/api/speaking'&&r.request().method()==='POST');
-  await box.getByText('Save recording',{exact:true}).click();
-  const response=await send;
+  const [response]=await Promise.all([page.waitForResponse((r:any)=>r.url()===url+'/api/speaking'&&r.request().method()==='POST'),
+    box.getByRole('button',{name:'Save recording',exact:true}).click()]);
   if(!response.ok())console.log('Speaking save error',response.status(),(await response.json()).error);
   assert.equal(response.status(),200);
   const record=(await response.json()).recordings[0];
