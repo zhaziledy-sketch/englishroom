@@ -88,3 +88,16 @@
 .program-languages{flex-direction:row;align-items:center}.program-languages button{width:auto;flex:0 0 auto}
 
 .wordbank-russian{color:#244e74}.wordbank-russian>b,.wordbank-kazakh>b{display:inline-block;margin-right:.3rem;font-size:.875rem;font-weight:700}.wordbank-options input{accent-color:#087d85}
+
+/* Keep voice controls inside narrow lesson cards, including Safari's audio widget. */
+.speaking-recorder .saved-recording {grid-template-columns:minmax(0,1fr)}
+.speaking-recorder :is(audio,.recording-draft,.saved-recording,.c-actions,input[type=file]) {min-width:0;max-width:100%;box-sizing:border-box}
+@media (max-width:540px) {
+ .speaking-recorder {padding:12px;overflow-wrap:anywhere}
+ .speaking-recorder :is(.recording-draft,.saved-recording) {padding:10px}
+ .speaking-recorder .c-actions {display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+ .speaking-recorder :is(.c-btn,.c-text-link,.c-inline-btn) {display:flex;align-items:center;justify-content:center;min-height:46px;white-space:normal;font-size:14px!important;line-height:1.35;text-align:center;touch-action:manipulation}
+ .speaking-recorder audio {width:100%;margin:8px 0}
+ .speaking-recorder input[type=file] {width:100%;font-size:14px}
+ .speaking-recorder input::file-selector-button {min-height:44px}
+}
