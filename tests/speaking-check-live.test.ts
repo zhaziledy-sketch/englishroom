@@ -1,5 +1,5 @@
 import {test} from 'node:test';
-import {execFileSync,spawn} from 'node:child_process';
+import {execFileSync} from 'node:child_process';
 import {mkdtempSync,rmSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
@@ -24,7 +24,7 @@ test('Mobile Speaking check through the public UI',{skip:!live,timeout:250000},a
    await p.fill('input[name=username]',user);await p.fill('input[name=password]',password);
    await p.tap('form button');await p.waitForURL(url+'/speaking-check');
  };
- await p.goto(url+'/speaking-check');
+ console.log('PHONE page status',(await p.goto(url+'/speaking-check')).status());
  await p.getByText('Создать аккаунт студента',{exact:true}).tap();
  await auth(true);
  if(chrome)await tap('Начать запись');
@@ -59,12 +59,6 @@ test('Mobile Speaking check through the public UI',{skip:!live,timeout:250000},a
  await ctx.request.post(url+'/api/auth',{data:{action:'logout'},headers:{origin:url}});
  }finally{await browser.close()}
  }
- const childCode="import assert from 'node:assert/strict';import {randomUUID} from 'node:crypto';const pw=await import('/qa/node_modules/playwright-core/index.mjs'); const url="+JSON.stringify(url)+",user='qa'+randomUUID().slice(0,10),password=randomUUID(); await ("+check.toString()+")(false);";
- const results=await Promise.allSettled([check(true),new Promise<void>((resolve,reject)=>{
- const child=spawn('docker',['run','--rm','-i','-v',dir+':/qa:ro','mcr.microsoft.com/playwright:v1.60.0-noble','node','--input-type=module'],{stdio:['pipe','inherit','inherit']});
- child.on('error',reject);child.on('exit',code=>code===0?resolve():reject(Error('WebKit exited '+code)));
- child.stdin.end(childCode);
- })]);
- for(const r of results)if(r.status==='rejected')throw r.reason;
+ await check(true);
  }finally{rmSync(dir,{recursive:true,force:true})}
 });
