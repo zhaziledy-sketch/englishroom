@@ -54,7 +54,8 @@ export default function Check(){
  function release(){if(timeout.current)clearTimeout(timeout.current);mic.current?.getTracks().forEach(t=>t.stop());mic.current=null}
  function stop(){if(recorder.current?.state==='recording')recorder.current.stop();release()}
  async function refresh(){
-  const d:State=await request(api);
+  const d=await request(api) as State;
+  if(!Array.isArray(d.lessons)||!Array.isArray(d.clips))throw Error('Не удалось загрузить список уроков.');
   setData(d);setSignedOut(false);
   if(d.clips.length){
    try{
@@ -74,7 +75,7 @@ export default function Check(){
  },[]);
  useEffect(()=>{if(!sample){setPreview('');return}const src=URL.createObjectURL(sample);setPreview(src);return()=>URL.revokeObjectURL(src)},[sample]);
  function useSample(blob:Blob,label:string){
-  if(!blob.size||blob.size>192*1024||!audioMime(blob.type)){error('Нужна короткая запись WebM, M4A, MP3, Ogg или WAV до 192 КБ.');return}
+  if(!blob.size||blob.size>192*1024||!audioMime(blob.type)){setSample(undefined);error('Нужна короткая запись WebM, M4A, MP3, Ogg или WAV до 192 КБ.');return}
   setSample(blob);setSource(label);error('');setReport('');
  }
  async function record(){
@@ -98,7 +99,7 @@ export default function Check(){
     useSample(new Blob(chunks,{type:audioMime(chunks[0]?.type||r.mimeType)||mime||'audio/webm'}),'Микрофон');
    };
    r.start(500);setRec(true);work('Идёт запись · 3 секунды');timeout.current=setTimeout(stop,3000);
-  }catch(e){release();work('');error(micError(e))}
+  }catch(e){release();work('');setSource('Ошибка микрофона · '+(e as Error).name);error(micError(e))}
  }
  const clips=data?.clips??[],lessons=data?.lessons??[];
  const clipFor=(l:Lesson)=>clips.find(c=>c.lesson===l.id);
@@ -156,7 +157,7 @@ export default function Check(){
  function download(){
   const text=summary();setReport(text);
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',text],{type:'text/plain;charset=utf-8'}));
-  a.download='English-Room-Speaking.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),60000);
+  a.download='English-Room-Speaking.txt';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),60000);
  }
  return <main className="er-test" lang="ru">
  <header><a href="/"><ChevronLeft size={17}/> English Room</a><span>Speaking · 15 уроков</span></header>
@@ -172,7 +173,7 @@ export default function Check(){
  <p>Скажите «Hello, English Room». Не называйте личные данные. Запись остановится через 3 секунды.</p>
  {rec?<button className="go red" onClick={stop}>Остановить запись</button>:<button className="go" disabled={!!busy} onClick={record}><Mic size={19}/>{sample?'Записать заново':'Начать запись'}</button>}
  <details><summary>Если микрофон недоступен</summary><p>Выберите короткую запись диктофона до 192 КБ. В отчёте будет отмечено, что микрофон браузера не проверялся.</p>
- <input aria-label="Выбрать аудио" type="file" accept="audio/*" disabled={!!busy} onChange={e=>{const f=e.target.files?.[0];if(f){const type=uploadAudioMime(f);if(type)useSample(new Blob([f],{type}),'Файл · микрофон не проверен');else error('Формат не поддерживается. Выберите M4A, MP3, WebM, Ogg или WAV.')}e.target.value=''}}/></details>
+ <input aria-label="Выбрать аудио" type="file" accept="audio/*" disabled={!!busy} onChange={e=>{const f=e.target.files?.[0];if(f){const type=uploadAudioMime(f);if(type)useSample(new Blob([f],{type}),'Файл · микрофон не проверен');else {setSample(undefined);error('Формат не поддерживается. Выберите M4A, MP3, WebM, Ogg или WAV.')}}e.target.value=''}}/></details>
  {preview&&<><p>Прослушайте фразу. Если слышно плохо, запишите ещё раз.</p><audio controls src={preview} aria-label="Прослушать пробную запись"/>
  <button className="go" disabled={!!busy} onClick={save}>Сохранить для 15 уроков</button></>}
  <p className="note">Одна фраза сохранится в 15 отдельных тестовых записях. Они доступны только вам в течение 24 часов. Очистка происходит при следующем открытии диагностики. Попытки и портфолио не меняются.</p>
