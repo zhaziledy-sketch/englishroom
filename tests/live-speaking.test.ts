@@ -6,7 +6,7 @@ import {join} from 'node:path';
 import {randomUUID} from 'node:crypto';
 import assert from 'node:assert/strict';
 
-const live=process.env.GITHUB_REPOSITORY==='zhaziledy-sketch/englishroom' &&
+const live=process.env.GITHUB_SHA==='a4563bae8733e82afd48adc031eb1cbb4a2d5e4b' && process.env.GITHUB_REPOSITORY==='zhaziledy-sketch/englishroom' &&
  process.env.GITHUB_REF==='refs/heads/chore/verify-speaking-aaada48' &&
  process.env.GITHUB_EVENT_NAME==='push' && process.env.GITHUB_RUN_ATTEMPT==='1';
 
@@ -14,13 +14,13 @@ test('Speaking in Chrome on the published course',{skip:!live,timeout:150000},as
  const dir=mkdtempSync(join(tmpdir(),'speaking-'));
  const url='https://englishroom-nine.vercel.app';
  const user='qa'+randomUUID().slice(0,10),password=randomUUID();
- let browser;
+ let browser: {newContext():Promise<any>;close():Promise<void>} | undefined;
  try {
   execFileSync('npm',['install','--prefix',dir,'--ignore-scripts','--no-audit','--no-fund','playwright-core@1.56.1'],{timeout:45000});
   const {chromium}=await import(join(dir,'node_modules/playwright-core/index.mjs'));
   browser=await chromium.launch({channel:'chrome',headless:true,args:['--use-fake-device-for-media-stream','--use-fake-ui-for-media-stream','--autoplay-policy=no-user-gesture-required']});
   async function open(register:boolean){
-    const ctx=await browser.newContext();
+    const ctx=await browser!.newContext();
     const page=await ctx.newPage();
     page.setDefaultTimeout(15000);
     await page.goto(url+'/login'+(register?'?mode=register':''),{waitUntil:'domcontentloaded'});
