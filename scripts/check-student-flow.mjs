@@ -45,6 +45,20 @@ try{
  assert.equal(response.status,200);
  assert.equal((await (await post()).json()).recordings.length,1);
  const play=(session,range)=>fetch(origin+'/api/speaking?lesson='+lessonId+'&id='+id,{headers:{cookie:session,...(range?{range}:{})}});
+ const check='/api/speaking?diagnostic=1';
+ const sample=clip.slice(0,8192);
+ const checks=new Map();
+ for(const l of data.course){
+   const testId=crypto.randomUUID();
+   form.set('lesson',l.id); form.set('id',testId);
+   form.set('audio',new Blob([sample],{type:'audio/wav'}),'sample.wav');
+   const resp=await fetch(origin+check,{method:'POST',headers:{cookie,origin},body:form});
+   assert.equal(resp.status,200);
+   checks.set(l.id,check+'&lesson='+l.id+'&id='+testId);
+ }
+ const before=(await request(check,200,cookie)).data;
+ assert.equal(before.clips.length,15);
+ assert.ok(before.clips.every(c=>!c.reentered));
  await request('/api/auth',200,cookie,{action:'logout'});
  await request('/api/learn',401,cookie);
  const login=await request('/api/auth',200,'',{...student,action:'login'});
@@ -62,6 +76,21 @@ try{
  const partial=await play(login.cookie,'bytes=196600-196623');
  assert.equal(partial.status,206);
  assert.deepEqual(new Uint8Array(await partial.arrayBuffer()),clip.slice(196600,196624));
+ const recovered=(await request(check,200,login.cookie)).data;
+ assert.equal(recovered.clips.length,15);
+ assert.ok(recovered.clips.every(c=>c.reentered));
+ for(const path of checks.values()){
+   const response=await fetch(origin+path,{headers:{cookie:login.cookie}});
+   assert.equal(response.status,200);
+   assert.deepEqual(new Uint8Array(await response.arrayBuffer()),sample);
+ }
+ await request(checks.get(lessonId),404,other.cookie);
+ await request(check,401,cookie);
+ assert.equal((await fetch(origin+check,{method:'DELETE',headers:{origin,cookie:login.cookie}})).status,200);
+ assert.equal((await request(check,200,login.cookie)).data.clips.length,0);
+ assert.equal((await play(login.cookie)).status,200);
+ assert.equal((await request('/api/learn',200,login.cookie)).data.progress.lessons[lessonId].speakingRecordings.length,1);
+ console.log('Verified 15 isolated voice checks, re-login, playback and cleanup.');
  console.log('Verified private audio restore, range playback, duplicate saves and isolation.');
  console.log('Passed registration, 15 lessons, autosave, conflict handling, logout, recovery and account isolation.');
 }finally{

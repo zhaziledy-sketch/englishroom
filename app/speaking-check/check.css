@@ -1,0 +1,24 @@
+.er-test{width:min(100%,660px);margin:auto;padding:16px 14px 60px;font:16px/1.52 system-ui,sans-serif;color:#173456;overflow-wrap:anywhere}
+.er-test *{box-sizing:border-box}
+.er-test header,.er-test a,.er-test button,.er-test .votes{display:flex;align-items:center;gap:8px}
+.er-test header{justify-content:space-between;font-size:14px;font-weight:700}
+.er-test header a{color:#155e75;min-height:44px}
+.er-test section{background:white;padding:clamp(16px,4vw,28px);margin:14px 0;border:1px solid #dae5f2;border-radius:22px;box-shadow:0 8px 28px #16334c0a}
+.er-test section.er-hero{background:linear-gradient(125deg,#11386b,#51419c);color:white}
+.er-test .er-hero svg{color:#80f5db}
+.er-test h1,.er-test h2{font:bold clamp(25px,6vw,36px)/1.15 system-ui;margin:8px 0;color:inherit}
+.er-test h2{font-size:21px}.er-test p{margin:12px 0;color:inherit}
+.er-test .er-stats{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;gap:4px;font-size:clamp(11px,3vw,14px);margin-top:16px}
+.er-stats div{background:#ffffff19;border-radius:12px;padding:10px 1px}
+.er-stats b{display:block;font-size:24px}.er-stats small{font-size:14px;color:#ccf7fb}
+.er-test button,.er-test .go,.er-test .alt{min-width:44px;min-height:46px;border:0;border-radius:14px;padding:9px;justify-content:center;cursor:pointer;font-weight:650;color:#07596a;background:#e5f7fa;touch-action:manipulation;text-decoration:none}
+.er-test .go,.er-test .alt{width:100%;margin:12px 0}
+.er-test .go,.er-test button[aria-pressed=true],.er-test .er-running{background:#096574;color:white}
+.er-test .red{background:#a12a49}.er-test button:disabled{opacity:.6;cursor:wait}
+.er-test summary{cursor:pointer;min-height:44px;padding:10px 0;font-weight:600;color:#404d91}
+.er-test audio[controls],.er-test input,.er-test textarea{width:100%;max-width:100%;min-width:0}
+.er-test textarea{height:230px;font-size:16px}
+.er-test .note,.er-test li small{display:block;color:#516783;font-size:14px}
+.er-test ol{padding:0;list-style:none}.er-test li{display:grid;grid-template-columns:28px minmax(0,1fr) auto;align-items:center;gap:8px;border-top:1px solid #e2eaf5;padding:12px 0}
+.er-test li span{color:#6558a8;font-weight:700}.er-test li .bad,.er-test section[role=alert]{color:#a02c38}.er-test li .good{color:#087564}
+.er-test .er-running{position:sticky;bottom:10px;top:10px;z-index:2;text-align:center;font-weight:600;padding:12px;border-radius:12px}

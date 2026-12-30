@@ -5,7 +5,7 @@ import type {PreparedStatement} from './database';
 const limit = 3_000_000_000;
 const chunk = 192 * 1024;
 let ready: Promise<unknown> | undefined;
-async function ensureStore(){
+export async function ensureStore(){
   const db = getDatabase();
   ready ??= db.batch([
     db.prepare('CREATE TABLE IF NOT EXISTS voice_usage (id INTEGER PRIMARY KEY, used INTEGER NOT NULL)'),
