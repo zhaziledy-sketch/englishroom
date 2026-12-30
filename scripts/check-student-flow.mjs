@@ -13,8 +13,9 @@ const db=createClient({url});
 await migrateDatabase(db);
 db.close();
 const origin='http://localhost:3187';
+const setup=crypto.randomUUID();
 const server=spawn(process.execPath,['node_modules/next/dist/bin/next','dev','--webpack','--hostname','localhost','--port','3187'],{
- stdio:'inherit',env:{...process.env,TURSO_DATABASE_URL:url,TURSO_AUTH_TOKEN:'',BLOB_READ_WRITE_TOKEN:'',OPENAI_API_KEY:''}
+ stdio:'inherit',env:{...process.env,TEACHER_SETUP_CODE:setup,TEACHER_USERNAME:'teacher',TURSO_DATABASE_URL:url,TURSO_AUTH_TOKEN:'',BLOB_READ_WRITE_TOKEN:'',OPENAI_API_KEY:''}
 });
 async function request(path,status,cookie='',body){
  const res=await fetch(origin+path,{method:body?'POST':'GET',headers:{cookie,origin,'content-type':'application/json'},body:JSON.stringify(body),signal:AbortSignal.timeout(60000)});
@@ -59,6 +60,13 @@ try{
  const before=(await request(check,200,cookie)).data;
  assert.equal(before.clips.length,15);
  assert.ok(before.clips.every(c=>!c.reentered));
+ const reports='/api/speaking-reports';
+ const packet={owner:before.owner,run:crypto.randomUUID(),seq:1,device:'Android · Chrome',source:'Микрофон',heard:'',errors:[],
+ rows:data.course.map(l=>({id:l.id,saved:true,restored:false,played:false,issue:''}))};
+ await request(reports,200,cookie,packet);
+ await request(reports,401);
+ await request(reports,403,cookie);
+ await request(reports,400,cookie,{...packet,audio:'invalid'});
  await request('/api/auth',200,cookie,{action:'logout'});
  await request('/api/learn',401,cookie);
  const login=await request('/api/auth',200,'',{...student,action:'login'});
@@ -90,6 +98,19 @@ try{
  assert.equal((await request(check,200,login.cookie)).data.clips.length,0);
  assert.equal((await play(login.cookie)).status,200);
  assert.equal((await request('/api/learn',200,login.cookie)).data.progress.lessons[lessonId].speakingRecordings.length,1);
+ await request(reports,403,other.cookie,packet);
+ const teacher=await request('/api/auth',200,'',{action:'register',name:'QA Teacher',username:'teacher',setupCode:setup,password:crypto.randomUUID()});
+ const updated={...packet,seq:2,heard:'Не во всех',errors:['Урок 2 · Плеер не ответил'],rows:packet.rows.map((r,i)=>({...r,restored:true,played:i!==1,issue:i===1?'Плеер не ответил':''}))};
+ await request(reports,200,login.cookie,updated);
+ await request(reports,200,login.cookie,packet);
+ const inbox=(await request(reports+'?issues=1&q=Android',200,teacher.cookie)).data;
+ assert.equal(inbox.total,1);
+ assert.equal(inbox.reports[0].username,student.username);
+ assert.equal(inbox.reports[0].rows[1].issue,'Плеер не ответил');
+ assert.equal(inbox.reports[0].rows.filter(r=>r.played).length,14);
+ assert.equal(inbox.reports[0].owner,undefined);
+ assert.equal((await request(reports+'?q=iPhone',200,teacher.cookie)).data.total,0);
+ console.log('Teacher reports: verified isolation, filtering, stale update protection and error details');
  console.log('Verified 15 isolated voice checks, re-login, playback and cleanup.');
  console.log('Verified private audio restore, range playback, duplicate saves and isolation.');
  console.log('Passed registration, 15 lessons, autosave, conflict handling, logout, recovery and account isolation.');

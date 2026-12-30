@@ -1,4 +1,5 @@
 'use client';
+import {useTeacherReport} from './use-teacher-report';
 import {useEffect,useRef,useState} from 'react';
 import {Mic,Headphones,Download,RotateCcw,CheckCircle2,ChevronLeft,AudioLines} from 'lucide-react';
 import {audioMime,uploadAudioMime} from '@/lib/speaking-recordings';
@@ -6,7 +7,7 @@ import './check.css';
 
 type Lesson={id:string;n:number;title:string};
 type Clip={lesson:string;clip:string;created:number;size:number;mime:string;reentered:boolean};
-type State={lessons:Lesson[];clips:Clip[]};
+type State={owner:string;lessons:Lesson[];clips:Clip[]};
 type Results=Record<string,string>;
 const api='/api/speaking?diagnostic=1';
 const login='/login?return_to=%2Fspeaking-check';
@@ -51,6 +52,7 @@ export default function Check(){
  const player=useRef<HTMLAudioElement>(null),recorder=useRef<MediaRecorder|null>(null);
  const mic=useRef<MediaStream|null>(null),alive=useRef(false),timeout=useRef<ReturnType<typeof setTimeout>|null>(null);
  const playing=useRef(false);
+ const {sync,flush}=useTeacherReport(data,source,heard,err,results,failures);
  function release(){if(timeout.current)clearTimeout(timeout.current);mic.current?.getTracks().forEach(t=>t.stop());mic.current=null}
  function stop(){if(recorder.current?.state==='recording')recorder.current.stop();release()}
  async function refresh(){
@@ -124,7 +126,7 @@ export default function Check(){
   catch(e){error(status(e))}finally{work('')}
  }
  async function signInAgain(){
-  work('Выход…');error('');
+  work('Выход…');error('');await flush();
   try{await request('/api/auth',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'logout'})});location.assign(login)}
   catch(e){error(status(e));work('')}
  }
@@ -141,8 +143,8 @@ export default function Check(){
   playing.current=false;work('');
  }
  async function clear(){
-  work('Удаляем тестовые записи…');
-  try{await request(api,{method:'DELETE'});setData({lessons,clips:[]});setSample(undefined);show({});fail({});hear('');setSource('');error('');try{localStorage.removeItem('er-check-last')}catch{}}
+  work('Удаляем тестовые записи…');await flush();
+  try{await request(api,{method:'DELETE'});setData({owner:data!.owner,lessons,clips:[]});setSample(undefined);show({});fail({});hear('');setSource('');error('');try{localStorage.removeItem('er-check-last')}catch{}}
   catch(e){error(status(e))}finally{work('')}
  }
  function summary(){
@@ -168,6 +170,10 @@ export default function Check(){
  !data&&!err?<p role="status">Загружаем уроки…</p>:null}
  {err&&<section role="alert">{err} <a href="/speaking-check">Обновить страницу</a></section>}
  {data&&<>
+ <section><strong>Отчёт для преподавателя</strong>
+ <p className="note">Результаты, ошибки, тип устройства и браузер автоматически сохраняются под вашим именем. Голос и пароль в отчёт не входят. Удаление тестовых записей не удаляет отчёт.</p>
+ {sync&&<p role="status">{sync}</p>}
+ {sync.startsWith('Не отправлено')&&<button className="alt" onClick={()=>void flush()}>Повторить отправку</button>}</section>
  {!clips.length?<section>
  <h2>1. Запишите одну фразу</h2>
  <p>Скажите «Hello, English Room». Не называйте личные данные. Запись остановится через 3 секунды.</p>
@@ -194,7 +200,7 @@ export default function Check(){
   return <li key={l.id}><span>{l.n}</span><div><strong lang="en">{l.title}</strong><small className={problem?'bad':out==='OK'?'good':''}>{problem||(!c?'Не проверено':!c.reentered?'Сохранено · войдите снова':out==='OK'?'Сохранено · воспроизведено':'Восстановлено · проверьте звук')}</small></div>
   {c?.reentered&&<button aria-label={'Воспроизвести урок '+l.n} disabled={!!busy} onClick={()=>play([c])}>{out==='OK'?<CheckCircle2 size={20}/>:'▶'}</button>}</li>
  })}</ol>
- {clips.length>0&&<details><summary>Удалить тестовые записи</summary><p>Сначала скачайте отчёт. Учебные записи останутся в вашем аккаунте.</p><button className="alt" disabled={!!busy} onClick={clear}>Удалить только тестовые записи</button></details>}
+ {clips.length>0&&<details><summary>Удалить тестовые записи</summary><p>Учебные записи останутся в вашем аккаунте.</p><button className="alt" disabled={!!busy} onClick={clear}>Удалить только тестовые записи</button></details>}
  </section></>}
  {!data&&err&&<button className="alt" onClick={download}>Скачать отчёт об ошибке</button>}
  </main>

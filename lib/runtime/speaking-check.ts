@@ -30,7 +30,7 @@ export async function checkList(owner:string){
   await db().prepare('DELETE FROM speaking_checks WHERE created<=?').bind(Date.now()-day).run();
   const {results}=await db().prepare('SELECT * FROM speaking_checks WHERE owner=?').bind(owner).all<Check>();
   const session=await mark();
-  return {lessons:course.map(({id,title,n})=>({id,title,n})),clips:results.map(({session_mark,...c})=>({...c,reentered:session_mark!==session}))};
+  return {owner:await hash('report:'+owner),lessons:course.map(({id,title,n})=>({id,title,n})),clips:results.map(({session_mark,...c})=>({...c,reentered:session_mark!==session}))};
 }
 export async function checkClip(owner:string,lesson:string,id:string){
   await table();

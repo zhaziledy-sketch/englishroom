@@ -25,7 +25,7 @@ export function MainNav({view,go,teacher,started,name}:Navigation & {started:num
 export function SubNav({view,go,teacher}:Navigation){
  const links=sections.find(s=>s.links.some(([v])=>v===view))?.links;
  if(!links||links.length<2)return null;
- return <div className="er-sub">{links.map(([id,label])=>id==='writing-inbox'&&!teacher?null:<button key={id} aria-current={view===id?'page':undefined} onClick={()=>go(id)}>{label}</button>)}{view==='account'&&<a href="/about">About the program</a>}</div>
+ return <div className="er-sub">{links.map(([id,label])=>id==='writing-inbox'&&!teacher?null:<button key={id} aria-current={view===id?'page':undefined} onClick={()=>go(id)}>{label}</button>)}{teacher&&links.some(([id])=>id==='writing-inbox')&&<a href="/speaking-reports">Speaking reports</a>}{view==='account'&&<a href="/about">About the program</a>}</div>
 }
 const stages=['Get ready','Reading','Language focus','Listening','Practice','Speaking','Writing','New situation'];
 const minutes=[4,8,5,7,7,10,6,3];

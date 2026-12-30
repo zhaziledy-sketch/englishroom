@@ -1,0 +1,21 @@
+.voice-inbox{max-width:830px;margin:auto;padding:14px 14px 60px;font:16px/1.5 system-ui,sans-serif;color:#183557;overflow-wrap:anywhere}
+.voice-inbox header,.voice-inbox footer,.voice-inbox .vi-line,.vi-row,.vi-tools div{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.voice-inbox a,.voice-inbox button,.vi-cover{display:flex;align-items:center;gap:7px;min-height:44px}
+.voice-inbox a{color:#146774;font-weight:650;font-size:14px}
+.voice-inbox article,.vi-cover,.vi-tools{background:white;border:1px solid #dfe8ef;border-radius:20px;padding:clamp(14px,3vw,24px);margin:12px 0;box-shadow:0 5px 22px #14254408}
+.vi-cover{background:linear-gradient(120deg,#143967,#51429a);gap:16px;color:white}
+.vi-cover svg{color:#8bf2df;flex-shrink:0}
+.vi-cover small{letter-spacing:.08em;font-size:11px}.vi-cover h1{font:bold clamp(22px,5vw,34px)/1.2 system-ui;margin:4px 0}
+.voice-inbox button,.vi-tools input{background:#eaf6fa;border:1px solid transparent;color:#065868;border-radius:12px;padding:9px 13px;font-weight:600;font-size:14px}
+.vi-tools input{display:block;width:100%;background:#fbfcff;border-color:#c8d8eb;margin:6px 0 12px;font:inherit}
+.vi-tools button[aria-pressed=true]{background:#18576c;color:#fff}
+.voice-inbox p{font-size:14px;color:#53677c;margin:6px 0}
+.voice-inbox .warn,.voice-inbox [role=alert]{color:#aa3021}.voice-inbox .fine{color:#0c705f}
+.voice-inbox summary{list-style:none;cursor:pointer}.voice-inbox summary::-webkit-details-marker{display:none}
+.voice-inbox details[open] svg{transform:rotate(180deg)}
+.vi-line strong{font-size:20px}.vi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin:12px 0}
+.vi-grid span{background:#eff5fc;border-radius:12px;padding:10px 2px;text-align:center;font-size:clamp(11px,3vw,14px)}.vi-grid strong{display:block;font-size:20px}
+.vi-errors{padding:14px;background:#fff1ea;color:#912e15;border-radius:12px}.vi-errors ul{list-style:disc;padding-left:20px}
+.voice-inbox h2{font-size:18px;font-weight:700;margin:16px 0 10px}
+.vi-row{padding:12px 0;border-top:1px solid #dae7ec;font-size:14px}.vi-row b{font-weight:600}
+@media(max-width:480px){.vi-tools div button{flex:auto;justify-content:center}.vi-row{display:grid;gap:3px}}
